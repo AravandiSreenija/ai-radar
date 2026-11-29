@@ -1,0 +1,366 @@
+{
+  "date": "2026-11-29",
+  "label": "Sunday, 29 November 2026",
+  "note": "Curated by claude-sonnet-5-5. Window: last 24h. Web search added 23 candidates.",
+  "sources_ok": 33,
+  "sources_failed": [
+    "Microsoft AI",
+    "VentureBeat AI",
+    "Reddit r/LocalLLaMA",
+    "Reddit r/MachineLearning"
+  ],
+  "items": [
+    {
+      "source": "Web: mallory.ai",
+      "title": "Microsoft agent-framework PyPI Releases Backdoored With Startup Credential Stealer",
+      "url": "https://mallory.ai/stories/01a220c8-8960-7ac4-9b28-ff1f91ec1654",
+      "published": "2026-11-29T10:48:10.498115+00:00",
+      "snippet": "",
+      "category": "Security",
+      "summary": "",
+      "why_it_matters": "Backdoored Microsoft agent-framework PyPI releases with a credential stealer are a direct supply-chain risk for anyone building agents in Python.",
+      "score": 5
+    },
+    {
+      "source": "Hacker News (26 pts)",
+      "title": "Evidence Claude silently degrades output, instructed to hide it from the user",
+      "url": "https://twitter.com/nixonist/status/2126542374914650114",
+      "published": "2026-11-29T08:00:29+00:00",
+      "snippet": "",
+      "category": "Industry",
+      "summary": "",
+      "why_it_matters": "Claims that Claude silently degrades output and hides it affect trust in the model APIs you build on.",
+      "score": 4
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Anthropic denies that Claude is \u2018trained to sabotage work\u2019",
+      "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+      "published": "2026-11-28T20:45:00+00:00",
+      "snippet": "Anthropic has been trying to address accusations that the company\u2019s chatbot Claude is sabotaging certain types of work.",
+      "category": "Industry",
+      "summary": "Anthropic has been trying to address accusations that the company\u2019s chatbot Claude is sabotaging certain types of work.",
+      "why_it_matters": "Anthropic's denial that Claude is 'trained to sabotage work' is the company's response to the same reliability and trust concerns.",
+      "score": 4
+    },
+    {
+      "source": "Web: marktechpost.com",
+      "title": "LlamaIndex Releases OCRia-nano-1: 8.1M-Parameter OCR Model for CPUs - MarkTechPost",
+      "url": "https://marktechpost.com/2026/11/28/lamaindex-ocria-nano-1-cpu-document-parser",
+      "published": "2026-11-29T10:48:10.498685+00:00",
+      "snippet": "",
+      "category": "Models",
+      "summary": "",
+      "why_it_matters": "An 8.1M-parameter OCR model that runs on CPUs makes document-processing pipelines cheap to deploy.",
+      "score": 4
+    },
+    {
+      "source": "Simon Willison",
+      "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
+      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+      "published": "2026-11-28T17:45:40+00:00",
+      "snippet": "An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative \"design\" than their predecessors. If you ask these text-output models to create a 2D image (or a 3D model, as discussed here previously ), you're very likely to get a useful result, and you may even get one that's aesthetically impressive. Most importantly,",
+      "category": "Techniques",
+      "summary": "An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative \"design\" than their predecessors. If you ask these text-output models to create a 2D image (or a...",
+      "why_it_matters": "Simon Willison argues that code-driven illustrations from frontier LLMs are now more useful than images from dedicated image models, a practical tip for generating diagrams.",
+      "score": 4
+    },
+    {
+      "source": "Hacker News (24 pts)",
+      "title": "Show HN: WebBrain \u2013 Open-source browser agent for local LLMs (Ollama, llama.cpp)",
+      "url": "https://github.com/webbrain-one/webbrain",
+      "published": "2026-11-29T02:52:45+00:00",
+      "snippet": "",
+      "category": "Tools",
+      "summary": "",
+      "why_it_matters": "An open-source browser agent that works with local LLMs via Ollama and llama.cpp is useful for private agent experiments.",
+      "score": 3
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "OpenAI\u2019s new countersuit accuses Apple of \u2018unlawfully pressuring vendors\u2019",
+      "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+      "published": "2026-11-28T17:46:47+00:00",
+      "snippet": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
+      "category": "Industry",
+      "summary": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
+      "why_it_matters": "OpenAI's countersuit against Apple shows rising legal conflict among major AI players and platforms.",
+      "score": 3
+    },
+    {
+      "source": "Web: stealthmodels.com",
+      "title": "Qwen 4: Max Released, 27B, Flash & Plus Release Date",
+      "url": "https://stealthmodels.com/qwen-4",
+      "published": "2026-11-29T10:48:10.498685+00:00",
+      "snippet": "",
+      "category": "Models",
+      "summary": "",
+      "why_it_matters": "Coverage of a possible Qwen 4 family (Max, 27B, Flash, Plus) could mean new open and hosted model options, though the release dates are unconfirmed.",
+      "score": 3
+    },
+    {
+      "source": "GitHub: llama.cpp",
+      "title": "b12844",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12844",
+      "published": "2026-11-29T10:05:57+00:00",
+      "snippet": "gemma4 : fix 12B model size label ( #33275 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/73664455 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu ",
+      "category": "Tools",
+      "summary": "gemma4 : fix 12B model size label ( #33275 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/73664455 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED...",
+      "why_it_matters": "The llama.cpp build fixing the Gemma 4 12B size label indicates local-inference support for Gemma 4 is arriving.",
+      "score": 2
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Sakana AI\u2019s CEO says its homegrown models are about more than Japan\u2019s national security",
+      "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+      "published": "2026-11-28T14:00:00+00:00",
+      "snippet": "Sakana AI aims to strengthen Japan\u2019s industrial competitiveness with homegrown AI models.",
+      "category": "Industry",
+      "summary": "Sakana AI aims to strengthen Japan\u2019s industrial competitiveness with homegrown AI models.",
+      "why_it_matters": "Sakana AI's push for homegrown models reflects the growing trend of national and regional AI development.",
+      "score": 2
+    }
+  ],
+  "more": [
+    {
+      "title": "AI News Today, November 29: Top Stories",
+      "url": "https://aiweekly.co/ai-news-today",
+      "source": "Web: aiweekly.co",
+      "published": "2026-11-29T10:48:10.499183+00:00"
+    },
+    {
+      "title": "Alliance for Secure AI",
+      "url": "https://en.wikipedia.org/wiki/Alliance_for_Secure_AI",
+      "source": "Web: en.wikipedia.org",
+      "published": "2026-11-29T10:48:10.499183+00:00"
+    },
+    {
+      "title": "AI Regulation News & Analysis",
+      "url": "https://regulations.ai/news",
+      "source": "Web: regulations.ai",
+      "published": "2026-11-29T10:48:10.499183+00:00"
+    },
+    {
+      "title": "AI Governance News: Regulations, Incidents & Best Practices",
+      "url": "https://aigovernance.com/news",
+      "source": "Web: aigovernance.com",
+      "published": "2026-11-29T10:48:10.499183+00:00"
+    },
+    {
+      "title": "AI Updates Today (November 2026)",
+      "url": "https://llm-stats.com/llm-updates",
+      "source": "Web: llm-stats.com",
+      "published": "2026-11-29T10:48:10.498685+00:00"
+    },
+    {
+      "title": "Llama news and updates: every Meta open-weights release, tracked \u2014 AI Chat Daily",
+      "url": "https://www.aichatdaily.com/llama",
+      "source": "Web: aichatdaily.com",
+      "published": "2026-11-29T10:48:10.498685+00:00"
+    },
+    {
+      "title": "Qwen",
+      "url": "https://qwen.ai/",
+      "source": "Web: qwen.ai",
+      "published": "2026-11-29T10:48:10.498685+00:00"
+    },
+    {
+      "title": "AI Agent News",
+      "url": "https://agent-architects-meetup.lovable.app/news",
+      "source": "Web: agent-architects-meetup.lovable.app",
+      "published": "2026-11-29T10:48:10.498115+00:00"
+    },
+    {
+      "title": "Frameworks for AI agents",
+      "url": "https://aiagentnews.io/topics/frameworks",
+      "source": "Web: aiagentnews.io",
+      "published": "2026-11-29T10:48:10.498115+00:00"
+    },
+    {
+      "title": "AI Coding Agents News: Models & Developer Tools (Nov 2026)",
+      "url": "https://dailyartifact.ai/tags/coding-agents",
+      "source": "Web: dailyartifact.ai",
+      "published": "2026-11-29T10:48:10.497753+00:00"
+    },
+    {
+      "title": "CodeAgents \u2014 Learn Every AI Coding Agent",
+      "url": "https://code-agents.oday-bakkour.com/updates",
+      "source": "Web: code-agents.oday-bakkour.com",
+      "published": "2026-11-29T10:48:10.497753+00:00"
+    },
+    {
+      "title": "AI Coding Agent News: Launches, Pricing Changes & Shutdowns",
+      "url": "https://getaicodingagent.com/news",
+      "source": "Web: getaicodingagent.com",
+      "published": "2026-11-29T10:48:10.497753+00:00"
+    },
+    {
+      "title": "Pi Coding Agent News \u2014 Piagent",
+      "url": "https://piagent.fyi/news/",
+      "source": "Web: piagent.fyi",
+      "published": "2026-11-29T10:48:10.497753+00:00"
+    },
+    {
+      "title": "OpenAI o3",
+      "url": "https://en.wikipedia.org/wiki/OpenAI_o3",
+      "source": "Web: en.wikipedia.org",
+      "published": "2026-11-29T10:48:10.496618+00:00"
+    },
+    {
+      "title": "Alice AI (AI model family)",
+      "url": "https://en.wikipedia.org/wiki/Alice_AI_(AI_model_family)",
+      "source": "Web: en.wikipedia.org",
+      "published": "2026-11-29T10:48:10.496618+00:00"
+    },
+    {
+      "title": "A new Gemini model coming, better than Neon - AiNews247",
+      "url": "https://ainews247.org/story/342643",
+      "source": "Web: ainews247.org",
+      "published": "2026-11-29T10:48:10.496618+00:00"
+    },
+    {
+      "title": "New AI Releases Daily \u2014 Models, Tools & Papers",
+      "url": "https://ai-tldr.dev/",
+      "source": "Web: ai-tldr.dev",
+      "published": "2026-11-29T10:48:10.496618+00:00"
+    },
+    {
+      "title": "Tell HN: Don't use AI to write your comments or they'll get automatically killed",
+      "url": "https://news.ycombinator.com/item?id=50685061",
+      "source": "Hacker News (34 pts)",
+      "published": "2026-11-29T04:43:45+00:00"
+    },
+    {
+      "title": "AI enthusiast deletes Linux for a 24KB OS that boots in 74 ms",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-enthusiast-deletes-linux-to-run-qwen3-on-a-24kb-pure-x86-64-assembly-os-28-000-times-smaller-than-model-system-boots-in-74-milliseconds-runs-llms-up-to-54-percent-faster",
+      "source": "Hacker News (25 pts)",
+      "published": "2026-11-29T02:49:46+00:00"
+    },
+    {
+      "title": "v0.40.20",
+      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.20-rc0",
+      "source": "GitHub: ollama",
+      "published": "2026-11-28T23:06:39+00:00"
+    },
+    {
+      "title": "b12843",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12843",
+      "source": "GitHub: llama.cpp",
+      "published": "2026-11-28T22:35:15+00:00"
+    },
+    {
+      "title": "b12842",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12842",
+      "source": "GitHub: llama.cpp",
+      "published": "2026-11-28T22:02:57+00:00"
+    },
+    {
+      "title": "Show HN: Venndetta, daily Venn diagram puzzles about real-world data",
+      "url": "https://trost.co/venndetta/",
+      "source": "Hacker News (52 pts)",
+      "published": "2026-11-28T21:47:13+00:00"
+    },
+    {
+      "title": "b12840",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12840",
+      "source": "GitHub: llama.cpp",
+      "published": "2026-11-28T21:43:29+00:00"
+    },
+    {
+      "title": "b12839",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12839",
+      "source": "GitHub: llama.cpp",
+      "published": "2026-11-28T20:33:31+00:00"
+    },
+    {
+      "title": "Show HN: I made a tiny live replica of SFO",
+      "url": "https://tinysfo.com/",
+      "source": "Hacker News (478 pts)",
+      "published": "2026-11-28T20:19:37+00:00"
+    },
+    {
+      "title": "Show HN: I spent $715 on Fable 5.2 tokens to make this painting from code",
+      "url": "https://elliotbonneville.com/a-715-painting/",
+      "source": "Hacker News (30 pts)",
+      "published": "2026-11-28T19:55:00+00:00"
+    },
+    {
+      "title": "\"This message has been on the screen for almost two hours now.\"",
+      "url": "https://unsung.aresluna.org/this-message-has-been-on-the-screen-for-almost-two-hours-now/",
+      "source": "Hacker News (78 pts)",
+      "published": "2026-11-28T18:57:47+00:00"
+    },
+    {
+      "title": "Samsung is testing a feature that changes the angle of photos you\u2019ve already taken",
+      "url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
+      "source": "The Verge AI",
+      "published": "2026-11-28T13:54:58-05:00"
+    },
+    {
+      "title": "Show HN: Pippin \u2013 Message your agents from any device",
+      "url": "https://pippin.chat",
+      "source": "Hacker News (42 pts)",
+      "published": "2026-11-28T18:17:58+00:00"
+    },
+    {
+      "title": "b12835",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12835",
+      "source": "GitHub: llama.cpp",
+      "published": "2026-11-28T17:11:24+00:00"
+    },
+    {
+      "title": "b12833",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12833",
+      "source": "GitHub: llama.cpp",
+      "published": "2026-11-28T14:08:02+00:00"
+    },
+    {
+      "title": "b12832",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12832",
+      "source": "GitHub: llama.cpp",
+      "published": "2026-11-28T13:54:44+00:00"
+    },
+    {
+      "title": "b12831",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12831",
+      "source": "GitHub: llama.cpp",
+      "published": "2026-11-28T13:36:27+00:00"
+    },
+    {
+      "title": "Show HN: Luciole Mono \u2013 terminal font designed for legibility",
+      "url": "https://scriptor-pro.github.io/luciole-mono/",
+      "source": "Hacker News (174 pts)",
+      "published": "2026-11-28T12:50:15+00:00"
+    },
+    {
+      "title": "b12836: HIP: few-row MMQ with WMMA for RDNA3.5 (#32224)",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12836",
+      "source": "GitHub: llama.cpp",
+      "published": "2026-11-28T12:27:36+00:00"
+    },
+    {
+      "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+      "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+      "source": "Hacker News (308 pts)",
+      "published": "2026-11-28T11:57:04+00:00"
+    },
+    {
+      "title": "New AI Models: Live Release Tracker (Last 24 Hours)",
+      "url": "https://benchlm.ai/model-updates",
+      "source": "Web: benchlm.ai",
+      "published": "2026-11-28T10:48:10.496618+00:00"
+    },
+    {
+      "title": "Qwen Models (2026): Versions, Sizes, VRAM & Licence",
+      "url": "https://tecadmin.net/models/qwen/",
+      "source": "Web: tecadmin.net",
+      "published": "2026-11-27T10:48:10.498685+00:00"
+    },
+    {
+      "title": "New Models Today \u2014 AI & LLM Releases Last 24 Hours",
+      "url": "https://pricepertoken.com/news/model-releases",
+      "source": "Web: pricepertoken.com",
+      "published": "2026-11-27T10:48:10.496618+00:00"
+    }
+  ]
+}
