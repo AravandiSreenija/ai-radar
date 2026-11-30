@@ -1,0 +1,528 @@
+{
+  "date": "2026-11-30",
+  "label": "Monday, 30 November 2026",
+  "note": "Curated by claude-sonnet-5-5. Window: last 24h. Web search added 25 candidates.",
+  "sources_ok": 33,
+  "sources_failed": [
+    "Microsoft AI",
+    "VentureBeat AI",
+    "Reddit r/LocalLLaMA",
+    "Reddit r/MachineLearning"
+  ],
+  "items": [
+    {
+      "source": "Web: dataconomy.com",
+      "title": "Qianwen Launches Qwen-Audio-3.1-Live Full-duplex Voice Model - Dataconomy",
+      "url": "https://dataconomy.com/2026/11/30/qianwen-launches-qwen-audio-31-live-full-duplex-voice-model/",
+      "published": "2026-11-30T12:03:01.864849+00:00",
+      "snippet": "",
+      "category": "Models",
+      "summary": "",
+      "why_it_matters": "Qwen's new full-duplex live voice model (Qwen-Audio-3.1-Live) is relevant for anyone building voice agents.",
+      "score": 4
+    },
+    {
+      "source": "Web: marktechpost.com",
+      "title": "LlamaIndex Releases OCRia-nano-1: 8.1M-Parameter OCR Model for CPUs - MarkTechPost",
+      "url": "https://marktechpost.com/2026/11/28/lamaindex-ocria-nano-1-cpu-document-parser",
+      "published": "2026-11-29T12:03:01.864849+00:00",
+      "snippet": "",
+      "category": "Models",
+      "summary": "",
+      "why_it_matters": "An 8.1M-parameter OCR model from LlamaIndex that runs on CPUs could make document-processing pipelines cheap to deploy.",
+      "score": 4
+    },
+    {
+      "source": "arXiv cs.AI",
+      "title": "Trident: A Tri-LLM Architecture for Securing Dynamic Agentic AI Systems",
+      "url": "https://arxiv.org/abs/2611.35150",
+      "published": "2026-11-30T00:00:00-05:00",
+      "snippet": "arXiv:2611.35150v1 Announce Type: new Abstract: AI agents are ubiquitous and form a central part of many systems, from software development to autonomous vehicles. They are most useful for data-dependent tasks, where external untrusted data can legitimately determine their next action. However, indirect prompt injection attacks exploit this dependency. Existing system-level defenses limit these at",
+      "category": "Security",
+      "summary": "arXiv:2611.35150v1 Announce Type: new Abstract: AI agents are ubiquitous and form a central part of many systems, from software development to autonomous vehicles. They are most useful for data-dependent tasks, where external untrusted...",
+      "why_it_matters": "Trident proposes a tri-LLM architecture for securing dynamic agentic systems, a practical angle on agent security.",
+      "score": 3
+    },
+    {
+      "source": "GitHub: llama.cpp",
+      "title": "b12855",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12855",
+      "published": "2026-11-30T02:07:00+00:00",
+      "snippet": "server : include timings in Anthropic /v1/messages responses ( #30244 ) Add the timings object to the non-streaming response and to the final message_delta event of the stream, as the OpenAI chat and Responses paths already do. Clients such as llama-swap read prompt and generation speed from it and otherwise report -1 for /v1/messages requests. Update test_compat_anthropic.py to expect timings the",
+      "category": "Tools",
+      "summary": "server : include timings in Anthropic /v1/messages responses ( #30244 ) Add the timings object to the non-streaming response and to the final message_delta event of the stream, as the OpenAI chat and Responses paths already do. Clients...",
+      "why_it_matters": "llama.cpp server now returns timings in Anthropic-compatible /v1/messages responses, which helps when benchmarking local deployments.",
+      "score": 3
+    },
+    {
+      "source": "Hacker News (401 pts)",
+      "title": "Claude and I found a dwarf planet candidate",
+      "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
+      "published": "2026-11-29T23:39:37+00:00",
+      "snippet": "",
+      "category": "Industry",
+      "summary": "",
+      "why_it_matters": "A high-traction story of Claude helping find a dwarf planet candidate shows applied AI in scientific discovery.",
+      "score": 3
+    },
+    {
+      "source": "Simon Willison",
+      "title": "Lenny's Podcast: Coding is solved\u2014now what do we do? - Simon Willison",
+      "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
+      "published": "2026-11-29T23:58:09+00:00",
+      "snippet": "Lenny's Podcast: Coding is solved\u2014now what do we do? - Simon Willison I made my second appearance on Lenny Rachitsky's podcast this morning (recorded on the 16th of November), a follow-up to our conversation back in April . We talked about what has changed in software engineering over the past twelve months thanks to widespread adoption of coding agents. At one point Lenny asked me if I think we w",
+      "category": "Industry",
+      "summary": "Lenny's Podcast: Coding is solved\u2014now what do we do? - Simon Willison I made my second appearance on Lenny Rachitsky's podcast this morning (recorded on the 16th of November), a follow-up to our conversation back in April . We talked about...",
+      "why_it_matters": "Simon Willison's podcast discussion on 'coding is solved' offers a practitioner view on how software work is changing.",
+      "score": 3
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
+      "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+      "published": "2026-11-29T15:36:00+00:00",
+      "snippet": "Backed by Accel and Salesforce Ventures, Rocket says it was left with just months of runway after investors canceled a planned funding round.",
+      "category": "Industry",
+      "summary": "Backed by Accel and Salesforce Ventures, Rocket says it was left with just months of runway after investors canceled a planned funding round.",
+      "why_it_matters": "The shutdown of Rocket, a Lovable/Replit rival, signals funding pressure on AI app-builder startups.",
+      "score": 3
+    },
+    {
+      "source": "Hacker News (37 pts)",
+      "title": "Google CEO promises to review Gemini-related Google account bans",
+      "url": "https://twitter.com/sundarpichai/status/2127253022636130380",
+      "published": "2026-11-30T05:12:15+00:00",
+      "snippet": "",
+      "category": "Industry",
+      "summary": "",
+      "why_it_matters": "Google's CEO promised to review Gemini-related account bans, which matters to developers who depend on Google accounts for AI access.",
+      "score": 3
+    },
+    {
+      "source": "The Verge AI",
+      "title": "Jensen Huang scheduled to testify before Congress this week",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
+      "published": "2026-11-29T16:43:48-05:00",
+      "snippet": "Nvidia's on-again, off-again CEO is scheduled to testify before both houses of Congress this week. Nvidia General Counsel Tim Teter will also face questioning from members of select House committees in a closed-door session on Wednesday. On Tuesday, members of three different House committees, including the intelligence and foreign affairs committees, will sit Huang down [\u2026]",
+      "category": "Industry",
+      "summary": "Nvidia's on-again, off-again CEO is scheduled to testify before both houses of Congress this week. Nvidia General Counsel Tim Teter will also face questioning from members of select House committees in a closed-door session on Wednesday....",
+      "why_it_matters": "Jensen Huang and Nvidia's general counsel are due to testify before Congress, with possible implications for AI chip policy.",
+      "score": 3
+    },
+    {
+      "source": "arXiv cs.CL",
+      "title": "Keeping the Agent Out of the Hot Loop: Self-Healing DFT Workflows Across HPC Centers",
+      "url": "https://arxiv.org/abs/2611.34958",
+      "published": "2026-11-30T00:00:00-05:00",
+      "snippet": "arXiv:2611.34958v1 Announce Type: new Abstract: High-throughput Density Functional Theory (DFT) workflows are widely used in computational chemistry, materials science, and condensed matter physics, but large-scale runs still require substantial human intervention when calculations, workflow daemons, queues, or archival steps fail. LLM agents can help reduce this supervision, but our deployment ex",
+      "category": "Techniques",
+      "summary": "arXiv:2611.34958v1 Announce Type: new Abstract: High-throughput Density Functional Theory (DFT) workflows are widely used in computational chemistry, materials science, and condensed matter physics, but large-scale runs still require...",
+      "why_it_matters": "A self-healing agent workflow design that keeps the agent out of the hot loop is a useful pattern for reliable agent orchestration.",
+      "score": 2
+    }
+  ],
+  "more": [
+    {
+      "title": "AI Regulation This Week: Spain, FCA, Japan (Nov 23 to 29) - i10X News",
+      "url": "https://i10x.ai/news/ai-policy-regulation-this-week-spain-fca-japan-nov-23-29-2026",
+      "source": "Web: i10x.ai",
+      "published": "2026-11-30T12:03:01.865417+00:00"
+    },
+    {
+      "title": "Alliance for Secure AI",
+      "url": "https://en.wikipedia.org/wiki/Alliance_for_Secure_AI",
+      "source": "Web: en.wikipedia.org",
+      "published": "2026-11-30T12:03:01.865417+00:00"
+    },
+    {
+      "title": "AI Regulation News & Analysis",
+      "url": "https://regulations.ai/news",
+      "source": "Web: regulations.ai",
+      "published": "2026-11-30T12:03:01.865417+00:00"
+    },
+    {
+      "title": "AI Governance News: Regulations, Incidents & Best Practices",
+      "url": "https://aigovernance.com/news",
+      "source": "Web: aigovernance.com",
+      "published": "2026-11-30T12:03:01.865417+00:00"
+    },
+    {
+      "title": "AI Updates Today (November 2026)",
+      "url": "https://llm-stats.com/llm-updates",
+      "source": "Web: llm-stats.com",
+      "published": "2026-11-30T12:03:01.864849+00:00"
+    },
+    {
+      "title": "Llama news and updates: every Meta open-weights release, tracked \u2014 AI Chat Daily",
+      "url": "https://www.aichatdaily.com/llama",
+      "source": "Web: aichatdaily.com",
+      "published": "2026-11-30T12:03:01.864849+00:00"
+    },
+    {
+      "title": "Qwen",
+      "url": "https://qwen.ai/",
+      "source": "Web: qwen.ai",
+      "published": "2026-11-30T12:03:01.864849+00:00"
+    },
+    {
+      "title": "Qwen 4: Max Released, 27B, Flash & Plus Release Date",
+      "url": "https://stealthmodels.com/qwen-4",
+      "source": "Web: stealthmodels.com",
+      "published": "2026-11-30T12:03:01.864849+00:00"
+    },
+    {
+      "title": "AI Frameworks News",
+      "url": "https://aiagentsdirectory.com/news/topic/ai-frameworks",
+      "source": "Web: aiagentsdirectory.com",
+      "published": "2026-11-30T12:03:01.864344+00:00"
+    },
+    {
+      "title": "AI Agent News",
+      "url": "https://agent-architects-meetup.lovable.app/news",
+      "source": "Web: agent-architects-meetup.lovable.app",
+      "published": "2026-11-30T12:03:01.864344+00:00"
+    },
+    {
+      "title": "AI Agents News Brief: November 29, 2026",
+      "url": "https://aiagentsdirectory.com/news/ai-agents-news-brief-november-29-2026",
+      "source": "Web: aiagentsdirectory.com",
+      "published": "2026-11-30T12:03:01.864344+00:00"
+    },
+    {
+      "title": "Frameworks for AI agents",
+      "url": "https://aiagentnews.io/topics/frameworks",
+      "source": "Web: aiagentnews.io",
+      "published": "2026-11-30T12:03:01.864344+00:00"
+    },
+    {
+      "title": "Ramsay Research Agent \u2014 November 30, 2026",
+      "url": "https://mindpattern.ai/briefings/2026-11-30",
+      "source": "Web: mindpattern.ai",
+      "published": "2026-11-30T12:03:01.864344+00:00"
+    },
+    {
+      "title": "Model Context Protocol",
+      "url": "https://en.wikipedia.org/wiki/Model_Context_Protocol",
+      "source": "Web: en.wikipedia.org",
+      "published": "2026-11-30T12:03:01.864344+00:00"
+    },
+    {
+      "title": "Mcp",
+      "url": "https://blog.modelcontextprotocol.io/tags/mcp/",
+      "source": "Web: blog.modelcontextprotocol.io",
+      "published": "2026-11-30T12:03:01.864344+00:00"
+    },
+    {
+      "title": "AI Coding Agent News: Launches, Pricing Changes & Shutdowns",
+      "url": "https://getaicodingagent.com/news",
+      "source": "Web: getaicodingagent.com",
+      "published": "2026-11-30T12:03:01.863829+00:00"
+    },
+    {
+      "title": "Amikoo AI QA Agent Delivers E2E Testing Without Vendor Lock-In Through Standard Playwright",
+      "url": "https://www.openpr.com/news/4703188/amikoo-ai-qa-agent-delivers-e2e-testing-without-vendor-lock",
+      "source": "Web: openpr.com",
+      "published": "2026-11-30T12:03:01.863829+00:00"
+    },
+    {
+      "title": "OpenAI o3",
+      "url": "https://en.wikipedia.org/wiki/OpenAI_o3",
+      "source": "Web: en.wikipedia.org",
+      "published": "2026-11-30T12:03:01.862687+00:00"
+    },
+    {
+      "title": "Alice AI (AI model family)",
+      "url": "https://en.wikipedia.org/wiki/Alice_AI_(AI_model_family)",
+      "source": "Web: en.wikipedia.org",
+      "published": "2026-11-30T12:03:01.862687+00:00"
+    },
+    {
+      "title": "AI Model Release Tracker",
+      "url": "https://www.startrise.io/models/",
+      "source": "Web: startrise.io",
+      "published": "2026-11-30T12:03:01.862687+00:00"
+    },
+    {
+      "title": "New AI Releases Daily \u2014 Models, Tools & Papers",
+      "url": "https://ai-tldr.dev/",
+      "source": "Web: ai-tldr.dev",
+      "published": "2026-11-30T12:03:01.862687+00:00"
+    },
+    {
+      "title": "b12859",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12859",
+      "source": "GitHub: llama.cpp",
+      "published": "2026-11-30T11:34:55+00:00"
+    },
+    {
+      "title": "Edge AI in wonderland",
+      "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
+      "source": "Hugging Face",
+      "published": "2026-11-30T11:16:32+00:00"
+    },
+    {
+      "title": "b12860",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12860",
+      "source": "GitHub: llama.cpp",
+      "published": "2026-11-30T10:03:35+00:00"
+    },
+    {
+      "title": "AI learns from us. How can we learn from AI?",
+      "url": "https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai/",
+      "source": "MIT Technology Review AI",
+      "published": "2026-11-30T10:00:00+00:00"
+    },
+    {
+      "title": "Ask HN: Apple suspended my dev account 69 days ago and no human will respond",
+      "url": "https://news.ycombinator.com/item?id=50697631",
+      "source": "Hacker News (248 pts)",
+      "published": "2026-11-30T09:28:41+00:00"
+    },
+    {
+      "title": "b12858",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12858",
+      "source": "GitHub: llama.cpp",
+      "published": "2026-11-30T08:30:53+00:00"
+    },
+    {
+      "title": "b12857",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12857",
+      "source": "GitHub: llama.cpp",
+      "published": "2026-11-30T07:54:01+00:00"
+    },
+    {
+      "title": "b12856",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12856",
+      "source": "GitHub: llama.cpp",
+      "published": "2026-11-30T07:25:00+00:00"
+    },
+    {
+      "title": "Toward Social World Models: Emergent Stories and Playable Cinematic Worlds",
+      "url": "https://arxiv.org/abs/2611.35062",
+      "source": "arXiv cs.AI",
+      "published": "2026-11-30T00:00:00-05:00"
+    },
+    {
+      "title": "After 15 Years of a Sleeping Beauty: Revitalizing and Extending the GPU Planner",
+      "url": "https://arxiv.org/abs/2611.35069",
+      "source": "arXiv cs.AI",
+      "published": "2026-11-30T00:00:00-05:00"
+    },
+    {
+      "title": "A Preregistered Replication of TreeOPSD on Qwen3-4B",
+      "url": "https://arxiv.org/abs/2611.35156",
+      "source": "arXiv cs.AI",
+      "published": "2026-11-30T00:00:00-05:00"
+    },
+    {
+      "title": "Alphabet-Sequence Analogical Reasoning Across Large Language Models",
+      "url": "https://arxiv.org/abs/2611.35158",
+      "source": "arXiv cs.AI",
+      "published": "2026-11-30T00:00:00-05:00"
+    },
+    {
+      "title": "ForecastBench-Sim: Forecasting Simulated Worlds",
+      "url": "https://arxiv.org/abs/2611.35160",
+      "source": "arXiv cs.AI",
+      "published": "2026-11-30T00:00:00-05:00"
+    },
+    {
+      "title": "Silicon Formalism: Rules, Standards, and Judge AI",
+      "url": "https://arxiv.org/abs/2611.35183",
+      "source": "arXiv cs.AI",
+      "published": "2026-11-30T00:00:00-05:00"
+    },
+    {
+      "title": "Judge AI: A Case-Study of Large Language Models as Judges",
+      "url": "https://arxiv.org/abs/2611.35187",
+      "source": "arXiv cs.AI",
+      "published": "2026-11-30T00:00:00-05:00"
+    },
+    {
+      "title": "From Bounded to Unbounded RTL Proofs via Agentic Construction of Helper Assertions",
+      "url": "https://arxiv.org/abs/2611.35233",
+      "source": "arXiv cs.AI",
+      "published": "2026-11-30T00:00:00-05:00"
+    },
+    {
+      "title": "Explaining Process, Instrument and Data-Path Causes in Plain Language: Local Language Models That Use Detector Decisions",
+      "url": "https://arxiv.org/abs/2611.35247",
+      "source": "arXiv cs.AI",
+      "published": "2026-11-30T00:00:00-05:00"
+    },
+    {
+      "title": "Creativity and Hallucinations Share Mechanisms in LLMs",
+      "url": "https://arxiv.org/abs/2611.35273",
+      "source": "arXiv cs.AI",
+      "published": "2026-11-30T00:00:00-05:00"
+    },
+    {
+      "title": "Explanations from ChatGPT: Targeted Task Improvements but No Generalized Gains in Metacognitive Abilities for Intermediate Language Learners",
+      "url": "https://arxiv.org/abs/2611.34956",
+      "source": "arXiv cs.CL",
+      "published": "2026-11-30T00:00:00-05:00"
+    },
+    {
+      "title": "Acoustic Sensitive Language Model Perplexity for Automatic Speech Recognition",
+      "url": "https://arxiv.org/abs/2611.35000",
+      "source": "arXiv cs.CL",
+      "published": "2026-11-30T00:00:00-05:00"
+    },
+    {
+      "title": "Spectral Boundary Failures in Voiceless Obstruents Across Modern Neural TTS Architectures",
+      "url": "https://arxiv.org/abs/2611.35127",
+      "source": "arXiv cs.CL",
+      "published": "2026-11-30T00:00:00-05:00"
+    },
+    {
+      "title": "Aligning Language Models for Differentially Private Text Generation: A Human-centered Pathway for Better Acceptability and Usability",
+      "url": "https://arxiv.org/abs/2611.35153",
+      "source": "arXiv cs.CL",
+      "published": "2026-11-30T00:00:00-05:00"
+    },
+    {
+      "title": "Losing Sight of the Image in Long Chart Extraction",
+      "url": "https://arxiv.org/abs/2611.35166",
+      "source": "arXiv cs.CL",
+      "published": "2026-11-30T00:00:00-05:00"
+    },
+    {
+      "title": "Large Language Model Failures from Hallucination to Homogenization Are Different Facets of Miscalibration",
+      "url": "https://arxiv.org/abs/2611.35167",
+      "source": "arXiv cs.CL",
+      "published": "2026-11-30T00:00:00-05:00"
+    },
+    {
+      "title": "What Is in a WER? Reproducible Evaluation of Whisper for Sudanese Arabic",
+      "url": "https://arxiv.org/abs/2611.35185",
+      "source": "arXiv cs.CL",
+      "published": "2026-11-30T00:00:00-05:00"
+    },
+    {
+      "title": "\"Please Reach Out\": Evaluating LLM Referrals to Professional Support After Mental Health Disclosures",
+      "url": "https://arxiv.org/abs/2611.35227",
+      "source": "arXiv cs.CL",
+      "published": "2026-11-30T00:00:00-05:00"
+    },
+    {
+      "title": "Synthetic Longitudinal Case Notes for Human Services: A Free-Text Corpus and Utility-Centered Evaluation",
+      "url": "https://arxiv.org/abs/2611.35249",
+      "source": "arXiv cs.CL",
+      "published": "2026-11-30T00:00:00-05:00"
+    },
+    {
+      "title": "What Survives the Reset: Induction Circuits in Natural-Language Pre-Pretraining",
+      "url": "https://arxiv.org/abs/2611.35333",
+      "source": "arXiv cs.CL",
+      "published": "2026-11-30T00:00:00-05:00"
+    },
+    {
+      "title": "Ask HN: What software and hardware are you sing for self hosted LLM rigs?",
+      "url": "https://news.ycombinator.com/item?id=50695664",
+      "source": "Hacker News (28 pts)",
+      "published": "2026-11-30T04:12:57+00:00"
+    },
+    {
+      "title": "b12854",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12854",
+      "source": "GitHub: llama.cpp",
+      "published": "2026-11-30T01:04:47+00:00"
+    },
+    {
+      "title": "b12853",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12853",
+      "source": "GitHub: llama.cpp",
+      "published": "2026-11-30T00:24:57+00:00"
+    },
+    {
+      "title": "b12852",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12852",
+      "source": "GitHub: llama.cpp",
+      "published": "2026-11-30T00:04:43+00:00"
+    },
+    {
+      "title": "Porting Old Llamasoft Games to iOS",
+      "url": "https://blog.gingerbeardman.com/2026/11/29/porting-old-llamasoft-games-to-ios/",
+      "source": "Hacker News (39 pts)",
+      "published": "2026-11-29T23:37:49+00:00"
+    },
+    {
+      "title": "sqlite-utils 4.2.2",
+      "url": "https://simonwillison.net/2026/Nov/29/sqlite-utils/",
+      "source": "Simon Willison",
+      "published": "2026-11-29T22:28:22+00:00"
+    },
+    {
+      "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
+      "url": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
+      "source": "TechCrunch AI",
+      "published": "2026-11-29T21:54:57+00:00"
+    },
+    {
+      "title": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
+      "url": "https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3",
+      "source": "Hacker News (290 pts)",
+      "published": "2026-11-29T21:46:02+00:00"
+    },
+    {
+      "title": "Whatever you do with AI, don\u2019t use it to secretly record your dates",
+      "url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
+      "source": "TechCrunch AI",
+      "published": "2026-11-29T21:29:31+00:00"
+    },
+    {
+      "title": "Software Is Dead, Dying, or on Notice",
+      "url": "https://www.codevoid.net/ruminations/2026/11/29/software-is-dead.html",
+      "source": "Hacker News (44 pts)",
+      "published": "2026-11-29T21:17:55+00:00"
+    },
+    {
+      "title": "Claude may be putting a negative weight on solutions that are too correct",
+      "url": "https://twitter.com/PatrickToulme/status/2126897383137071544",
+      "source": "Hacker News (24 pts)",
+      "published": "2026-11-29T20:39:57+00:00"
+    },
+    {
+      "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
+      "url": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
+      "source": "Hacker News (484 pts)",
+      "published": "2026-11-29T19:54:02+00:00"
+    },
+    {
+      "title": "Leaked Gemini API Key Could Lead to Entire Google Account Suspension",
+      "url": "https://twitter.com/edandersen/status/2127012038471987306",
+      "source": "Hacker News (48 pts)",
+      "published": "2026-11-29T19:27:42+00:00"
+    },
+    {
+      "title": "b12851: mtmd: fix qwen3omni deepstack allow audio and video (#33041)",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12851",
+      "source": "GitHub: llama.cpp",
+      "published": "2026-11-29T18:54:32+00:00"
+    },
+    {
+      "title": "Show HN: Flat fee inference limited by speed, not tokens",
+      "url": "https://wideband.dev/app?promo=HACKERNEWS",
+      "source": "Hacker News (28 pts)",
+      "published": "2026-11-29T18:35:17+00:00"
+    },
+    {
+      "title": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
+      "url": "https://arxiv.org/abs/2611.27425",
+      "source": "Hacker News (237 pts)",
+      "published": "2026-11-29T17:12:02+00:00"
+    },
+    {
+      "title": "AI Models Released in November 2026",
+      "url": "https://www.nocode.mba/ai-release-tracker/2026/11",
+      "source": "Web: nocode.mba",
+      "published": "2026-11-29T12:03:01.862687+00:00"
+    },
+    {
+      "title": "New AI Models: Live Release Tracker (Last 24 Hours)",
+      "url": "https://benchlm.ai/model-updates",
+      "source": "Web: benchlm.ai",
+      "published": "2026-11-28T12:03:01.862687+00:00"
+    }
+  ]
+}
