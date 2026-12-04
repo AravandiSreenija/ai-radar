@@ -1,0 +1,726 @@
+{
+  "date": "2026-12-04",
+  "label": "Friday, 04 December 2026",
+  "note": "Curated by claude-sonnet-5-5. Window: last 24h. Web search added 49 candidates.",
+  "sources_ok": 33,
+  "sources_failed": [
+    "Microsoft AI",
+    "VentureBeat AI",
+    "Reddit r/LocalLLaMA",
+    "Reddit r/MachineLearning"
+  ],
+  "items": [
+    {
+      "source": "Hugging Face",
+      "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+      "url": "https://huggingface.co/blog/qwen4",
+      "published": "2026-12-04T00:00:00+00:00",
+      "snippet": "",
+      "category": "Models",
+      "summary": "",
+      "why_it_matters": "Qwen 4 is a new on-device open model family, and Hugging Face's launch post covers it directly.",
+      "score": 5
+    },
+    {
+      "source": "Hacker News (237 pts)",
+      "title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
+      "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
+      "published": "2026-12-03T20:30:54+00:00",
+      "snippet": "",
+      "category": "Research",
+      "summary": "",
+      "why_it_matters": "Running an unmodified 748B DeepSeek model on one RTX 4090 could change what local inference is feasible.",
+      "score": 5
+    },
+    {
+      "source": "Web: tomshardware.com",
+      "title": "Nvidia debuts new AI models at GTC Washington, including Nemotron 4 Super and Jev-like decision model \u2014 \u2018own your own intelligence,\u2019 company says in the wake of heightened export controls",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-debuts-new-ai-models-at-gtc-washington-including-nemotron-4-super-and-jev-like-decision-model-own-your-own-intelligence-company-says-in-the-wake-of-heightened-export-controls",
+      "published": "2026-12-04T03:27:49.627958+00:00",
+      "snippet": "",
+      "category": "Models",
+      "summary": "",
+      "why_it_matters": "Nvidia's Nemotron 4 Super and other new models were announced at GTC Washington, aimed at owning your own intelligence amid export controls.",
+      "score": 4
+    },
+    {
+      "source": "Google AI",
+      "title": "Introducing mid-conversation instructions in the Gemini API",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+      "published": "2026-12-03T18:00:00+00:00",
+      "snippet": "Update system instructions and tools mid-conversation while preserving your prompt cache.",
+      "category": "Tools",
+      "summary": "Update system instructions and tools mid-conversation while preserving your prompt cache.",
+      "why_it_matters": "Mid-conversation updates to system instructions and tools in the Gemini API preserve the prompt cache, which saves cost and latency in agents.",
+      "score": 4
+    },
+    {
+      "source": "Hugging Face",
+      "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+      "url": "https://huggingface.co/blog/allenai/molmo3",
+      "published": "2026-12-03T15:55:32+00:00",
+      "snippet": "",
+      "category": "Models",
+      "summary": "",
+      "why_it_matters": "Molmo 3 is an open vision-language model with 3D understanding and grounding.",
+      "score": 4
+    },
+    {
+      "source": "The Verge AI",
+      "title": "Rumors of the encryption AI apocalypse keep coming",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors",
+      "published": "2026-12-03T17:59:14-05:00",
+      "snippet": "The warnings have become dire. \"Do not ignore this. Do not underestimate it,\" Cloudflare CEO Matthew Prince wrote on X. \"hearing \u2026 it's probably over for [Bitcoin],\" read a popular X post. More advanced encryption standards are needed \"as soon as possible,\" declared a group of some of the world's most powerful tech companies. Rumors [\u2026]",
+      "category": "Security",
+      "summary": "The warnings have become dire. \"Do not ignore this. Do not underestimate it,\" Cloudflare CEO Matthew Prince wrote on X. \"hearing \u2026 it's probably over for [Bitcoin],\" read a popular X post. More advanced encryption standards are needed \"as...",
+      "why_it_matters": "Warnings that AI could break encryption are driving urgent industry calls to advance cryptography.",
+      "score": 4
+    },
+    {
+      "source": "Web: salesforcedevops.net",
+      "title": "Salesforce Gives AI Agents an Identity, a Memory and a Meter - SalesforceDevops.net",
+      "url": "https://salesforcedevops.net/index.php/2026/12/03/salesforce-agent-identity-memory-pricing",
+      "published": "2026-12-04T03:27:49.629537+00:00",
+      "snippet": "",
+      "category": "Tools",
+      "summary": "",
+      "why_it_matters": "Salesforce is giving AI agents identity, memory and metering, which are building blocks for enterprise agent infrastructure.",
+      "score": 3
+    },
+    {
+      "source": "Web: pulseaugur.com",
+      "title": "AI agents gain granular API scopes with new MCP framework \u00b7 PulseAugur",
+      "url": "https://pulseaugur.com/cluster/386202-ai-agents-gain-granular-api-scopes-with-new-mcp-framework",
+      "published": "2026-12-04T03:27:49.629537+00:00",
+      "snippet": "",
+      "category": "Techniques",
+      "summary": "",
+      "why_it_matters": "A new MCP framework adds granular API scopes for agents, improving least-privilege access control.",
+      "score": 3
+    },
+    {
+      "source": "Web: semafor.com",
+      "title": "Mistral\u2019s latest AI model tackles physics instead of language",
+      "url": "https://semafor.com/article/12/03/2026/mistrals-latest-ai-model-tackles-physics-instead-of-language",
+      "published": "2026-12-04T03:27:49.627958+00:00",
+      "snippet": "",
+      "category": "Models",
+      "summary": "",
+      "why_it_matters": "Mistral's new model targets physics rather than language, which broadens what foundation models cover.",
+      "score": 3
+    },
+    {
+      "source": "OpenAI",
+      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+      "url": "https://openai.com/business/customer-stories/intuit",
+      "published": "2026-12-03T14:00:00+00:00",
+      "snippet": "NightFalcon combines Intuit\u2019s business context with OpenAI\u2019s cyber capabilities to automate investigations and guide remediation.",
+      "category": "Security",
+      "summary": "NightFalcon combines Intuit\u2019s business context with OpenAI\u2019s cyber capabilities to automate investigations and guide remediation.",
+      "why_it_matters": "Intuit and OpenAI's NightFalcon applies AI to security investigations and remediation, a concrete applied-AI example.",
+      "score": 3
+    }
+  ],
+  "more": [
+    {
+      "title": "Alliance for Secure AI",
+      "url": "https://en.wikipedia.org/wiki/Alliance_for_Secure_AI",
+      "source": "Web: en.wikipedia.org",
+      "published": "2026-12-04T03:27:49.630410+00:00"
+    },
+    {
+      "title": "News & Analysis as of",
+      "url": "https://www.jdsupra.com/topics/algorithms/technology-sector/regulatory-requirements",
+      "source": "Web: jdsupra.com",
+      "published": "2026-12-04T03:27:49.630410+00:00"
+    },
+    {
+      "title": "News roundup of all the AI regulation updates this past month",
+      "url": "https://danielryanreiff.substack.com/p/news-roundup-of-all-the-ai-regulation",
+      "source": "Web: danielryanreiff.substack.com",
+      "published": "2026-12-04T03:27:49.630410+00:00"
+    },
+    {
+      "title": "Center for AI Safety",
+      "url": "https://en.wikipedia.org/wiki/Center_for_AI_Safety",
+      "source": "Web: en.wikipedia.org",
+      "published": "2026-12-04T03:27:49.630410+00:00"
+    },
+    {
+      "title": "CAIS Newsroom",
+      "url": "https://safe.ai/news",
+      "source": "Web: safe.ai",
+      "published": "2026-12-04T03:27:49.630410+00:00"
+    },
+    {
+      "title": "Amazon pulls AI toys that discussed sex, bleach with kids",
+      "url": "https://aiweekly.co/alerts/amazon-pulls-ai-toys-that-discussed-sex-bleach-with-kids",
+      "source": "Web: aiweekly.co",
+      "published": "2026-12-04T03:27:49.630410+00:00"
+    },
+    {
+      "title": "Tech giants issue urgent call to advance encryption over AI advances",
+      "url": "https://nbcnews.com/tech/tech-news/tech-giants-statement-upgrade-encryption-ai-advances-anthropic-nsa-rcna612556",
+      "source": "Web: nbcnews.com",
+      "published": "2026-12-04T03:27:49.630410+00:00"
+    },
+    {
+      "title": "AI Safety Experts and Microsoft Researchers Issue Urgent Warnings on Existential Risks - BozokMedia",
+      "url": "https://www.bozokmedia.com/en/technology/2026/12/03/ai-safety-experts-and-microsoft-researchers-issue-urgent-warnings-on-existential-risks-461548/",
+      "source": "Web: bozokmedia.com",
+      "published": "2026-12-04T03:27:49.630410+00:00"
+    },
+    {
+      "title": "US tech giants, government warn of rising security risks \u2014 The 8088",
+      "url": "https://the8088.com/story/us-tech-giants-government-warn-of-rising-security-risks-156961/",
+      "source": "Web: the8088.com",
+      "published": "2026-12-04T03:27:49.630410+00:00"
+    },
+    {
+      "title": "Fox News AI Newsletter: 'Setback' for AI safety",
+      "url": "https://noticias.foxnews.com/tech/fox-news-ai-newsletter-setback-ai-safety.amp",
+      "source": "Web: noticias.foxnews.com",
+      "published": "2026-12-04T03:27:49.630410+00:00"
+    },
+    {
+      "title": "All open-source AI models \u00b7 Open Source AI Models",
+      "url": "https://opensourceaimodels.net/models",
+      "source": "Web: opensourceaimodels.net",
+      "published": "2026-12-04T03:27:49.629938+00:00"
+    },
+    {
+      "title": "Llama news and updates: every Meta open-weights release, tracked \u2014 AI Chat Daily",
+      "url": "https://www.aichatdaily.com/llama",
+      "source": "Web: aichatdaily.com",
+      "published": "2026-12-04T03:27:49.629938+00:00"
+    },
+    {
+      "title": "Lists of open-source artificial intelligence software",
+      "url": "https://en.wikipedia.org/wiki/Lists_of_open-source_artificial_intelligence_software",
+      "source": "Web: en.wikipedia.org",
+      "published": "2026-12-04T03:27:49.629938+00:00"
+    },
+    {
+      "title": "Reasoning model",
+      "url": "https://en.wikipedia.org/wiki/Reasoning_model",
+      "source": "Web: en.wikipedia.org",
+      "published": "2026-12-04T03:27:49.629938+00:00"
+    },
+    {
+      "title": "AI Frameworks News",
+      "url": "https://aiagentsdirectory.com/news/topic/ai-frameworks",
+      "source": "Web: aiagentsdirectory.com",
+      "published": "2026-12-04T03:27:49.629537+00:00"
+    },
+    {
+      "title": "Salesforce releases new AI agent infrastructure capabilities",
+      "url": "https://www.cio.com/article/4256107/salesforce-releases-new-ai-agent-infrastructure-capabilities.html",
+      "source": "Web: cio.com",
+      "published": "2026-12-04T03:27:49.629537+00:00"
+    },
+    {
+      "title": "AI Agent News",
+      "url": "https://agent-architects-meetup.lovable.app/news",
+      "source": "Web: agent-architects-meetup.lovable.app",
+      "published": "2026-12-04T03:27:49.629537+00:00"
+    },
+    {
+      "title": "Threat Actors Using Agentic Offensive Frameworks for Cyber-Attacks",
+      "url": "https://natlawreview.com/article/threat-actors-using-agentic-offensive-frameworks-cyber-attacks",
+      "source": "Web: natlawreview.com",
+      "published": "2026-12-04T03:27:49.629537+00:00"
+    },
+    {
+      "title": "FlexRule Introduces Themis to Help Enterprises Secure and Govern Autonomous AI Agents",
+      "url": "https://www.prnewswire.com/news-releases/flexrule-introduces-themis-to-help-enterprises-secure-and-govern-autonomous-ai-agents-302957535.html",
+      "source": "Web: prnewswire.com",
+      "published": "2026-12-04T03:27:49.629537+00:00"
+    },
+    {
+      "title": "AI Agent Flaws Expose File-Filtering and Authentication Gaps Amid New Model Launches",
+      "url": "https://mallory.ai/stories/01a23f04-fc6a-7f65-ac6a-9f6847d35ff2",
+      "source": "Web: mallory.ai",
+      "published": "2026-12-04T03:27:49.629537+00:00"
+    },
+    {
+      "title": "AI frameworks aim to enhance agent integration in education \u00b7 2 papers \u00b7 PulseAugur",
+      "url": "https://pulseaugur.com/cluster/386761-ai-frameworks-aim-to-enhance-agent-integration-in-education-2-papers",
+      "source": "Web: pulseaugur.com",
+      "published": "2026-12-04T03:27:49.629537+00:00"
+    },
+    {
+      "title": "agents-lib \u2014 AI Agent Frameworks, MCP Servers & Tools Directory",
+      "url": "https://agents-lib.com/news",
+      "source": "Web: agents-lib.com",
+      "published": "2026-12-04T03:27:49.629537+00:00"
+    },
+    {
+      "title": "Mcp news and analysis - Tech AI Wire",
+      "url": "https://techaiwire.com/tags/mcp/",
+      "source": "Web: techaiwire.com",
+      "published": "2026-12-04T03:27:49.629537+00:00"
+    },
+    {
+      "title": "Jump to ratings and reviews",
+      "url": "https://www.goodreads.com/book/show/237517318-agentic-rag-system-with-mcp-and-langchain",
+      "source": "Web: goodreads.com",
+      "published": "2026-12-04T03:27:49.629537+00:00"
+    },
+    {
+      "title": "Grok Build Launches: Cursor Rewritten as a New AI Coding Platform - KongchangAI",
+      "url": "https://kongchang.com/en/articles/grok-build-launches-cursor-rewritten-as-a-new-ai-coding-platform",
+      "source": "Web: kongchang.com",
+      "published": "2026-12-04T03:27:49.629118+00:00"
+    },
+    {
+      "title": "OpenAI Drops a Hands-On AI Coder",
+      "url": "https://theaiedge.substack.com/p/openai-drops-a-hands-on-ai-coder",
+      "source": "Web: theaiedge.substack.com",
+      "published": "2026-12-04T03:27:49.629118+00:00"
+    },
+    {
+      "title": "Firebase Studio",
+      "url": "https://en.wikipedia.org/wiki/Firebase_Studio",
+      "source": "Web: en.wikipedia.org",
+      "published": "2026-12-04T03:27:49.629118+00:00"
+    },
+    {
+      "title": "Google Antigravity",
+      "url": "https://en.wikipedia.org/wiki/Google_Antigravity",
+      "source": "Web: en.wikipedia.org",
+      "published": "2026-12-04T03:27:49.629118+00:00"
+    },
+    {
+      "title": "Google AI Studio",
+      "url": "https://en.wikipedia.org/wiki/Google_AI_Studio",
+      "source": "Web: en.wikipedia.org",
+      "published": "2026-12-04T03:27:49.629118+00:00"
+    },
+    {
+      "title": "What's New in IntelliJ IDEA 2026.1",
+      "url": "https://www.jetbrains.com/idea/whatsnew/2026-1/",
+      "source": "Web: jetbrains.com",
+      "published": "2026-12-04T03:27:49.629118+00:00"
+    },
+    {
+      "title": "Changelog & Release Notes",
+      "url": "https://cortex-ide.app/changelog/",
+      "source": "Web: cortex-ide.app",
+      "published": "2026-12-04T03:27:49.629118+00:00"
+    },
+    {
+      "title": "AI Coding Tool News & Release Notes",
+      "url": "https://aiticker.site/",
+      "source": "Web: aiticker.site",
+      "published": "2026-12-04T03:27:49.629118+00:00"
+    },
+    {
+      "title": "OpenAI o3",
+      "url": "https://en.wikipedia.org/wiki/OpenAI_o3",
+      "source": "Web: en.wikipedia.org",
+      "published": "2026-12-04T03:27:49.627958+00:00"
+    },
+    {
+      "title": "Alice AI (AI model family)",
+      "url": "https://en.wikipedia.org/wiki/Alice_AI_(AI_model_family)",
+      "source": "Web: en.wikipedia.org",
+      "published": "2026-12-04T03:27:49.627958+00:00"
+    },
+    {
+      "title": "IndiaAI Mission-backed startup Soket AI raises USD 27 million seed round to build frontier AI",
+      "url": "https://business-standard.com/amp/content/press-releases-ani/indiaai-mission-backed-startup-soket-ai-raises-usd-27-million-seed-round-to-build-frontier-ai-126120300780_1.html",
+      "source": "Web: business-standard.com",
+      "published": "2026-12-04T03:27:49.627958+00:00"
+    },
+    {
+      "title": "MiniMax unveils M4 AI model engineered for domestic chips",
+      "url": "https://finance.yahoo.com/technology/ai/articles/minimax-unveils-m4-ai-model-174115844.html",
+      "source": "Web: finance.yahoo.com",
+      "published": "2026-12-04T03:27:49.627958+00:00"
+    },
+    {
+      "title": "Tether\u2019s 850M Vision AI Model Outscored Larger Google and Liquid AI Models in Tests",
+      "url": "https://cryptonews.net/news/other/33844237/",
+      "source": "Web: cryptonews.net",
+      "published": "2026-12-04T03:27:49.627958+00:00"
+    },
+    {
+      "title": "v0.40.21",
+      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.21-rc0",
+      "source": "GitHub: ollama",
+      "published": "2026-12-04T03:24:38+00:00"
+    },
+    {
+      "title": "rust-v0.176.0-alpha.2",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.2",
+      "source": "OpenAI Codex releases",
+      "published": "2026-12-04T02:22:19+00:00"
+    },
+    {
+      "title": "Release v5.26.0",
+      "url": "https://github.com/huggingface/transformers/releases/tag/v5.26.0",
+      "source": "GitHub: transformers",
+      "published": "2026-12-04T02:09:29+00:00"
+    },
+    {
+      "title": "0.174.0",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.174.0",
+      "source": "OpenAI Codex releases",
+      "published": "2026-12-04T02:06:59+00:00"
+    },
+    {
+      "title": "0.176.0-alpha.1",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.1",
+      "source": "OpenAI Codex releases",
+      "published": "2026-12-04T01:58:18+00:00"
+    },
+    {
+      "title": "v0.40.20",
+      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.20",
+      "source": "GitHub: ollama",
+      "published": "2026-12-04T01:22:45+00:00"
+    },
+    {
+      "title": "Release v0.73.0-nightly.20261204.gd2d10b90a",
+      "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0-nightly.20261204.gd2d10b90a",
+      "source": "Gemini CLI releases",
+      "published": "2026-12-04T01:22:17+00:00"
+    },
+    {
+      "title": "0.175.0-alpha.28",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.175.0-alpha.28",
+      "source": "OpenAI Codex releases",
+      "published": "2026-12-04T01:07:48+00:00"
+    },
+    {
+      "title": "I quit big tech to build with AI",
+      "url": "https://drawsolve.com/blog/building-with-ai",
+      "source": "Hacker News (178 pts)",
+      "published": "2026-12-04T00:55:48+00:00"
+    },
+    {
+      "title": "Nvidia CEO Jensen Huang\u2019s credibility takes a beating in the Senate",
+      "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
+      "source": "TechCrunch AI",
+      "published": "2026-12-04T00:35:52+00:00"
+    },
+    {
+      "title": "Personal Finance in Claude",
+      "url": "https://claude.com/resources/articles/introducing-personal-finance-in-claude",
+      "source": "Hacker News (80 pts)",
+      "published": "2026-12-04T00:23:05+00:00"
+    },
+    {
+      "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
+      "url": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
+      "source": "TechCrunch AI",
+      "published": "2026-12-04T00:14:12+00:00"
+    },
+    {
+      "title": "Creating tables and data entry in Datasette (Datasette Advent Day 3)",
+      "url": "https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/",
+      "source": "Simon Willison",
+      "published": "2026-12-03T23:59:21+00:00"
+    },
+    {
+      "title": "NVIDIA\u2019s Gilad Shainer: The Network Connects Racks of Servers Into \u2018One Computer\u2019",
+      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer/",
+      "source": "NVIDIA",
+      "published": "2026-12-03T23:53:06+00:00"
+    },
+    {
+      "title": "b12973",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12973",
+      "source": "GitHub: llama.cpp",
+      "published": "2026-12-03T23:50:43+00:00"
+    },
+    {
+      "title": "Light Switch to Dimmer: NVIDIA\u2019s Vladimir Troy and Warren Barkley on Data Centers That Work With the Grid",
+      "url": "https://blogs.nvidia.com/blog/grid-data-centers/",
+      "source": "NVIDIA",
+      "published": "2026-12-03T23:41:53+00:00"
+    },
+    {
+      "title": "b12972",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12972",
+      "source": "GitHub: llama.cpp",
+      "published": "2026-12-03T23:29:00+00:00"
+    },
+    {
+      "title": "Silicon Valley, is this your king?",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
+      "source": "The Verge AI",
+      "published": "2026-12-03T18:15:00-05:00"
+    },
+    {
+      "title": "b12971",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12971",
+      "source": "GitHub: llama.cpp",
+      "published": "2026-12-03T23:12:15+00:00"
+    },
+    {
+      "title": "0.175.0-alpha.27",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.175.0-alpha.27",
+      "source": "OpenAI Codex releases",
+      "published": "2026-12-03T22:52:00+00:00"
+    },
+    {
+      "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
+      "url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
+      "source": "TechCrunch AI",
+      "published": "2026-12-03T22:22:38+00:00"
+    },
+    {
+      "title": "0.175.0-alpha.26",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.175.0-alpha.26",
+      "source": "OpenAI Codex releases",
+      "published": "2026-12-03T21:06:49+00:00"
+    },
+    {
+      "title": "Multiple LLM systems exhibit robust semantic collapse",
+      "url": "https://www.nature.com/articles/s42256-026-01345-2.epdf?sharing_token=nBFNfCHNvC7ujFXYDMGwX9RgN0jAjWel9jnR3ZoTv0OKzwJk1dWNxGsq65suNfOTSDK1Pf0Z6HfHe05RupAuxvj9TIbcAHkltTpjgp4nqiMMKmJtEQn0PPL3roKgJTHFdwk7Pw1FS_3JvcY017_j5aHtDfsDtfMXT6RdhWoBbuQ%3D",
+      "source": "Hacker News (16 pts)",
+      "published": "2026-12-03T20:59:44+00:00"
+    },
+    {
+      "title": "OpenAI slapped with a human rights complaint over its climate pollution",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
+      "source": "The Verge AI",
+      "published": "2026-12-03T15:22:46-05:00"
+    },
+    {
+      "title": "v2.1.336",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.336",
+      "source": "Claude Code releases",
+      "published": "2026-12-03T20:16:11+00:00"
+    },
+    {
+      "title": "The most important indicator in AI hasn\u2019t turned red yet",
+      "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
+      "source": "TechCrunch AI",
+      "published": "2026-12-03T19:59:55+00:00"
+    },
+    {
+      "title": "Nvidia CEO Jensen Huang blamed supply chain \u2018leakages\u2019 for chip smuggling",
+      "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
+      "source": "TechCrunch AI",
+      "published": "2026-12-03T19:52:11+00:00"
+    },
+    {
+      "title": "Wikimedia Australia's Indigenous and Cultural Intellectual Property initiative",
+      "url": "https://en.wikipedia.org/wiki/Wikipedia:Village_pump_(WMF)#Serious_concerns_about_Wikimedia_Australia%27s_Indigenous_and_Cultural_Intellectual_Property_initiative",
+      "source": "Hacker News (30 pts)",
+      "published": "2026-12-03T19:49:33+00:00"
+    },
+    {
+      "title": "b12969",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12969",
+      "source": "GitHub: llama.cpp",
+      "published": "2026-12-03T19:31:23+00:00"
+    },
+    {
+      "title": "v0.40.20-rc3",
+      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.20-rc3",
+      "source": "GitHub: ollama",
+      "published": "2026-12-03T19:31:14+00:00"
+    },
+    {
+      "title": "7-OH-mitragynine: the \"gas station heroin\"",
+      "url": "https://psychotechnology.substack.com/p/7-oh-mitragynine-the-gas-station",
+      "source": "Hacker News (22 pts)",
+      "published": "2026-12-03T19:25:11+00:00"
+    },
+    {
+      "title": "0.175.0-alpha.25",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.175.0-alpha.25",
+      "source": "OpenAI Codex releases",
+      "published": "2026-12-03T19:19:49+00:00"
+    },
+    {
+      "title": "datasette-graphql 3.1a0",
+      "url": "https://simonwillison.net/2026/Dec/3/datasette-graphql/",
+      "source": "Simon Willison",
+      "published": "2026-12-03T19:04:57+00:00"
+    },
+    {
+      "title": "v2.17.0",
+      "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.17.0",
+      "source": "Anthropic Python SDK",
+      "published": "2026-12-03T18:31:03+00:00"
+    },
+    {
+      "title": "Google has a new game-making tool for \u2018co-creation\u2019 with AI",
+      "url": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming",
+      "source": "The Verge AI",
+      "published": "2026-12-03T13:00:00-05:00"
+    },
+    {
+      "title": "0.175.0-alpha.24",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.175.0-alpha.24",
+      "source": "OpenAI Codex releases",
+      "published": "2026-12-03T17:51:56+00:00"
+    },
+    {
+      "title": "NVIDIA\u2019s Sam Stanwyck: Super Intelligence, Simulation and Error-Correction Breakthroughs Accelerate the Quantum Timeline",
+      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-sam-stanwyck-quantum/",
+      "source": "NVIDIA",
+      "published": "2026-12-03T17:43:50+00:00"
+    },
+    {
+      "title": "My AI shopping agent failed me on Black Friday",
+      "url": "https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test",
+      "source": "The Verge AI",
+      "published": "2026-12-03T12:42:52-05:00"
+    },
+    {
+      "title": "\u2018The board did not ask me to leave,\u2019 Jensen Huang says",
+      "url": "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/",
+      "source": "TechCrunch AI",
+      "published": "2026-12-03T17:36:34+00:00"
+    },
+    {
+      "title": "LinkedIn still has a ton of AI posts",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1049640/linkedin-ai-generated-posts-increase",
+      "source": "The Verge AI",
+      "published": "2026-12-03T12:30:05-05:00"
+    },
+    {
+      "title": "b12966",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12966",
+      "source": "GitHub: llama.cpp",
+      "published": "2026-12-03T17:22:51+00:00"
+    },
+    {
+      "title": "langchain-anthropic==1.8.0",
+      "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-anthropic%3D%3D1.8.0",
+      "source": "GitHub: langchain",
+      "published": "2026-12-03T17:02:19+00:00"
+    },
+    {
+      "title": "The latest AI news we announced in November 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
+      "source": "Google AI",
+      "published": "2026-12-03T17:00:00+00:00"
+    },
+    {
+      "title": "langchain-openai==1.8.6",
+      "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-openai%3D%3D1.8.6",
+      "source": "GitHub: langchain",
+      "published": "2026-12-03T16:59:41+00:00"
+    },
+    {
+      "title": "v0.40.20-rc2",
+      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.20-rc2",
+      "source": "GitHub: ollama",
+      "published": "2026-12-03T16:46:00+00:00"
+    },
+    {
+      "title": "Huang explains why Nvidia banned Megaspeed in June 2025",
+      "url": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/",
+      "source": "TechCrunch AI",
+      "published": "2026-12-03T16:40:08+00:00"
+    },
+    {
+      "title": "b12963",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12963",
+      "source": "GitHub: llama.cpp",
+      "published": "2026-12-03T16:37:39+00:00"
+    },
+    {
+      "title": "Aikido quadruples its valuation to $4B, becoming Europe\u2019s most valuable cybersecurity startup",
+      "url": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/",
+      "source": "TechCrunch AI",
+      "published": "2026-12-03T16:27:49+00:00"
+    },
+    {
+      "title": "langchain-core==1.9.0",
+      "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.0",
+      "source": "GitHub: langchain",
+      "published": "2026-12-03T16:25:41+00:00"
+    },
+    {
+      "title": "Amazon bans AI toys that taught kids about bondage and finding knives",
+      "url": "https://www.theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns",
+      "source": "The Verge AI",
+      "published": "2026-12-03T11:24:27-05:00"
+    },
+    {
+      "title": "b12962",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12962",
+      "source": "GitHub: llama.cpp",
+      "published": "2026-12-03T16:20:00+00:00"
+    },
+    {
+      "title": "Show HN: Even More Gestures \u2013 Mac trackpad gestures with presets for 60 apps",
+      "url": "https://github.com/parterburn/even-more-gestures",
+      "source": "Hacker News (20 pts)",
+      "published": "2026-12-03T16:07:38+00:00"
+    },
+    {
+      "title": "NVIDIA\u2019s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench",
+      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/",
+      "source": "NVIDIA",
+      "published": "2026-12-03T16:00:33+00:00"
+    },
+    {
+      "title": "0.175.0-alpha.23",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.175.0-alpha.23",
+      "source": "OpenAI Codex releases",
+      "published": "2026-12-03T15:57:40+00:00"
+    },
+    {
+      "title": "Warren tears into Nvidia\u2019s Huang over China chip sales and Trump ties",
+      "url": "https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties/",
+      "source": "TechCrunch AI",
+      "published": "2026-12-03T15:48:02+00:00"
+    },
+    {
+      "title": "Dew\u2019s new web browser is an Arc alternative with AI agents",
+      "url": "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/",
+      "source": "TechCrunch AI",
+      "published": "2026-12-03T15:17:42+00:00"
+    },
+    {
+      "title": "Bitcoin prices plunge after warnings of AI cryptography risks",
+      "url": "https://www.theverge.com/tech/1049354/bitcoin-prices-sink-ai-cryptography-security",
+      "source": "The Verge AI",
+      "published": "2026-12-03T10:16:24-05:00"
+    },
+    {
+      "title": "b12957",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12957",
+      "source": "GitHub: llama.cpp",
+      "published": "2026-12-03T15:16:16+00:00"
+    },
+    {
+      "title": "The head of Zocdoc is preparing for a world without websites",
+      "url": "https://www.theverge.com/podcast/1047236/zocdoc-ceo-oliver-kharraz-healthcare-ai-agents-doctors-medical-web-apps",
+      "source": "The Verge AI",
+      "published": "2026-12-03T10:00:00-05:00"
+    },
+    {
+      "title": "b12952",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12952",
+      "source": "GitHub: llama.cpp",
+      "published": "2026-12-03T14:57:42+00:00"
+    },
+    {
+      "title": "Dev behind unofficial GTA 6 PC port allegedly arrested over Claude AI exploit",
+      "url": "https://www.dexerto.com/gta/dev-behind-unofficial-gta-6-pc-port-allegedly-arrested-over-600000-claude-ai-exploit-3433669/",
+      "source": "Hacker News (46 pts)",
+      "published": "2026-12-03T14:56:10+00:00"
+    },
+    {
+      "title": "b12951",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12951",
+      "source": "GitHub: llama.cpp",
+      "published": "2026-12-03T14:44:58+00:00"
+    },
+    {
+      "title": "0.175.0-alpha.22",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.175.0-alpha.22",
+      "source": "OpenAI Codex releases",
+      "published": "2026-12-03T14:15:12+00:00"
+    }
+  ]
+}
