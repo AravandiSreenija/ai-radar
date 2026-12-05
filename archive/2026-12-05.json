@@ -1,0 +1,570 @@
+{
+  "date": "2026-12-05",
+  "label": "Saturday, 05 December 2026",
+  "note": "Curated by claude-sonnet-5-5. Window: last 24h. Web search added 26 candidates.",
+  "sources_ok": 33,
+  "sources_failed": [
+    "Microsoft AI",
+    "VentureBeat AI",
+    "Reddit r/LocalLLaMA",
+    "Reddit r/MachineLearning"
+  ],
+  "items": [
+    {
+      "source": "Hacker News (203 pts)",
+      "title": "OpenAI: Smooth four-dimensional Poincar\u00e9 conjecture disproved [pdf]",
+      "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+      "published": "2026-12-05T01:56:13+00:00",
+      "snippet": "",
+      "category": "Research",
+      "summary": "",
+      "why_it_matters": "OpenAI reportedly disproved the smooth four-dimensional Poincar\u00e9 conjecture, a notable claim about AI-driven mathematical discovery that drew heavy discussion.",
+      "score": 5
+    },
+    {
+      "source": "GitHub: transformers",
+      "title": "Release v5.26.0",
+      "url": "https://github.com/huggingface/transformers/releases/tag/v5.26.0",
+      "published": "2026-12-04T12:19:57+00:00",
+      "snippet": "New Model additions Qwen4 Qwen4 is a model that combines Gated DeltaNet and Qwen Sparse Attention with GatedResidual connections and a dense SwiGLU feed-forward network. In Hugging Face Transformers, Qwen4ForCausalLM handles text generation, and Qwen4ForConditionalGeneration handles image and video inputs. The documentation shows usage with the Qwen/Qwen4-27B checkpoint. Links: Documentation Add q",
+      "category": "Models",
+      "summary": "New Model additions Qwen4 Qwen4 is a model that combines Gated DeltaNet and Qwen Sparse Attention with GatedResidual connections and a dense SwiGLU feed-forward network. In Hugging Face Transformers, Qwen4ForCausalLM handles text...",
+      "why_it_matters": "Transformers v5.26.0 adds Qwen4, a new architecture combining Gated DeltaNet and sparse attention, so it's directly usable by practitioners.",
+      "score": 5
+    },
+    {
+      "source": "Web: tomshardware.com",
+      "title": "Nvidia debuts new AI models at GTC Washington, including Nemotron 4 Super and Jev-like decision model \u2014 \u2018own your own intelligence,\u2019 company says in the wake of heightened export controls",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-debuts-new-ai-models-at-gtc-washington-including-nemotron-4-super-and-jev-like-decision-model-own-your-own-intelligence-company-says-in-the-wake-of-heightened-export-controls",
+      "published": "2026-12-04T11:01:28.445769+00:00",
+      "snippet": "",
+      "category": "Models",
+      "summary": "",
+      "why_it_matters": "Nvidia announced new models at GTC Washington, including Nemotron 4 Super, and framed them around owning your own intelligence amid export controls.",
+      "score": 4
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+      "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+      "published": "2026-12-04T21:02:42+00:00",
+      "snippet": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
+      "category": "Safety",
+      "summary": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
+      "why_it_matters": "Apollo Research says OpenAI is restricting independent evaluators in its pilot, which bears on how much frontier-model safety testing can be trusted.",
+      "score": 4
+    },
+    {
+      "source": "Web: forbes.com",
+      "title": "CISA Warns Of AI Agent Attacks On Government And Critical Infrastructure",
+      "url": "https://www.forbes.com/sites/larsdaniel/2026/12/03/cisa-warns-of-ai-agent-attacks-on-government-critical-infrastructure/",
+      "published": "2026-12-04T11:01:28.447125+00:00",
+      "snippet": "",
+      "category": "Security",
+      "summary": "",
+      "why_it_matters": "CISA warns of AI agent attacks on government and critical infrastructure, relevant to anyone deploying agents.",
+      "score": 4
+    },
+    {
+      "source": "The Verge AI",
+      "title": "DoorDash systems were hacked using \u2018automated AI tools\u2019",
+      "url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
+      "published": "2026-12-04T08:57:34-05:00",
+      "snippet": "DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in November. According to the notice released by DoorDash, hackers accessed its systems using \"automated AI tools,\" and users who have had their information exposed have been directly contacted. \"The user data impacted [\u2026]",
+      "category": "Security",
+      "summary": "DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in November. According to the notice released by DoorDash, hackers accessed its systems using \"automated AI...",
+      "why_it_matters": "DoorDash says attackers used automated AI tools in a breach, a concrete example of AI-assisted attacks.",
+      "score": 3
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "OpenAI\u2019s annualized revenue reportedly hovers at $50B",
+      "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+      "published": "2026-12-05T00:14:47+00:00",
+      "snippet": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
+      "category": "Industry",
+      "summary": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
+      "why_it_matters": "OpenAI's annualized revenue is reportedly flat at about $50B, with a billing issue on its two new frontier models.",
+      "score": 3
+    },
+    {
+      "source": "Web: cio.com",
+      "title": "Salesforce releases new AI agent infrastructure capabilities",
+      "url": "https://www.cio.com/article/4256107/salesforce-releases-new-ai-agent-infrastructure-capabilities.html",
+      "published": "2026-12-04T11:01:28.447125+00:00",
+      "snippet": "",
+      "category": "Tools",
+      "summary": "",
+      "why_it_matters": "Salesforce released new AI agent infrastructure capabilities for building and running enterprise agents.",
+      "score": 3
+    },
+    {
+      "source": "Hugging Face",
+      "title": "Ash: a leading Physical AI model built for the edge",
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+      "published": "2026-12-04T15:30:06+00:00",
+      "snippet": "",
+      "category": "Models",
+      "summary": "",
+      "why_it_matters": "Ash is a Physical AI model built for edge deployment, relevant to on-device applied AI.",
+      "score": 3
+    },
+    {
+      "source": "Web: 9to5mac.com",
+      "title": "You can now build apps with AI coding agents in FileMaker Pro - 9to5Mac",
+      "url": "https://9to5mac.com/2026/12/02/you-can-now-build-apps-with-ai-coding-agents-in-filemaker-pro/",
+      "published": "2026-12-03T11:01:28.446725+00:00",
+      "snippet": "",
+      "category": "Tools",
+      "summary": "",
+      "why_it_matters": "FileMaker Pro now supports building apps with AI coding agents, bringing agentic coding to low-code workflows.",
+      "score": 2
+    }
+  ],
+  "more": [
+    {
+      "title": "Alliance for Secure AI",
+      "url": "https://en.wikipedia.org/wiki/Alliance_for_Secure_AI",
+      "source": "Web: en.wikipedia.org",
+      "published": "2026-12-05T11:01:28.448033+00:00"
+    },
+    {
+      "title": "Beyond Nvidia, Democrats set their sights on preventing AI\u2019s worst harms",
+      "url": "https://www.news4jax.com/business/2026/12/04/beyond-nvidia-democrats-set-their-sights-on-preventing-ais-worst-harms/",
+      "source": "Web: news4jax.com",
+      "published": "2026-12-05T11:01:28.448033+00:00"
+    },
+    {
+      "title": "News & Analysis as of",
+      "url": "https://www.jdsupra.com/topics/algorithms/technology-sector/regulatory-requirements",
+      "source": "Web: jdsupra.com",
+      "published": "2026-12-05T11:01:28.448033+00:00"
+    },
+    {
+      "title": "News roundup of all the AI regulation updates this past month",
+      "url": "https://danielryanreiff.substack.com/p/news-roundup-of-all-the-ai-regulation",
+      "source": "Web: danielryanreiff.substack.com",
+      "published": "2026-12-05T11:01:28.448033+00:00"
+    },
+    {
+      "title": "Releases \u00b7 ggml-org/llama.cpp \u00b7 GitHub",
+      "url": "https://github.com/ggml-org/llama.cpp/releases",
+      "source": "Web: github.com",
+      "published": "2026-12-05T11:01:28.447593+00:00"
+    },
+    {
+      "title": "All open-source AI models \u00b7 Open Source AI Models",
+      "url": "https://opensourceaimodels.net/models",
+      "source": "Web: opensourceaimodels.net",
+      "published": "2026-12-05T11:01:28.447593+00:00"
+    },
+    {
+      "title": "Llama news and updates: every Meta open-weights release, tracked \u2014 AI Chat Daily",
+      "url": "https://www.aichatdaily.com/llama",
+      "source": "Web: aichatdaily.com",
+      "published": "2026-12-05T11:01:28.447593+00:00"
+    },
+    {
+      "title": "AI Frameworks News",
+      "url": "https://aiagentsdirectory.com/news/topic/ai-frameworks",
+      "source": "Web: aiagentsdirectory.com",
+      "published": "2026-12-05T11:01:28.447125+00:00"
+    },
+    {
+      "title": "AI Agent News",
+      "url": "https://agent-architects-meetup.lovable.app/news",
+      "source": "Web: agent-architects-meetup.lovable.app",
+      "published": "2026-12-05T11:01:28.447125+00:00"
+    },
+    {
+      "title": "#agentic-frameworks \u2014 news, CVEs and analysis \u00b7 ZeroHour",
+      "url": "https://zerohour.day/tag/agentic-frameworks",
+      "source": "Web: zerohour.day",
+      "published": "2026-12-05T11:01:28.447125+00:00"
+    },
+    {
+      "title": "Frameworks for AI agents",
+      "url": "https://aiagentnews.io/topics/frameworks",
+      "source": "Web: aiagentnews.io",
+      "published": "2026-12-05T11:01:28.447125+00:00"
+    },
+    {
+      "title": "Amazon Releases a Giant Coding AI That Anyone Can Download",
+      "url": "https://realpython.com/ai-news-weekly-2026-12-04",
+      "source": "Web: realpython.com",
+      "published": "2026-12-05T11:01:28.446725+00:00"
+    },
+    {
+      "title": "OpenAI Drops a Hands-On AI Coder",
+      "url": "https://theaiedge.substack.com/p/openai-drops-a-hands-on-ai-coder",
+      "source": "Web: theaiedge.substack.com",
+      "published": "2026-12-05T11:01:28.446725+00:00"
+    },
+    {
+      "title": "OpenAI o3",
+      "url": "https://en.wikipedia.org/wiki/OpenAI_o3",
+      "source": "Web: en.wikipedia.org",
+      "published": "2026-12-05T11:01:28.445769+00:00"
+    },
+    {
+      "title": "Alice AI (AI model family)",
+      "url": "https://en.wikipedia.org/wiki/Alice_AI_(AI_model_family)",
+      "source": "Web: en.wikipedia.org",
+      "published": "2026-12-05T11:01:28.445769+00:00"
+    },
+    {
+      "title": "AI Updates Today (December 2026)",
+      "url": "https://llm-stats.com/llm-updates",
+      "source": "Web: llm-stats.com",
+      "published": "2026-12-05T11:01:28.445769+00:00"
+    },
+    {
+      "title": "New AI Releases Daily \u2014 Models, Tools & Papers",
+      "url": "https://ai-tldr.dev/",
+      "source": "Web: ai-tldr.dev",
+      "published": "2026-12-05T11:01:28.445769+00:00"
+    },
+    {
+      "title": "AI Timeline",
+      "url": "https://nhlocal.github.io/AiTimeline/",
+      "source": "Web: nhlocal.github.io",
+      "published": "2026-12-05T11:01:28.445769+00:00"
+    },
+    {
+      "title": "b13005",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13005",
+      "source": "GitHub: llama.cpp",
+      "published": "2026-12-05T10:59:45+00:00"
+    },
+    {
+      "title": "Quoting Lawrence Lessig",
+      "url": "https://simonwillison.net/2026/Dec/5/lawrence-lessig/",
+      "source": "Simon Willison",
+      "published": "2026-12-05T06:14:18+00:00"
+    },
+    {
+      "title": "0.176.0-alpha.16",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.16",
+      "source": "OpenAI Codex releases",
+      "published": "2026-12-05T06:12:38+00:00"
+    },
+    {
+      "title": "b13004",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13004",
+      "source": "GitHub: llama.cpp",
+      "published": "2026-12-05T05:02:50+00:00"
+    },
+    {
+      "title": "v3.65.0",
+      "url": "https://github.com/openai/openai-python/releases/tag/v3.65.0",
+      "source": "OpenAI Python SDK",
+      "published": "2026-12-05T04:19:10+00:00"
+    },
+    {
+      "title": "0.176.0-alpha.15",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.15",
+      "source": "OpenAI Codex releases",
+      "published": "2026-12-05T04:01:06+00:00"
+    },
+    {
+      "title": "UBS: 3,302 billionaires now hold almost $20T wealth",
+      "url": "https://www.ubs.com/global/en/media/display-page-ndp/en-20261203-bar26.html",
+      "source": "Hacker News (46 pts)",
+      "published": "2026-12-05T03:53:54+00:00"
+    },
+    {
+      "title": "v3.64.0",
+      "url": "https://github.com/openai/openai-python/releases/tag/v3.64.0",
+      "source": "OpenAI Python SDK",
+      "published": "2026-12-05T02:59:33+00:00"
+    },
+    {
+      "title": "0.176.0-alpha.14",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.14",
+      "source": "OpenAI Codex releases",
+      "published": "2026-12-05T02:33:53+00:00"
+    },
+    {
+      "title": "The Woman Who \"Debunked\" the Claude-Alp\u00f6ge Riemann Proof",
+      "url": "https://jessesingal.substack.com/p/the-strange-dark-tale-of-the-woman",
+      "source": "Hacker News (35 pts)",
+      "published": "2026-12-05T01:54:12+00:00"
+    },
+    {
+      "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+      "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+      "source": "TechCrunch AI",
+      "published": "2026-12-05T01:29:08+00:00"
+    },
+    {
+      "title": "b13003",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13003",
+      "source": "GitHub: llama.cpp",
+      "published": "2026-12-05T01:28:38+00:00"
+    },
+    {
+      "title": "Release v0.73.0-nightly.20261205.g8ba1fdb29",
+      "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0-nightly.20261205.g8ba1fdb29",
+      "source": "Gemini CLI releases",
+      "published": "2026-12-05T01:19:21+00:00"
+    },
+    {
+      "title": "OpenAI math papers: exotic four-spheres, smooth Poincar\u00e9 conjecture false",
+      "url": "https://github.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026",
+      "source": "Hacker News (97 pts)",
+      "published": "2026-12-05T01:08:51+00:00"
+    },
+    {
+      "title": "My OpenAI Dot made a discovery without me asking",
+      "url": "https://echo.ls/dots-cwc/",
+      "source": "Hacker News (617 pts)",
+      "published": "2026-12-05T00:32:42+00:00"
+    },
+    {
+      "title": "0.176.0-alpha.13",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.13",
+      "source": "OpenAI Codex releases",
+      "published": "2026-12-05T00:27:36+00:00"
+    },
+    {
+      "title": "Talk Python: Hello Python 3.15, now we can use 3.11",
+      "url": "https://simonwillison.net/2026/Dec/4/talk-python/",
+      "source": "Simon Willison",
+      "published": "2026-12-04T23:54:46+00:00"
+    },
+    {
+      "title": "b13002",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13002",
+      "source": "GitHub: llama.cpp",
+      "published": "2026-12-04T23:39:55+00:00"
+    },
+    {
+      "title": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)",
+      "url": "https://simonwillison.net/2026/Dec/4/datasette-lite/",
+      "source": "Simon Willison",
+      "published": "2026-12-04T23:34:10+00:00"
+    },
+    {
+      "title": "v0.40.22-rc0",
+      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.22-rc0",
+      "source": "GitHub: ollama",
+      "published": "2026-12-04T23:15:13+00:00"
+    },
+    {
+      "title": "b13001",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13001",
+      "source": "GitHub: llama.cpp",
+      "published": "2026-12-04T23:10:12+00:00"
+    },
+    {
+      "title": "0.176.0-alpha.12",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.12",
+      "source": "OpenAI Codex releases",
+      "published": "2026-12-04T23:01:20+00:00"
+    },
+    {
+      "title": "How to find and upgrade SSH and PGP keys using P\u2011256, ED25519, and Curve25519",
+      "url": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys",
+      "source": "Hacker News (272 pts)",
+      "published": "2026-12-04T22:28:51+00:00"
+    },
+    {
+      "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+      "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+      "source": "TechCrunch AI",
+      "published": "2026-12-04T22:07:35+00:00"
+    },
+    {
+      "title": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
+      "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
+      "source": "Hacker News (195 pts)",
+      "published": "2026-12-04T22:01:24+00:00"
+    },
+    {
+      "title": "b13000",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13000",
+      "source": "GitHub: llama.cpp",
+      "published": "2026-12-04T21:58:20+00:00"
+    },
+    {
+      "title": "b12999",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12999",
+      "source": "GitHub: llama.cpp",
+      "published": "2026-12-04T21:43:14+00:00"
+    },
+    {
+      "title": "langchain==1.5.3.dev1",
+      "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain%3D%3D1.5.3.dev1",
+      "source": "GitHub: langchain",
+      "published": "2026-12-04T21:43:11+00:00"
+    },
+    {
+      "title": "0.176.0-alpha.11",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.11",
+      "source": "OpenAI Codex releases",
+      "published": "2026-12-04T21:37:37+00:00"
+    },
+    {
+      "title": "Post-Quantum GitHub SSH",
+      "url": "https://bauer.codes/post/2026/12/post-quantum-github-ssh/",
+      "source": "Hacker News (54 pts)",
+      "published": "2026-12-04T21:29:43+00:00"
+    },
+    {
+      "title": "b12997",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12997",
+      "source": "GitHub: llama.cpp",
+      "published": "2026-12-04T21:26:14+00:00"
+    },
+    {
+      "title": "langchain-openai==1.8.7",
+      "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-openai%3D%3D1.8.7",
+      "source": "GitHub: langchain",
+      "published": "2026-12-04T21:18:45+00:00"
+    },
+    {
+      "title": "langchain-anthropic==1.9.0",
+      "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-anthropic%3D%3D1.9.0",
+      "source": "GitHub: langchain",
+      "published": "2026-12-04T21:15:19+00:00"
+    },
+    {
+      "title": "langchain-core==1.9.1",
+      "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.1",
+      "source": "GitHub: langchain",
+      "published": "2026-12-04T21:00:22+00:00"
+    },
+    {
+      "title": "Show HN: AI tools that run in browser via WebGPU with no uploads",
+      "url": "https://offlaneai.com/",
+      "source": "Hacker News (33 pts)",
+      "published": "2026-12-04T20:58:12+00:00"
+    },
+    {
+      "title": "langchain-core==1.9.0",
+      "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.0",
+      "source": "GitHub: langchain",
+      "published": "2026-12-04T20:27:17+00:00"
+    },
+    {
+      "title": "b12995",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12995",
+      "source": "GitHub: llama.cpp",
+      "published": "2026-12-04T20:17:06+00:00"
+    },
+    {
+      "title": "OpenAI Discloses P=BQP to Intelligence Community",
+      "url": "https://twitter.com/MartinShkreli/status/2128941103760220336",
+      "source": "Hacker News (33 pts)",
+      "published": "2026-12-04T20:04:12+00:00"
+    },
+    {
+      "title": "0.176.0-alpha.10",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.10",
+      "source": "OpenAI Codex releases",
+      "published": "2026-12-04T19:56:18+00:00"
+    },
+    {
+      "title": "C64 3D first person game written in assembly by an LLM",
+      "url": "https://github.com/needlestack/lest-c64",
+      "source": "Hacker News (121 pts)",
+      "published": "2026-12-04T19:33:25+00:00"
+    },
+    {
+      "title": "v2.1.337",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.337",
+      "source": "Claude Code releases",
+      "published": "2026-12-04T19:25:32+00:00"
+    },
+    {
+      "title": "Jensen Huang\u2019s testimony has made Nvidia\u2019s mess a lot bigger",
+      "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
+      "source": "TechCrunch AI",
+      "published": "2026-12-04T18:52:15+00:00"
+    },
+    {
+      "title": "November sponsors-only newsletter",
+      "url": "https://simonwillison.net/2026/Dec/4/november/",
+      "source": "Simon Willison",
+      "published": "2026-12-04T18:48:52+00:00"
+    },
+    {
+      "title": "Trump is flip-flopping on Jensen Huang \u2014 or is he?",
+      "url": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
+      "source": "The Verge AI",
+      "published": "2026-12-04T13:45:03-05:00"
+    },
+    {
+      "title": "0.176.0-alpha.9",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.9",
+      "source": "OpenAI Codex releases",
+      "published": "2026-12-04T18:16:55+00:00"
+    },
+    {
+      "title": "v0.35.0rc1",
+      "url": "https://github.com/vllm-project/vllm/releases/tag/v0.35.0rc1",
+      "source": "GitHub: vllm",
+      "published": "2026-12-04T17:25:36+00:00"
+    },
+    {
+      "title": "0.176.0-alpha.8",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.8",
+      "source": "OpenAI Codex releases",
+      "published": "2026-12-04T16:45:53+00:00"
+    },
+    {
+      "title": "Expanding AI access for California\u2019s public servants",
+      "url": "https://openai.com/index/expanding-ai-access-california-government",
+      "source": "OpenAI",
+      "published": "2026-12-04T16:00:00+00:00"
+    },
+    {
+      "title": "Monitor AWS Quick and Kiro usage and adoption across your organization",
+      "url": "https://aws.amazon.com/blogs/machine-learning/monitor-aws-quick-and-kiro-usage-and-adoption-across-your-organization/",
+      "source": "AWS Machine Learning",
+      "published": "2026-12-04T15:47:36+00:00"
+    },
+    {
+      "title": "0.176.0-alpha.7",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.7",
+      "source": "OpenAI Codex releases",
+      "published": "2026-12-04T13:12:49+00:00"
+    },
+    {
+      "title": "The biggest obstacle to runaway AI is paying for compute",
+      "url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
+      "source": "TechCrunch AI",
+      "published": "2026-12-04T13:00:00+00:00"
+    },
+    {
+      "title": "AI video can now reframe reality, making it harder than ever to tell what\u2019s real",
+      "url": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
+      "source": "The Verge AI",
+      "published": "2026-12-04T07:00:00-05:00"
+    },
+    {
+      "title": "House Dems foreshadow an aggressive tone on AI, regulation",
+      "url": "https://cyberscoop.com/house-democrats-ai-regulation-agentic-hacks-hearing/",
+      "source": "Web: cyberscoop.com",
+      "published": "2026-12-03T11:01:28.448033+00:00"
+    },
+    {
+      "title": "AI Agents News Brief: Funding Surges, New Platforms Emerge, and Security Concerns Grow",
+      "url": "https://aiagentsdirectory.com/news/ai-agents-news-brief-funding-surges-new-platforms-emerge-and-security-concerns-grow",
+      "source": "Web: aiagentsdirectory.com",
+      "published": "2026-12-03T11:01:28.447125+00:00"
+    },
+    {
+      "title": "ChatGPT release notes",
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "source": "Web: help.openai.com",
+      "published": "2026-12-03T11:01:28.446725+00:00"
+    },
+    {
+      "title": "New Models Today \u2014 AI & LLM Releases Last 24 Hours",
+      "url": "https://pricepertoken.com/news/model-releases",
+      "source": "Web: pricepertoken.com",
+      "published": "2026-12-03T11:01:28.445769+00:00"
+    }
+  ]
+}
