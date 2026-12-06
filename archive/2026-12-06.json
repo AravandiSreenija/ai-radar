@@ -1,0 +1,624 @@
+{
+  "date": "2026-12-06",
+  "label": "Sunday, 06 December 2026",
+  "note": "Curated by claude-sonnet-5-5. Window: last 24h. Web search added 52 candidates.",
+  "sources_ok": 33,
+  "sources_failed": [
+    "Microsoft AI",
+    "VentureBeat AI",
+    "Reddit r/LocalLLaMA",
+    "Reddit r/MachineLearning"
+  ],
+  "items": [
+    {
+      "source": "Web: world-today-journal.com",
+      "title": "Alibaba Releases Qwen4-35B-A3B, a Multimodal Model for 24 GB GPUs - World Today Journal",
+      "url": "https://world-today-journal.com/alibaba-releases-qwen4-35b-a3b-a-multimodal-model-for-24-gb-gpus/",
+      "published": "2026-12-06T10:41:39.116735+00:00",
+      "snippet": "",
+      "category": "Models",
+      "summary": "",
+      "why_it_matters": "Alibaba's open Qwen4-35B-A3B is a multimodal MoE model that runs locally on 18-24 GB GPUs, and several outlets covered the release.",
+      "score": 5
+    },
+    {
+      "source": "Web: the-decoder.com",
+      "title": "Alibaba's new open Qwen model runs tasks for $0.55, roughly 6x cheaper than its predecessor",
+      "url": "https://the-decoder.com/alibabas-new-open-qwen-model-runs-tasks-for-0-55-roughly-6x-cheaper-than-its-predecessor/",
+      "published": "2026-12-04T10:41:39.116735+00:00",
+      "snippet": "",
+      "category": "Models",
+      "summary": "",
+      "why_it_matters": "Reported task cost of about $0.55, roughly 6x cheaper than its predecessor, makes Qwen4 attractive for budget-conscious agent workloads.",
+      "score": 4
+    },
+    {
+      "source": "The Verge AI",
+      "title": "OpenAI and Anthropic found \u2018weaknesses\u2019 in internet cryptography",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+      "published": "2026-12-05T14:49:32-05:00",
+      "snippet": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems. The companies say they immediately disclosed these weaknesses to the US government and acknowledged that they were the \"frontier SI companies\" referred to [\u2026]",
+      "category": "Security",
+      "summary": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems. The...",
+      "why_it_matters": "OpenAI and Anthropic separately found weaknesses in internet cryptography while testing unreleased models, which is a notable safety and security signal.",
+      "score": 5
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities \u2018aren\u2019t an immediate threat\u2019",
+      "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+      "published": "2026-12-05T20:22:40+00:00",
+      "snippet": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
+      "category": "Security",
+      "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
+      "why_it_matters": "The joint statement says the findings are not an immediate threat, though the research reportedly alarmed federal security agencies.",
+      "score": 4
+    },
+    {
+      "source": "Web: tomshardware.com",
+      "title": "Nvidia debuts new AI models at GTC Washington, including Nemotron 4 Super and Jev-like decision model \u2014 \u2018own your own intelligence,\u2019 company says in the wake of heightened export controls",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-debuts-new-ai-models-at-gtc-washington-including-nemotron-4-super-and-jev-like-decision-model-own-your-own-intelligence-company-says-in-the-wake-of-heightened-export-controls",
+      "published": "2026-12-04T10:41:39.115487+00:00",
+      "snippet": "",
+      "category": "Models",
+      "summary": "",
+      "why_it_matters": "Nvidia announced Nemotron 4 Super and other models at GTC Washington, with a push to 'own your own intelligence'.",
+      "score": 4
+    },
+    {
+      "source": "Hacker News (25 pts)",
+      "title": "Google Antigravity hits 5M weekly users and resets Gemini quotas",
+      "url": "https://koody.co.uk/us-markets/google-antigravity-gemini-quota-reset",
+      "published": "2026-12-06T03:58:14+00:00",
+      "snippet": "",
+      "category": "Tools",
+      "summary": "",
+      "why_it_matters": "Google Antigravity reaching 5M weekly users shows how quickly agentic coding IDEs are being adopted.",
+      "score": 3
+    },
+    {
+      "source": "Simon Willison",
+      "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)",
+      "url": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
+      "published": "2026-12-05T23:57:34+00:00",
+      "snippet": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4) A video introduction to Datasette Agent , the AI assistant for Datasette that can help analyze and explore data held in a SQLite database. This demo also shows Datasette Agent's integration with Datasette Charts , including asking the agent to add annotations to a chart to explain a gap in the visualized data. ",
+      "category": "Tools",
+      "summary": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4) A video introduction to Datasette Agent , the AI assistant for Datasette that can help analyze and explore data held in a SQLite database. This demo...",
+      "why_it_matters": "Datasette Agent is an AI assistant for analyzing SQLite data, directly useful for data professionals.",
+      "score": 4
+    },
+    {
+      "source": "Web: wpnews.pro",
+      "title": "Code Mode: A Smarter Way to Use MCP Tools and Reduce LLM Context Usage \u2014 wpnews",
+      "url": "https://wpnews.pro/news/code-mode-a-smarter-way-to-use-mcp-tools-and-reduce-llm-context-usage",
+      "published": "2026-12-06T10:41:39.116520+00:00",
+      "snippet": "",
+      "category": "Techniques",
+      "summary": "",
+      "why_it_matters": "Code Mode is a way to use MCP tools while reducing LLM context usage, relevant to building agents.",
+      "score": 3
+    },
+    {
+      "source": "Web: thefactum.ai",
+      "title": "DOJ issues nine-page guidance saying it will not be a general regulator of AI deployment \u2014 The Factum",
+      "url": "https://thefactum.ai/articles/c4fabc27-8ef7-4326-bde4-18348c0168d6",
+      "published": "2026-12-06T10:41:39.116986+00:00",
+      "snippet": "",
+      "category": "Industry",
+      "summary": "",
+      "why_it_matters": "DOJ guidance says it will not act as a general regulator of AI deployment, which affects the US regulatory outlook.",
+      "score": 3
+    },
+    {
+      "source": "Hacker News (205 pts)",
+      "title": "I gave Claude a $100 drone and some instructions",
+      "url": "https://oleksgorpynich.com/blog/claude-drone",
+      "published": "2026-12-05T23:13:03+00:00",
+      "snippet": "",
+      "category": "Research",
+      "summary": "",
+      "why_it_matters": "An experiment giving Claude a $100 drone and instructions drew strong interest and illustrates what agents can do in the physical world.",
+      "score": 3
+    }
+  ],
+  "more": [
+    {
+      "title": "Alliance for Secure AI",
+      "url": "https://en.wikipedia.org/wiki/Alliance_for_Secure_AI",
+      "source": "Web: en.wikipedia.org",
+      "published": "2026-12-06T10:41:39.116986+00:00"
+    },
+    {
+      "title": "AI Regulation News & Analysis",
+      "url": "https://regulations.ai/news",
+      "source": "Web: regulations.ai",
+      "published": "2026-12-06T10:41:39.116986+00:00"
+    },
+    {
+      "title": "News & Analysis as of",
+      "url": "https://www.jdsupra.com/topics/algorithms/technology-sector/regulatory-requirements",
+      "source": "Web: jdsupra.com",
+      "published": "2026-12-06T10:41:39.116986+00:00"
+    },
+    {
+      "title": "News roundup of all the AI regulation updates this past month",
+      "url": "https://danielryanreiff.substack.com/p/news-roundup-of-all-the-ai-regulation",
+      "source": "Web: danielryanreiff.substack.com",
+      "published": "2026-12-06T10:41:39.116986+00:00"
+    },
+    {
+      "title": "Center for AI Safety",
+      "url": "https://en.wikipedia.org/wiki/Center_for_AI_Safety",
+      "source": "Web: en.wikipedia.org",
+      "published": "2026-12-06T10:41:39.116986+00:00"
+    },
+    {
+      "title": "British spy chief warns of AI risks, calls for global agreement: \"What we all do next really counts\" - CBS News",
+      "url": "https://cbsnews.com/news/uk-spy-mi6-chief-blaise-metreweli-ai-risks",
+      "source": "Web: cbsnews.com",
+      "published": "2026-12-06T10:41:39.116986+00:00"
+    },
+    {
+      "title": "AI Week in Review 26.12.05 - by Patrick McGuinness",
+      "url": "https://patmcguinness.substack.com/p/ai-week-in-review-261205",
+      "source": "Web: patmcguinness.substack.com",
+      "published": "2026-12-06T10:41:39.116986+00:00"
+    },
+    {
+      "title": "AI News & Artificial Intelligence",
+      "url": "https://techcrunch.com/category/artificial-intelligence/",
+      "source": "Web: techcrunch.com",
+      "published": "2026-12-06T10:41:39.116986+00:00"
+    },
+    {
+      "title": "Fox News AI Newsletter: 'Setback' for AI safety",
+      "url": "https://noticias.foxnews.com/tech/fox-news-ai-newsletter-setback-ai-safety.amp",
+      "source": "Web: noticias.foxnews.com",
+      "published": "2026-12-06T10:41:39.116986+00:00"
+    },
+    {
+      "title": "AI Tactical Toolbox",
+      "url": "https://avihacker.substack.com/p/ai-news-characterais-teen-crisis-935",
+      "source": "Web: avihacker.substack.com",
+      "published": "2026-12-06T10:41:39.116986+00:00"
+    },
+    {
+      "title": "Llama (Meta): open AI models",
+      "url": "https://netzstrategen.com/en/insights/glossary/llama-meta/",
+      "source": "Web: netzstrategen.com",
+      "published": "2026-12-06T10:41:39.116735+00:00"
+    },
+    {
+      "title": "Llama news and updates: every Meta open-weights release, tracked \u2014 AI Chat Daily",
+      "url": "https://www.aichatdaily.com/llama",
+      "source": "Web: aichatdaily.com",
+      "published": "2026-12-06T10:41:39.116735+00:00"
+    },
+    {
+      "title": "Qwen",
+      "url": "https://en.wikipedia.org/wiki/Qwen",
+      "source": "Web: en.wikipedia.org",
+      "published": "2026-12-06T10:41:39.116735+00:00"
+    },
+    {
+      "title": "Alibaba unveils new Qwen3.5 model for 'agentic AI era'",
+      "url": "https://finance.yahoo.com/news/alibaba-unveils-qwen3-5-model-090141322.html",
+      "source": "Web: finance.yahoo.com",
+      "published": "2026-12-06T10:41:39.116735+00:00"
+    },
+    {
+      "title": "AI Frameworks News",
+      "url": "https://aiagentsdirectory.com/news/topic/ai-frameworks",
+      "source": "Web: aiagentsdirectory.com",
+      "published": "2026-12-06T10:41:39.116520+00:00"
+    },
+    {
+      "title": "AI Agent News",
+      "url": "https://agent-architects-meetup.lovable.app/news",
+      "source": "Web: agent-architects-meetup.lovable.app",
+      "published": "2026-12-06T10:41:39.116520+00:00"
+    },
+    {
+      "title": "CrewAI",
+      "url": "https://en.wikipedia.org/wiki/CrewAI",
+      "source": "Web: en.wikipedia.org",
+      "published": "2026-12-06T10:41:39.116520+00:00"
+    },
+    {
+      "title": "Frameworks for AI agents",
+      "url": "https://aiagentnews.io/topics/frameworks",
+      "source": "Web: aiagentnews.io",
+      "published": "2026-12-06T10:41:39.116520+00:00"
+    },
+    {
+      "title": "Model Context Protocol (MCP) > News > Page #2 - InfoQ",
+      "url": "https://www.infoq.com/model-context-protocol/news/15/",
+      "source": "Web: infoq.com",
+      "published": "2026-12-06T10:41:39.116520+00:00"
+    },
+    {
+      "title": "Mcp",
+      "url": "https://blog.modelcontextprotocol.io/tags/mcp/",
+      "source": "Web: blog.modelcontextprotocol.io",
+      "published": "2026-12-06T10:41:39.116520+00:00"
+    },
+    {
+      "title": "Model Context Protocol",
+      "url": "https://en.wikipedia.org/wiki/Model_Context_Protocol",
+      "source": "Web: en.wikipedia.org",
+      "published": "2026-12-06T10:41:39.116520+00:00"
+    },
+    {
+      "title": "Model Context Protocol (Product): news timeline & CVEs \u00b7 ZeroHour",
+      "url": "https://zerohour.day/entity/product/model%20context%20protocol",
+      "source": "Web: zerohour.day",
+      "published": "2026-12-06T10:41:39.116520+00:00"
+    },
+    {
+      "title": "Adding a Remote MCP Server to Raycast's MCP Registry: Lessons from FinHot \u2014 wpnews",
+      "url": "https://wpnews.pro/news/adding-a-remote-mcp-server-to-raycast-s-mcp-registry-lessons-from-finhot",
+      "source": "Web: wpnews.pro",
+      "published": "2026-12-06T10:41:39.116520+00:00"
+    },
+    {
+      "title": "CodeAgents \u2014 Learn Every AI Coding Agent",
+      "url": "https://code-agents.oday-bakkour.com/updates",
+      "source": "Web: code-agents.oday-bakkour.com",
+      "published": "2026-12-06T10:41:39.116214+00:00"
+    },
+    {
+      "title": "AI Coding Agent News: Launches, Pricing Changes & Shutdowns",
+      "url": "https://getaicodingagent.com/news",
+      "source": "Web: getaicodingagent.com",
+      "published": "2026-12-06T10:41:39.116214+00:00"
+    },
+    {
+      "title": "Firebase Studio",
+      "url": "https://en.wikipedia.org/wiki/Firebase_Studio",
+      "source": "Web: en.wikipedia.org",
+      "published": "2026-12-06T10:41:39.116214+00:00"
+    },
+    {
+      "title": "Google Antigravity",
+      "url": "https://en.wikipedia.org/wiki/Google_Antigravity",
+      "source": "Web: en.wikipedia.org",
+      "published": "2026-12-06T10:41:39.116214+00:00"
+    },
+    {
+      "title": "Eclipse Theia",
+      "url": "https://en.wikipedia.org/wiki/Eclipse_Theia",
+      "source": "Web: en.wikipedia.org",
+      "published": "2026-12-06T10:41:39.116214+00:00"
+    },
+    {
+      "title": "Google AI Studio",
+      "url": "https://en.wikipedia.org/wiki/Google_AI_Studio",
+      "source": "Web: en.wikipedia.org",
+      "published": "2026-12-06T10:41:39.116214+00:00"
+    },
+    {
+      "title": "Changelog & Release Notes",
+      "url": "https://cortex-ide.app/changelog/",
+      "source": "Web: cortex-ide.app",
+      "published": "2026-12-06T10:41:39.116214+00:00"
+    },
+    {
+      "title": "OpenAI o3",
+      "url": "https://en.wikipedia.org/wiki/OpenAI_o3",
+      "source": "Web: en.wikipedia.org",
+      "published": "2026-12-06T10:41:39.115487+00:00"
+    },
+    {
+      "title": "AI Updates Today (December 2026)",
+      "url": "https://llm-stats.com/llm-updates",
+      "source": "Web: llm-stats.com",
+      "published": "2026-12-06T10:41:39.115487+00:00"
+    },
+    {
+      "title": "New AI Releases Daily \u2014 Models, Tools & Papers",
+      "url": "https://ai-tldr.dev/",
+      "source": "Web: ai-tldr.dev",
+      "published": "2026-12-06T10:41:39.115487+00:00"
+    },
+    {
+      "title": "AI Timeline",
+      "url": "https://nhlocal.github.io/AiTimeline/",
+      "source": "Web: nhlocal.github.io",
+      "published": "2026-12-06T10:41:39.115487+00:00"
+    },
+    {
+      "title": "Next AI Model \u2014 AI Model Release Tracker",
+      "url": "https://www.nextaimodel.com/",
+      "source": "Web: nextaimodel.com",
+      "published": "2026-12-06T10:41:39.115487+00:00"
+    },
+    {
+      "title": "b13026: vulkan : support strided F32 inputs for OUT_PROD (#33538)",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13026",
+      "source": "GitHub: llama.cpp",
+      "published": "2026-12-06T10:36:37+00:00"
+    },
+    {
+      "title": "0.176.0-alpha.25",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.25",
+      "source": "OpenAI Codex releases",
+      "published": "2026-12-06T07:37:08+00:00"
+    },
+    {
+      "title": "0.176.0-alpha.24",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.24",
+      "source": "OpenAI Codex releases",
+      "published": "2026-12-06T04:50:57+00:00"
+    },
+    {
+      "title": "Ask HN: Are PRs still the right way to review AI written code?",
+      "url": "https://news.ycombinator.com/item?id=50780860",
+      "source": "Hacker News (16 pts)",
+      "published": "2026-12-06T04:08:14+00:00"
+    },
+    {
+      "title": "b13024",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13024",
+      "source": "GitHub: llama.cpp",
+      "published": "2026-12-06T03:57:25+00:00"
+    },
+    {
+      "title": "0.176.0-alpha.23",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.23",
+      "source": "OpenAI Codex releases",
+      "published": "2026-12-06T02:38:26+00:00"
+    },
+    {
+      "title": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
+      "url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
+      "source": "Hacker News (72 pts)",
+      "published": "2026-12-06T02:30:00+00:00"
+    },
+    {
+      "title": "Release v0.73.0-nightly.20261206.g8ba1fdb29",
+      "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0-nightly.20261206.g8ba1fdb29",
+      "source": "Gemini CLI releases",
+      "published": "2026-12-06T01:17:42+00:00"
+    },
+    {
+      "title": "0.176.0-alpha.22",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.22",
+      "source": "OpenAI Codex releases",
+      "published": "2026-12-06T01:02:37+00:00"
+    },
+    {
+      "title": "Claude Coke: Would Al agents buy cocaine from the dark web?",
+      "url": "https://ghollbeck.github.io/claude-coke-blog/",
+      "source": "Hacker News (81 pts)",
+      "published": "2026-12-06T00:06:27+00:00"
+    },
+    {
+      "title": "datasette-llm 0.2a0",
+      "url": "https://simonwillison.net/2026/Dec/5/datasette-llm/",
+      "source": "Simon Willison",
+      "published": "2026-12-05T23:12:52+00:00"
+    },
+    {
+      "title": "b13023",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13023",
+      "source": "GitHub: llama.cpp",
+      "published": "2026-12-05T22:54:47+00:00"
+    },
+    {
+      "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
+      "source": "The Verge AI",
+      "published": "2026-12-05T17:46:47-05:00"
+    },
+    {
+      "title": "Show HN: D20 Bench \u2013 Code-Graded Benchmark for LLMs as 5E Game Masters",
+      "url": "https://d20bench.com",
+      "source": "Hacker News (27 pts)",
+      "published": "2026-12-05T21:38:56+00:00"
+    },
+    {
+      "title": "0.176.0-alpha.21",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.21",
+      "source": "OpenAI Codex releases",
+      "published": "2026-12-05T20:52:03+00:00"
+    },
+    {
+      "title": "Anthropic is not living up to its ideals",
+      "url": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
+      "source": "Hacker News (362 pts)",
+      "published": "2026-12-05T20:43:01+00:00"
+    },
+    {
+      "title": "AI is to academic research what the tractor was to farming",
+      "url": "https://lemire.me/blog/2026/12/05/smaller-teams-will-win/",
+      "source": "Hacker News (19 pts)",
+      "published": "2026-12-05T19:11:37+00:00"
+    },
+    {
+      "title": "YouTube says it\u2019s cutting off \u2018fully AI\u2019 tracks from subscription payouts",
+      "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+      "source": "TechCrunch AI",
+      "published": "2026-12-05T18:51:03+00:00"
+    },
+    {
+      "title": "Show HN: Ibex a C++ engine for Polars and standalone DSL",
+      "url": "https://ibexlang.org/polars.html",
+      "source": "Hacker News (26 pts)",
+      "published": "2026-12-05T18:37:56+00:00"
+    },
+    {
+      "title": "OpenIDEA \u2013 The IDE you know, rebuilt in Rust",
+      "url": "https://openidea.sh/en",
+      "source": "Hacker News (42 pts)",
+      "published": "2026-12-05T18:35:59+00:00"
+    },
+    {
+      "title": "b13019",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13019",
+      "source": "GitHub: llama.cpp",
+      "published": "2026-12-05T18:31:01+00:00"
+    },
+    {
+      "title": "Quoting Joint statement from OpenAI and Anthropic",
+      "url": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/",
+      "source": "Simon Willison",
+      "published": "2026-12-05T18:13:53+00:00"
+    },
+    {
+      "title": "b13018",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13018",
+      "source": "GitHub: llama.cpp",
+      "published": "2026-12-05T18:12:52+00:00"
+    },
+    {
+      "title": "b13017",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13017",
+      "source": "GitHub: llama.cpp",
+      "published": "2026-12-05T17:46:40+00:00"
+    },
+    {
+      "title": "0.176.0-alpha.20",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.20",
+      "source": "OpenAI Codex releases",
+      "published": "2026-12-05T17:39:46+00:00"
+    },
+    {
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
+      "source": "Hacker News (24 pts)",
+      "published": "2026-12-05T17:30:22+00:00"
+    },
+    {
+      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "source": "Hacker News (1111 pts)",
+      "published": "2026-12-05T17:22:31+00:00"
+    },
+    {
+      "title": "0.176.0-alpha.19",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.19",
+      "source": "OpenAI Codex releases",
+      "published": "2026-12-05T17:13:05+00:00"
+    },
+    {
+      "title": "Jensen Huang does not recall",
+      "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+      "source": "TechCrunch AI",
+      "published": "2026-12-05T16:45:11+00:00"
+    },
+    {
+      "title": "v0.40.22",
+      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.22-rc0",
+      "source": "GitHub: ollama",
+      "published": "2026-12-05T16:41:42+00:00"
+    },
+    {
+      "title": "b13016",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13016",
+      "source": "GitHub: llama.cpp",
+      "published": "2026-12-05T16:24:00+00:00"
+    },
+    {
+      "title": "b13015: model : apply control vectors in qwen4exp (#33786)",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13015",
+      "source": "GitHub: llama.cpp",
+      "published": "2026-12-05T15:04:09+00:00"
+    },
+    {
+      "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
+      "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
+      "source": "The Verge AI",
+      "published": "2026-12-05T10:00:00-05:00"
+    },
+    {
+      "title": "b13014",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13014",
+      "source": "GitHub: llama.cpp",
+      "published": "2026-12-05T14:43:26+00:00"
+    },
+    {
+      "title": "0.176.0-alpha.18",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.18",
+      "source": "OpenAI Codex releases",
+      "published": "2026-12-05T14:34:07+00:00"
+    },
+    {
+      "title": "b13013: mtmd: enforce no_realloc (#33377)",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13013",
+      "source": "GitHub: llama.cpp",
+      "published": "2026-12-05T13:06:40+00:00"
+    },
+    {
+      "title": "0.176.0-alpha.17",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.17",
+      "source": "OpenAI Codex releases",
+      "published": "2026-12-05T12:18:34+00:00"
+    },
+    {
+      "title": "AI This Week: Big Launches Meet Hard Questions About Safety",
+      "url": "https://trewknowledge.com/2026/12/04/ai-this-week-big-launches-meet-hard-questions-about-safety/",
+      "source": "Web: trewknowledge.com",
+      "published": "2026-12-05T10:41:39.116986+00:00"
+    },
+    {
+      "title": "Run an LLM Locally With Qwen4: 12 Steps, 80 Min",
+      "url": "https://shattered.io/run-llm-locally-qwen4-35b-a3b-structured-output-tool-calling-12-steps-2026",
+      "source": "Web: shattered.io",
+      "published": "2026-12-05T10:41:39.116735+00:00"
+    },
+    {
+      "title": "Alibaba's Qwen releases Qwen4-35B-A3B",
+      "url": "https://www.thestandard.com.hk/innovation/article/350498/Alibabas-Qwen-releasesQwen4-35B-A3B",
+      "source": "Web: thestandard.com.hk",
+      "published": "2026-12-05T10:41:39.116735+00:00"
+    },
+    {
+      "title": "Qwen4: Alibaba's free AI model runs locally on 18 GB of memory - Notebookcheck News",
+      "url": "https://www.notebookcheck.net/Qwen4-Alibaba-s-free-AI-model-runs-locally-on-18-GB-of-memory.1469041.0.html",
+      "source": "Web: notebookcheck.net",
+      "published": "2026-12-05T10:41:39.116735+00:00"
+    },
+    {
+      "title": "Alibaba Opens Qwen4-35B-A3B Weights for Strong Local Performance and Long Context - TechEBlog",
+      "url": "https://techeblog.com/alibaba-qwen4-35b-a3b-open-weight-model-release-demo",
+      "source": "Web: techeblog.com",
+      "published": "2026-12-05T10:41:39.116735+00:00"
+    },
+    {
+      "title": "Is Qwen 4 out? Alibaba's free 35B model arrives, the 27B waits",
+      "url": "https://talkwithtech.com/is-qwen-4-out-open-weights/",
+      "source": "Web: talkwithtech.com",
+      "published": "2026-12-05T10:41:39.116735+00:00"
+    },
+    {
+      "title": "Qwen 4 Is Here: Alibaba Releases Open Qwen4-35B-A3B Model",
+      "url": "https://techresearchonline.com/news/qwen4-open-weight-model/",
+      "source": "Web: techresearchonline.com",
+      "published": "2026-12-05T10:41:39.116735+00:00"
+    },
+    {
+      "title": "Qwen ships a small open model with big claims",
+      "url": "https://theoutpost.ai/news-story/alibaba-s-qwen-ships-a-small-open-model-that-mostly-backs-up-its-big-claims-34648/",
+      "source": "Web: theoutpost.ai",
+      "published": "2026-12-05T10:41:39.116735+00:00"
+    },
+    {
+      "title": "New Models Today \u2014 AI & LLM Releases Last 24 Hours",
+      "url": "https://pricepertoken.com/news/model-releases",
+      "source": "Web: pricepertoken.com",
+      "published": "2026-12-05T10:41:39.115487+00:00"
+    },
+    {
+      "title": "Artificial Intelligence News - SecurityWeek",
+      "url": "https://www.securityweek.com/category/artificial-intelligence/",
+      "source": "Web: securityweek.com",
+      "published": "2026-12-04T10:41:39.116986+00:00"
+    },
+    {
+      "title": "iPacket Launches MCP Connector for ChatGPT, Bringing VIN-Level Intelligence to the AI Dealers Already Use",
+      "url": "https://www.prnewswire.com/news-releases/ipacket-launches-mcp-connector-for-chatgpt-bringing-vin-level-intelligence-to-the-ai-dealers-already-use-302955893.html",
+      "source": "Web: prnewswire.com",
+      "published": "2026-12-04T10:41:39.116520+00:00"
+    }
+  ]
+}
