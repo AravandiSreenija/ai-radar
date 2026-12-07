@@ -1,0 +1,445 @@
+{
+  "date": "2026-12-07",
+  "label": "Monday, 07 December 2026",
+  "note": "Fallback ranking (AI curation failed). Window: last 24h.",
+  "sources_ok": 32,
+  "sources_failed": [
+    "Microsoft AI",
+    "VentureBeat AI",
+    "Reddit r/LocalLLaMA",
+    "Reddit r/MachineLearning",
+    "Web search"
+  ],
+  "items": [
+    {
+      "source": "MIT Technology Review AI",
+      "title": "OpenAI\u2019s chief scientist: \u201cWe must establish a stopping point\u201d",
+      "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+      "published": "2026-12-07T11:21:08+00:00",
+      "snippet": "Each time I speak to OpenAI\u2019s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before. \u201cThe scenario I am most concerned about is that we will enter an arms race on AI,\u201d he told me last Tuesday. \u201cI\u2019m worried that unchecked development could lead to systems that\u2026",
+      "category": "News",
+      "summary": "Each time I speak to OpenAI\u2019s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before. \u201cThe scenario I am most concerned about is that we will enter an arms race on AI,\u201d he told me last Tuesday....",
+      "why_it_matters": "",
+      "score": 3
+    },
+    {
+      "source": "OpenAI Codex releases",
+      "title": "0.176.0-alpha.33",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.33",
+      "published": "2026-12-07T10:57:11+00:00",
+      "snippet": "Release 0.176.0-alpha.33",
+      "category": "News",
+      "summary": "Release 0.176.0-alpha.33",
+      "why_it_matters": "",
+      "score": 3
+    },
+    {
+      "source": "GitHub: llama.cpp",
+      "title": "b13044",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13044",
+      "published": "2026-12-07T10:45:47+00:00",
+      "snippet": "chat : fix empty string parameter in qwen3-coder parser ( #33772 ) chat : fix empty string parameter in qwen3-coder parser Assisted-by: Claude Opus 5.5 chat : end qwen3-coder string value at the first closing tag Co-authored-by: Alde Rojas hello@alde.dev Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/77438415 macOS/iOS: macOS Apple Silicon (arm64) macOS",
+      "category": "News",
+      "summary": "chat : fix empty string parameter in qwen3-coder parser ( #33772 ) chat : fix empty string parameter in qwen3-coder parser Assisted-by: Claude Opus 5.5 chat : end qwen3-coder string value at the first closing tag Co-authored-by: Alde Rojas...",
+      "why_it_matters": "",
+      "score": 3
+    },
+    {
+      "source": "Gemini CLI releases",
+      "title": "Release v0.72.1",
+      "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.72.1",
+      "published": "2026-12-07T09:17:40+00:00",
+      "snippet": "What's Changed fix(patch): cherry-pick d2d10b9 to release/v0.72.0-pr-30415 to patch version v0.72.0 and create version 0.72.1 by @gemini-cli-robot in #30593 Full Changelog : v0.72.0...v0.72.1",
+      "category": "News",
+      "summary": "What's Changed fix(patch): cherry-pick d2d10b9 to release/v0.72.0-pr-30415 to patch version v0.72.0 and create version 0.72.1 by @gemini-cli-robot in #30593 Full Changelog : v0.72.0...v0.72.1",
+      "why_it_matters": "",
+      "score": 3
+    },
+    {
+      "source": "OpenAI Codex releases",
+      "title": "0.176.0-alpha.32",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.32",
+      "published": "2026-12-07T08:40:35+00:00",
+      "snippet": "Release 0.176.0-alpha.32",
+      "category": "News",
+      "summary": "Release 0.176.0-alpha.32",
+      "why_it_matters": "",
+      "score": 3
+    },
+    {
+      "source": "Hacker News (32 pts)",
+      "title": "Maxwell made DeepSeek-v4.1-Flash on B200s faster than comparable GB300s",
+      "url": "https://www.doubleai.com/research/gb300-speed-on-b200-hardware",
+      "published": "2026-12-07T08:28:33+00:00",
+      "snippet": "",
+      "category": "News",
+      "summary": "",
+      "why_it_matters": "",
+      "score": 3
+    },
+    {
+      "source": "Hacker News (47 pts)",
+      "title": "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
+      "url": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
+      "published": "2026-12-07T07:08:03+00:00",
+      "snippet": "",
+      "category": "News",
+      "summary": "",
+      "why_it_matters": "",
+      "score": 3
+    },
+    {
+      "source": "GitHub: llama.cpp",
+      "title": "b13045: metal : remove unused FA_TYPES macros (#33895)",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13045",
+      "published": "2026-12-07T06:56:18+00:00",
+      "snippet": "Several fa_*.metal kernel files define FA_TYPES, FA_TYPES_BF and FA_TYPES_F32, but not every file uses all three variants. Remove the macros (and their #undef) that are never referenced: fa_f16.metal, fa_vec_f16.metal, fa_vec_f8_e4m3.metal, fa_vec_q{4_0,4_1,5_0,5_1,8_0}.metal : drop unused FA_TYPES_F32 fa_f32.metal : drop unused FA_TYPES_BF fa_f8_e4m3.metal, fa_q{4_0,4_1,5_0,5_1,8_0}.metal : drop ",
+      "category": "News",
+      "summary": "Several fa_*.metal kernel files define FA_TYPES, FA_TYPES_BF and FA_TYPES_F32, but not every file uses all three variants. Remove the macros (and their #undef) that are never referenced: fa_f16.metal, fa_vec_f16.metal...",
+      "why_it_matters": "",
+      "score": 3
+    },
+    {
+      "source": "Simon Willison",
+      "title": "LLM UI Smells & How to Avoid Them",
+      "url": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
+      "published": "2026-12-07T05:33:18+00:00",
+      "snippet": "LLM UI Smells & How to Avoid Them Everyone is familiar with the tells of LLM-generated text - \"worth naming\", \"No X, no Y\", \"that's why X mattered\", etc . The more you lean into tools like Claude to help with UI design the more you start to notice the tells that show up in that context as well. Taylor Finley collected a bunch of these in this handy Gist. There are plenty that I've encountered in m",
+      "category": "News",
+      "summary": "LLM UI Smells & How to Avoid Them Everyone is familiar with the tells of LLM-generated text - \"worth naming\", \"No X, no Y\", \"that's why X mattered\", etc . The more you lean into tools like Claude to help with UI design the more you start...",
+      "why_it_matters": "",
+      "score": 3
+    },
+    {
+      "source": "arXiv cs.AI",
+      "title": "Why Personalized LLM Agents Fail at Implicit Preference Updates",
+      "url": "https://arxiv.org/abs/2612.06323",
+      "published": "2026-12-07T00:00:00-05:00",
+      "snippet": "arXiv:2612.06323v1 Announce Type: new Abstract: Alignment between a user and a personalized assistant is not a static achievement. Circumstances evolve, and users typically communicate these shifts through life events rather than explicit declarations. Whether a preference revision successfully registers with the assistant is therefore a property of the coupled interaction system rather than a cap",
+      "category": "News",
+      "summary": "arXiv:2612.06323v1 Announce Type: new Abstract: Alignment between a user and a personalized assistant is not a static achievement. Circumstances evolve, and users typically communicate these shifts through life events rather than explicit...",
+      "why_it_matters": "",
+      "score": 3
+    }
+  ],
+  "more": [
+    {
+      "title": "0.176.0-alpha.31",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.31",
+      "source": "OpenAI Codex releases",
+      "published": "2026-12-07T07:11:44+00:00"
+    },
+    {
+      "title": "Hisense smart TVs fingerprint what you watch every 2.7 seconds",
+      "url": "https://www.tomshardware.com/service-providers/tv-providers/researcher-exposes-how-hisense-smart-tvs-fingerprint-what-you-watch-every-2-7-seconds-from-ps5-games-to-google-tv-even-with-personalized-ads-disabled-units-send-72-bit-audio-codes-and-permanent-device-ids-to-nexxen",
+      "source": "Hacker News (41 pts)",
+      "published": "2026-12-07T05:07:28+00:00"
+    },
+    {
+      "title": "How Large Language Models Can Autonomously Perform Decision Analysis: Where the Boundary Lies, on a Classical Influence Diagram",
+      "url": "https://arxiv.org/abs/2612.06327",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-07T00:00:00-05:00"
+    },
+    {
+      "title": "SWO: Structured Workflow Optimization for Self-Improving AI Agents",
+      "url": "https://arxiv.org/abs/2612.06334",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-07T00:00:00-05:00"
+    },
+    {
+      "title": "OwnPI: Your Own Principal Investigator",
+      "url": "https://arxiv.org/abs/2612.06341",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-07T00:00:00-05:00"
+    },
+    {
+      "title": "Language-Mass Precision: A Measure-Theoretic View of Finite Logs and Infinite Model Languages",
+      "url": "https://arxiv.org/abs/2612.06345",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-07T00:00:00-05:00"
+    },
+    {
+      "title": "TRACE: Benchmarking Agentic Causal Estimation from Text under Covariate and Posterior Shift",
+      "url": "https://arxiv.org/abs/2612.06351",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-07T00:00:00-05:00"
+    },
+    {
+      "title": "Nomi-Mem: Hippocampus-Neocortex-Inspired Sparse-Dense Memory Self-Organization for LLM Agents",
+      "url": "https://arxiv.org/abs/2612.06375",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-07T00:00:00-05:00"
+    },
+    {
+      "title": "Interpretability Needs Four Levels: Recognition, Behavior, Decision, and Prediction",
+      "url": "https://arxiv.org/abs/2612.06379",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-07T00:00:00-05:00"
+    },
+    {
+      "title": "From Confidence to Reliability: Error-Controlled Online LLM Judging with Adaptive JEV Cascades",
+      "url": "https://arxiv.org/abs/2612.06384",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-07T00:00:00-05:00"
+    },
+    {
+      "title": "HARNESS-SHIFT: Evidence-Guided Self-Modification of Agent Harnesses Under Workflow Shift",
+      "url": "https://arxiv.org/abs/2612.06385",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-07T00:00:00-05:00"
+    },
+    {
+      "title": "Unlabeled Prompt Optimization Through Multi-Agent Clustering of Execution Trajectories",
+      "url": "https://arxiv.org/abs/2612.06387",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-07T00:00:00-05:00"
+    },
+    {
+      "title": "When Continuous Latent Reasoning Fails: A Controlled Study of Representation Collapse",
+      "url": "https://arxiv.org/abs/2612.06444",
+      "source": "arXiv cs.CL",
+      "published": "2026-12-07T00:00:00-05:00"
+    },
+    {
+      "title": "AutoG2P: Efficient and Automated Sentence-Level Grapheme-to-Phoneme Annotation for Low-Resource Languages with Persian as a Case Study",
+      "url": "https://arxiv.org/abs/2612.06464",
+      "source": "arXiv cs.CL",
+      "published": "2026-12-07T00:00:00-05:00"
+    },
+    {
+      "title": "Beyond Translation: Testing When Culturally Adapted Bias and Toxicity Benchmarks Remain Comparable",
+      "url": "https://arxiv.org/abs/2612.06498",
+      "source": "arXiv cs.CL",
+      "published": "2026-12-07T00:00:00-05:00"
+    },
+    {
+      "title": "What Does Cross-Source On-Policy Distillation Transfer?",
+      "url": "https://arxiv.org/abs/2612.06556",
+      "source": "arXiv cs.CL",
+      "published": "2026-12-07T00:00:00-05:00"
+    },
+    {
+      "title": "Evaluating the Efficacy of Emotion Steering in Large Language Model-Based Virtual Patients",
+      "url": "https://arxiv.org/abs/2612.06575",
+      "source": "arXiv cs.CL",
+      "published": "2026-12-07T00:00:00-05:00"
+    },
+    {
+      "title": "Break the Loop with Good Attention: Visual-Attention-Based Probes in GRPO Rewards to Mitigate Repetition Collapse",
+      "url": "https://arxiv.org/abs/2612.06666",
+      "source": "arXiv cs.CL",
+      "published": "2026-12-07T00:00:00-05:00"
+    },
+    {
+      "title": "The Selection Rule Can Reverse LLM Abliteration Tool Comparisons: A Case Study of Heretic 1.x and 2.0 on Qwen2.5",
+      "url": "https://arxiv.org/abs/2612.06691",
+      "source": "arXiv cs.CL",
+      "published": "2026-12-07T00:00:00-05:00"
+    },
+    {
+      "title": "Persona-Conditioned Memory Construction for Long-Term Role-Playing Agents",
+      "url": "https://arxiv.org/abs/2612.06745",
+      "source": "arXiv cs.CL",
+      "published": "2026-12-07T00:00:00-05:00"
+    },
+    {
+      "title": "RednoteMT:Technical Report",
+      "url": "https://arxiv.org/abs/2612.06874",
+      "source": "arXiv cs.CL",
+      "published": "2026-12-07T00:00:00-05:00"
+    },
+    {
+      "title": "Whispers of the One Ring: Backdooring LLMs through Hidden Token Distributions",
+      "url": "https://arxiv.org/abs/2612.07057",
+      "source": "arXiv cs.CL",
+      "published": "2026-12-07T00:00:00-05:00"
+    },
+    {
+      "title": "b13043",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13043",
+      "source": "GitHub: llama.cpp",
+      "published": "2026-12-07T04:47:41+00:00"
+    },
+    {
+      "title": "0.176.0-alpha.30",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.30",
+      "source": "OpenAI Codex releases",
+      "published": "2026-12-07T04:32:22+00:00"
+    },
+    {
+      "title": "b13042",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13042",
+      "source": "GitHub: llama.cpp",
+      "published": "2026-12-07T03:17:09+00:00"
+    },
+    {
+      "title": "Bitcoin hovers at lowest in almost 3 years, hurt by AI threat to encryption",
+      "url": "https://www.reuters.com/world/china/bitcoin-hovers-lowest-almost-3-years-hurt-by-ai-threat-encryption-2026-12-07/",
+      "source": "Hacker News (16 pts)",
+      "published": "2026-12-07T02:37:57+00:00"
+    },
+    {
+      "title": "0.176.0-alpha.29",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.29",
+      "source": "OpenAI Codex releases",
+      "published": "2026-12-07T02:14:16+00:00"
+    },
+    {
+      "title": "langchain-core==1.9.2",
+      "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.2",
+      "source": "GitHub: langchain",
+      "published": "2026-12-07T02:05:34+00:00"
+    },
+    {
+      "title": "The Proof in the Code",
+      "url": "https://www.quantabooks.org/books/the-proof-in-the-code/",
+      "source": "Hacker News (31 pts)",
+      "published": "2026-12-07T02:03:46+00:00"
+    },
+    {
+      "title": "Release v0.73.0-nightly.20261207.g8ba1fdb29",
+      "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0-nightly.20261207.g8ba1fdb29",
+      "source": "Gemini CLI releases",
+      "published": "2026-12-07T01:17:52+00:00"
+    },
+    {
+      "title": "b13041",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13041",
+      "source": "GitHub: llama.cpp",
+      "published": "2026-12-07T00:14:40+00:00"
+    },
+    {
+      "title": "0.176.0-alpha.28",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.28",
+      "source": "OpenAI Codex releases",
+      "published": "2026-12-07T00:05:27+00:00"
+    },
+    {
+      "title": "b13040",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13040",
+      "source": "GitHub: llama.cpp",
+      "published": "2026-12-06T23:56:13+00:00"
+    },
+    {
+      "title": "b13039",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13039",
+      "source": "GitHub: llama.cpp",
+      "published": "2026-12-06T23:37:16+00:00"
+    },
+    {
+      "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
+      "url": "https://twitter.com/game00dev/status/2129709935953076495",
+      "source": "Hacker News (465 pts)",
+      "published": "2026-12-06T22:53:09+00:00"
+    },
+    {
+      "title": "b13037",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13037",
+      "source": "GitHub: llama.cpp",
+      "published": "2026-12-06T22:51:47+00:00"
+    },
+    {
+      "title": "b13036",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13036",
+      "source": "GitHub: llama.cpp",
+      "published": "2026-12-06T22:38:01+00:00"
+    },
+    {
+      "title": "b13035",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13035",
+      "source": "GitHub: llama.cpp",
+      "published": "2026-12-06T22:19:51+00:00"
+    },
+    {
+      "title": "0.176.0-alpha.27",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.27",
+      "source": "OpenAI Codex releases",
+      "published": "2026-12-06T21:54:49+00:00"
+    },
+    {
+      "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+      "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+      "source": "TechCrunch AI",
+      "published": "2026-12-06T21:42:49+00:00"
+    },
+    {
+      "title": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)",
+      "url": "https://simonwillison.net/2026/Dec/6/datasette-apps/",
+      "source": "Simon Willison",
+      "published": "2026-12-06T21:40:29+00:00"
+    },
+    {
+      "title": "SNL lampoons the \u2018bipartisan whoopass\u2019 of Jensen Huang\u2019s Senate hearing",
+      "url": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
+      "source": "TechCrunch AI",
+      "published": "2026-12-06T21:03:40+00:00"
+    },
+    {
+      "title": "Attorney General Todd Blanche doesn\u2019t think Nvidia committed any crimes",
+      "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+      "source": "TechCrunch AI",
+      "published": "2026-12-06T20:29:22+00:00"
+    },
+    {
+      "title": "Learnings from running an LLM honeypot network",
+      "url": "https://vectoral.com/blog/llm-honeypot-network",
+      "source": "Hacker News (106 pts)",
+      "published": "2026-12-06T20:02:17+00:00"
+    },
+    {
+      "title": "v0.35.0rc2: [XPU][CI]Fix (BMG) Qwen3-30B + V1 KV Connector path issue (#71451)",
+      "url": "https://github.com/vllm-project/vllm/releases/tag/v0.35.0rc2",
+      "source": "GitHub: vllm",
+      "published": "2026-12-06T19:43:58+00:00"
+    },
+    {
+      "title": "Apple could build an App Store for AI agents",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+      "source": "The Verge AI",
+      "published": "2026-12-06T14:11:59-05:00"
+    },
+    {
+      "title": "0.176.0-alpha.26",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.26",
+      "source": "OpenAI Codex releases",
+      "published": "2026-12-06T18:35:08+00:00"
+    },
+    {
+      "title": "Mid-conversation system instructions in the Gemini API",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+      "source": "Hacker News (97 pts)",
+      "published": "2026-12-06T17:08:35+00:00"
+    },
+    {
+      "title": "Mirage: VLM and OCR and Detection and Segment and Decide in 22 MB",
+      "url": "https://cactuscompute.com/blog/mirage",
+      "source": "Hacker News (75 pts)",
+      "published": "2026-12-06T16:35:19+00:00"
+    },
+    {
+      "title": "Pangram CEO says we should \u2018not pretend\u2019 its AI detector is \u2018infallible\u2019",
+      "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+      "source": "TechCrunch AI",
+      "published": "2026-12-06T16:32:36+00:00"
+    },
+    {
+      "title": "YouTube is demonetizing AI music",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
+      "source": "The Verge AI",
+      "published": "2026-12-06T11:21:15-05:00"
+    },
+    {
+      "title": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off one day",
+      "url": "https://twitter.com/ns123abc/status/2128911006709457268",
+      "source": "Hacker News (350 pts)",
+      "published": "2026-12-06T14:46:23+00:00"
+    },
+    {
+      "title": "LLM UI smells and how to avoid them",
+      "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+      "source": "Hacker News (993 pts)",
+      "published": "2026-12-06T13:36:11+00:00"
+    }
+  ]
+}
