@@ -1,0 +1,613 @@
+{
+  "date": "2026-12-10",
+  "label": "Thursday, 10 December 2026",
+  "note": "Fallback ranking (AI curation failed). Window: last 24h.",
+  "sources_ok": 32,
+  "sources_failed": [
+    "Microsoft AI",
+    "VentureBeat AI",
+    "Reddit r/LocalLLaMA",
+    "Reddit r/MachineLearning",
+    "Web search"
+  ],
+  "items": [
+    {
+      "source": "AWS Machine Learning",
+      "title": "From approval to enforcement: How Hyland and AWS built AI agent governance with AgentCore",
+      "url": "https://aws.amazon.com/blogs/machine-learning/from-approval-to-enforcement-how-hyland-and-aws-built-ai-agent-governance-with-agentcore/",
+      "published": "2026-12-10T17:02:23+00:00",
+      "snippet": "Hyland and AWS built and tested a prototype on Amazon Bedrock AgentCore that gives each AI agent version a signed, committee-approved passport and checks it on every call. See what a passport is, how a call passes two governance checkpoints, and how to pause or revoke one agent version without stopping the others.",
+      "category": "News",
+      "summary": "Hyland and AWS built and tested a prototype on Amazon Bedrock AgentCore that gives each AI agent version a signed, committee-approved passport and checks it on every call. See what a passport is, how a call passes two governance...",
+      "why_it_matters": "",
+      "score": 3
+    },
+    {
+      "source": "Google AI",
+      "title": "New updates to SynthID Detector",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+      "published": "2026-12-10T17:00:00+00:00",
+      "snippet": "Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's new.",
+      "category": "News",
+      "summary": "Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's new.",
+      "why_it_matters": "",
+      "score": 3
+    },
+    {
+      "source": "Google AI",
+      "title": "Playground is expanding to more countries and languages around the world.",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
+      "published": "2026-12-10T17:00:00+00:00",
+      "snippet": "Google Playground expands to 30+ new countries and 40+ languages. Build and share browser games without writing code. See what's new.",
+      "category": "News",
+      "summary": "Google Playground expands to 30+ new countries and 40+ languages. Build and share browser games without writing code. See what's new.",
+      "why_it_matters": "",
+      "score": 3
+    },
+    {
+      "source": "AWS Machine Learning",
+      "title": "How GUESS builds shoppable looks with Amazon Bedrock",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-guess-builds-shoppable-looks-with-amazon-bedrock/",
+      "published": "2026-12-10T16:52:43+00:00",
+      "snippet": "GUESS built a virtual styling assistant on Amazon Bedrock that turns open-ended requests like \"a date night outfit that sparkles\" into complete, shoppable looks from its live catalog. This post describes the architecture: an inspectable JSON search plan, hybrid retrieval with progressive fallback, and validation of the selected products.",
+      "category": "News",
+      "summary": "GUESS built a virtual styling assistant on Amazon Bedrock that turns open-ended requests like \"a date night outfit that sparkles\" into complete, shoppable looks from its live catalog. This post describes the architecture: an inspectable...",
+      "why_it_matters": "",
+      "score": 3
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Instinct brings its AI agent to Google Messages with RCS support",
+      "url": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
+      "published": "2026-12-10T16:39:55+00:00",
+      "snippet": "The AI assistant is expanding its reach through a Google partnership that lets users interact with it via RCS, with no new app to download.",
+      "category": "News",
+      "summary": "The AI assistant is expanding its reach through a Google partnership that lets users interact with it via RCS, with no new app to download.",
+      "why_it_matters": "",
+      "score": 3
+    },
+    {
+      "source": "GitHub: llama.cpp",
+      "title": "b13146",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13146",
+      "published": "2026-12-10T16:25:47+00:00",
+      "snippet": "moe-cache : look up and fill the cache within the graph ( #33963 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/79355293 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.0",
+      "category": "News",
+      "summary": "moe-cache : look up and fill the cache within the graph ( #33963 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/79355293 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64...",
+      "why_it_matters": "",
+      "score": 3
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Muse now integrates with Adobe, HubSpot, and more business platforms",
+      "url": "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/",
+      "published": "2026-12-10T16:00:00+00:00",
+      "snippet": "Muse already works with dozens of other popular business apps like Shopify and Slack, and will now also connect to Adobe, Airtable, Gusto, Hootsuite, HubSpot, Xero, and Zendesk.",
+      "category": "News",
+      "summary": "Muse already works with dozens of other popular business apps like Shopify and Slack, and will now also connect to Adobe, Airtable, Gusto, Hootsuite, HubSpot, Xero, and Zendesk.",
+      "why_it_matters": "",
+      "score": 3
+    },
+    {
+      "source": "OpenAI Codex releases",
+      "title": "rust-v0.176.0",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0",
+      "published": "2026-12-10T15:48:15+00:00",
+      "snippet": "Release 0.176.0",
+      "category": "News",
+      "summary": "Release 0.176.0",
+      "why_it_matters": "",
+      "score": 3
+    },
+    {
+      "source": "OpenAI Codex releases",
+      "title": "rust-v0.179.0-alpha.1",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.179.0-alpha.1",
+      "published": "2026-12-10T15:27:07+00:00",
+      "snippet": "Release 0.179.0-alpha.1",
+      "category": "News",
+      "summary": "Release 0.179.0-alpha.1",
+      "why_it_matters": "",
+      "score": 3
+    },
+    {
+      "source": "Hugging Face",
+      "title": "Training the next Olmo with Google Cloud TPUs",
+      "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+      "published": "2026-12-10T15:05:52+00:00",
+      "snippet": "",
+      "category": "News",
+      "summary": "",
+      "why_it_matters": "",
+      "score": 3
+    }
+  ],
+  "more": [
+    {
+      "title": "Our work with the Farm Bureau to support U.S. farmers",
+      "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/",
+      "source": "Google AI",
+      "published": "2026-12-10T16:00:00+00:00"
+    },
+    {
+      "title": "rust-v0.178.0-alpha.1",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.178.0-alpha.1",
+      "source": "OpenAI Codex releases",
+      "published": "2026-12-10T15:23:53+00:00"
+    },
+    {
+      "title": "Sunflower\u2019s AI email app is designed to make your inbox a calmer place",
+      "url": "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/",
+      "source": "TechCrunch AI",
+      "published": "2026-12-10T15:20:13+00:00"
+    },
+    {
+      "title": "Investing in San Francisco",
+      "url": "https://openai.com/index/investing-in-san-francisco-housing",
+      "source": "OpenAI",
+      "published": "2026-12-10T15:00:00+00:00"
+    },
+    {
+      "title": "Meet the man who designed Anthropic\u2019s wild corporate structure",
+      "url": "https://www.theverge.com/podcast/1049441/anthropic-ai-structure-noah-feldman-corporate-governance-ipo-control-dario-amodei",
+      "source": "The Verge AI",
+      "published": "2026-12-10T10:00:00-05:00"
+    },
+    {
+      "title": "Nscale\u2019s Anthropic data center on hold as Nvidia\u2019s austerity bites",
+      "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
+      "source": "TechCrunch AI",
+      "published": "2026-12-10T14:58:02+00:00"
+    },
+    {
+      "title": "Honoring human rights defenders",
+      "url": "https://openai.com/index/honoring-human-rights-defenders",
+      "source": "OpenAI",
+      "published": "2026-12-10T14:00:00+00:00"
+    },
+    {
+      "title": "I wore Google\u2019s trendy new AI glasses for a week",
+      "url": "https://www.theverge.com/tech/1053553/warby-parker-gentle-monster-google-android-xr-smart-glasses-hands-on",
+      "source": "The Verge AI",
+      "published": "2026-12-10T09:00:00-05:00"
+    },
+    {
+      "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+      "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+      "source": "Google DeepMind",
+      "published": "2026-12-10T13:59:25+00:00"
+    },
+    {
+      "title": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
+      "url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
+      "source": "TechCrunch AI",
+      "published": "2026-12-10T13:00:00+00:00"
+    },
+    {
+      "title": "b13145",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13145",
+      "source": "GitHub: llama.cpp",
+      "published": "2026-12-10T12:57:44+00:00"
+    },
+    {
+      "title": "b13144",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13144",
+      "source": "GitHub: llama.cpp",
+      "published": "2026-12-10T12:35:30+00:00"
+    },
+    {
+      "title": "0.177.0-alpha.7",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.0-alpha.7",
+      "source": "OpenAI Codex releases",
+      "published": "2026-12-10T11:00:49+00:00"
+    },
+    {
+      "title": "b13141",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13141",
+      "source": "GitHub: llama.cpp",
+      "published": "2026-12-10T10:45:13+00:00"
+    },
+    {
+      "title": "Ask HN: Where Is the AI Productivity?",
+      "url": "https://news.ycombinator.com/item?id=50835699",
+      "source": "Hacker News (34 pts)",
+      "published": "2026-12-10T09:25:20+00:00"
+    },
+    {
+      "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+      "url": "https://huggingface.co/blog/qvac/transcribepsy2",
+      "source": "Hugging Face",
+      "published": "2026-12-10T09:18:08+00:00"
+    },
+    {
+      "title": "0.177.0-alpha.6",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.0-alpha.6",
+      "source": "OpenAI Codex releases",
+      "published": "2026-12-10T08:48:59+00:00"
+    },
+    {
+      "title": "Unbricking six Google WiFi pucks for $7, by rubberducking Claude past every wall",
+      "url": "https://ollyconn.com/2026/05/27/unbricking-six-google-wifi-pucks/",
+      "source": "Hacker News (147 pts)",
+      "published": "2026-12-10T08:34:00+00:00"
+    },
+    {
+      "title": "Quoting Claude Model 4",
+      "url": "https://simonwillison.net/2026/Dec/10/claude-model-4/",
+      "source": "Simon Willison",
+      "published": "2026-12-10T07:35:15+00:00"
+    },
+    {
+      "title": "0.177.0-alpha.2.1",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.0-alpha.2.1",
+      "source": "OpenAI Codex releases",
+      "published": "2026-12-10T05:34:54+00:00"
+    },
+    {
+      "title": "0.177.0-alpha.5",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.0-alpha.5",
+      "source": "OpenAI Codex releases",
+      "published": "2026-12-10T05:22:29+00:00"
+    },
+    {
+      "title": "A Controlled Benchmark of NeuralSound and Moises for Two-Stem Music Source Separation",
+      "url": "https://arxiv.org/abs/2612.13797",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-10T00:00:00-05:00"
+    },
+    {
+      "title": "Human Understanding at Machine Speed: A Decision Model of Research Comprehension, with Conditional Bounds and Simulations",
+      "url": "https://arxiv.org/abs/2612.13798",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-10T00:00:00-05:00"
+    },
+    {
+      "title": "SDGYM Benchmarking generative relational models for synthetic data generation",
+      "url": "https://arxiv.org/abs/2612.13814",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-10T00:00:00-05:00"
+    },
+    {
+      "title": "Myla: Maximizing Yield on Lean Hardware for Resource-Constrained MoE Inference",
+      "url": "https://arxiv.org/abs/2612.13878",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-10T00:00:00-05:00"
+    },
+    {
+      "title": "git-signoff: Bringing Human Accountability Back to Agent-Powered Research",
+      "url": "https://arxiv.org/abs/2612.13894",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-10T00:00:00-05:00"
+    },
+    {
+      "title": "ELIAS: Efficient LLM Inference via Adaptive Speculative Decoding in the Collaborative Edge-Cloud Continuum",
+      "url": "https://arxiv.org/abs/2612.13901",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-10T00:00:00-05:00"
+    },
+    {
+      "title": "PatchlessBench: Can Coding Agents Spot High-Severity Fixes Inside the Patchless Window?",
+      "url": "https://arxiv.org/abs/2612.13924",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-10T00:00:00-05:00"
+    },
+    {
+      "title": "DTLPAC: Arithmetic Circuit for Scalable Decision-Theoretic Logic Programming",
+      "url": "https://arxiv.org/abs/2612.13959",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-10T00:00:00-05:00"
+    },
+    {
+      "title": "Aldebaran: Algorithm-system Co-design via Micro-cluster Balancing and Adaptive Query Searching for Retrieval-Augmented Generation",
+      "url": "https://arxiv.org/abs/2612.13965",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-10T00:00:00-05:00"
+    },
+    {
+      "title": "Choosing the Second Check: Provenance-Guided Verification for AI Agents",
+      "url": "https://arxiv.org/abs/2612.13974",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-10T00:00:00-05:00"
+    },
+    {
+      "title": "FineSum: Compact LLM Adaptation for Enterprise Issue Summarization and KB Retrieval",
+      "url": "https://arxiv.org/abs/2612.13750",
+      "source": "arXiv cs.CL",
+      "published": "2026-12-10T00:00:00-05:00"
+    },
+    {
+      "title": "Reflections of Human Mathematical Cognition in NLP Corpora and Large Language Models",
+      "url": "https://arxiv.org/abs/2612.13889",
+      "source": "arXiv cs.CL",
+      "published": "2026-12-10T00:00:00-05:00"
+    },
+    {
+      "title": "Who Killed the Refinement Model? Revisiting the Transformer-based Architecture for Sequence Labeling",
+      "url": "https://arxiv.org/abs/2612.13892",
+      "source": "arXiv cs.CL",
+      "published": "2026-12-10T00:00:00-05:00"
+    },
+    {
+      "title": "Who Said That? Identity and Intent in Coding-Agent Handoffs",
+      "url": "https://arxiv.org/abs/2612.13980",
+      "source": "arXiv cs.CL",
+      "published": "2026-12-10T00:00:00-05:00"
+    },
+    {
+      "title": "Mapping Retailer Assortments onto Aid Categories: Multilingual Product Categorisation on the CPU for Cash and Voucher Assistance",
+      "url": "https://arxiv.org/abs/2612.14018",
+      "source": "arXiv cs.CL",
+      "published": "2026-12-10T00:00:00-05:00"
+    },
+    {
+      "title": "Preserving Task Principles in Recursive Self-Play",
+      "url": "https://arxiv.org/abs/2612.14114",
+      "source": "arXiv cs.CL",
+      "published": "2026-12-10T00:00:00-05:00"
+    },
+    {
+      "title": "From Coupling to Adaptation: Proxy Guided Test-Time Decoding for Masked Diffusion Language Models",
+      "url": "https://arxiv.org/abs/2612.14222",
+      "source": "arXiv cs.CL",
+      "published": "2026-12-10T00:00:00-05:00"
+    },
+    {
+      "title": "BadCarrier: Exploiting GraphRAG Retrieval Interfaces for Prompt Injection",
+      "url": "https://arxiv.org/abs/2612.14246",
+      "source": "arXiv cs.CL",
+      "published": "2026-12-10T00:00:00-05:00"
+    },
+    {
+      "title": "Larynx segmentation in mid-sagittal speech production real-time MRI",
+      "url": "https://arxiv.org/abs/2612.14291",
+      "source": "arXiv cs.CL",
+      "published": "2026-12-10T00:00:00-05:00"
+    },
+    {
+      "title": "Easy to Reconstruct, Hard to Generate: Measuring the Writability of Speech Generation Targets",
+      "url": "https://arxiv.org/abs/2612.14317",
+      "source": "arXiv cs.CL",
+      "published": "2026-12-10T00:00:00-05:00"
+    },
+    {
+      "title": "b13151",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13151",
+      "source": "GitHub: llama.cpp",
+      "published": "2026-12-10T03:05:52+00:00"
+    },
+    {
+      "title": "0.177.0-alpha.4",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.0-alpha.4",
+      "source": "OpenAI Codex releases",
+      "published": "2026-12-10T02:44:29+00:00"
+    },
+    {
+      "title": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
+      "url": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/",
+      "source": "TechCrunch AI",
+      "published": "2026-12-10T02:00:00+00:00"
+    },
+    {
+      "title": "PSF Fundraiser campaign for 2026",
+      "url": "https://simonwillison.net/2026/Dec/10/donate/",
+      "source": "Simon Willison",
+      "published": "2026-12-10T01:39:20+00:00"
+    },
+    {
+      "title": "langgraph==1.3.1",
+      "url": "https://github.com/langchain-ai/langgraph/releases/tag/1.3.1",
+      "source": "GitHub: langgraph",
+      "published": "2026-12-10T01:28:12+00:00"
+    },
+    {
+      "title": "Release v0.75.0-nightly.20261210.g35ffa2f5c",
+      "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.75.0-nightly.20261210.g35ffa2f5c",
+      "source": "Gemini CLI releases",
+      "published": "2026-12-10T01:25:41+00:00"
+    },
+    {
+      "title": "langgraph-sdk==0.4.15",
+      "url": "https://github.com/langchain-ai/langgraph/releases/tag/sdk%3D%3D0.4.15",
+      "source": "GitHub: langgraph",
+      "published": "2026-12-10T00:54:58+00:00"
+    },
+    {
+      "title": "The x86-64 levels do not match the hardware",
+      "url": "https://lemire.me/blog/2026/12/09/the-x86-64-levels-do-not-match-the-hardware/",
+      "source": "Hacker News (41 pts)",
+      "published": "2026-12-10T00:43:23+00:00"
+    },
+    {
+      "title": "Nvidia just issued a slew of new warnings about problems with its business",
+      "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
+      "source": "TechCrunch AI",
+      "published": "2026-12-10T00:38:14+00:00"
+    },
+    {
+      "title": "Oil Wells Hidden in Plain Sight in L.A",
+      "url": "https://lamag.com/technology/hidden-oil-wells/",
+      "source": "Hacker News (109 pts)",
+      "published": "2026-12-10T00:34:37+00:00"
+    },
+    {
+      "title": "Cisco Secure Email Gateway: unauthenticated root RCE under active exploitation",
+      "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW",
+      "source": "Hacker News (210 pts)",
+      "published": "2026-12-10T00:10:33+00:00"
+    },
+    {
+      "title": "Phonon TTS now speaks 15 languages",
+      "url": "https://huggingface.co/blog/phonon-15-languages",
+      "source": "Hugging Face",
+      "published": "2026-12-10T00:00:00+00:00"
+    },
+    {
+      "title": "Accelerating Color\u2019s beta development with open models",
+      "url": "https://huggingface.co/blog/color-speech",
+      "source": "Hugging Face",
+      "published": "2026-12-10T00:00:00+00:00"
+    },
+    {
+      "title": "Open, Standardized Reporting for the EU AI Office\u2019s Harmful Manipulation Evaluations",
+      "url": "https://huggingface.co/blog/evaleval-eu-ai-office",
+      "source": "Hugging Face",
+      "published": "2026-12-10T00:00:00+00:00"
+    },
+    {
+      "title": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)",
+      "url": "https://simonwillison.net/2026/Dec/9/running-local-llms/",
+      "source": "Simon Willison",
+      "published": "2026-12-09T23:56:27+00:00"
+    },
+    {
+      "title": "OpenAI says ChatGPT has new interventions for conversations involving a \u2018risk of violence\u2019 to others",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
+      "source": "The Verge AI",
+      "published": "2026-12-09T18:19:04-05:00"
+    },
+    {
+      "title": "b13150: hip: tune Q4_K and Q5_K MMVQ-to-MMQ crossover on RDNA2 (#34209)",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13150",
+      "source": "GitHub: llama.cpp",
+      "published": "2026-12-09T23:14:33+00:00"
+    },
+    {
+      "title": "datasette-llama-server-mac 1.1.1a0",
+      "url": "https://simonwillison.net/2026/Dec/9/datasette-llama-server-mac/",
+      "source": "Simon Willison",
+      "published": "2026-12-09T22:58:54+00:00"
+    },
+    {
+      "title": "datasette-llama-server 0.1a0",
+      "url": "https://simonwillison.net/2026/Dec/9/datasette-llama-server/",
+      "source": "Simon Willison",
+      "published": "2026-12-09T22:49:53+00:00"
+    },
+    {
+      "title": "Google AI Ultra plan in eligible coding agents",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+      "source": "Hacker News (93 pts)",
+      "published": "2026-12-09T22:38:06+00:00"
+    },
+    {
+      "title": "Former product chief at X launches trust infrastructure startup called Foil",
+      "url": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/",
+      "source": "TechCrunch AI",
+      "published": "2026-12-09T22:26:39+00:00"
+    },
+    {
+      "title": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
+      "url": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
+      "source": "TechCrunch AI",
+      "published": "2026-12-09T22:19:32+00:00"
+    },
+    {
+      "title": "Bluefin goes distroless, rebuilt on GNOME OS from source",
+      "url": "https://docs.projectbluefin.io/blog/welcome-to-the-all-new-bluefin/",
+      "source": "Hacker News (34 pts)",
+      "published": "2026-12-09T22:15:02+00:00"
+    },
+    {
+      "title": "b13132",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13132",
+      "source": "GitHub: llama.cpp",
+      "published": "2026-12-09T22:11:35+00:00"
+    },
+    {
+      "title": "The Last Boring Slide",
+      "url": "https://claude.ai/artifact/Cy2d8Vn63CnzCtonA1LSah",
+      "source": "Hacker News (87 pts)",
+      "published": "2026-12-09T22:02:28+00:00"
+    },
+    {
+      "title": "Anthropic announces Explore, a Claude artifacts app store",
+      "url": "https://claude.com/resources/articles/explore-artifacts",
+      "source": "Hacker News (154 pts)",
+      "published": "2026-12-09T21:50:25+00:00"
+    },
+    {
+      "title": "Nvidia has reduced CEO Jensen Huang\u2019s salary to $1",
+      "url": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/",
+      "source": "TechCrunch AI",
+      "published": "2026-12-09T21:48:56+00:00"
+    },
+    {
+      "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
+      "url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
+      "source": "TechCrunch AI",
+      "published": "2026-12-09T21:17:22+00:00"
+    },
+    {
+      "title": ".NET Framework flaw lets unauthenticated attackers run code",
+      "url": "https://radar.cloudflare.com/zero-wire/dotnet-framework-aspnet-iis-rce",
+      "source": "Hacker News (318 pts)",
+      "published": "2026-12-09T21:03:04+00:00"
+    },
+    {
+      "title": "Senator Hawley introduces a data center moratorium bill, the first from a Republican",
+      "url": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/",
+      "source": "TechCrunch AI",
+      "published": "2026-12-09T20:53:13+00:00"
+    },
+    {
+      "title": "v2.1.341",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.341",
+      "source": "Claude Code releases",
+      "published": "2026-12-09T20:25:55+00:00"
+    },
+    {
+      "title": "0.177.0-alpha.3",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.0-alpha.3",
+      "source": "OpenAI Codex releases",
+      "published": "2026-12-09T20:19:12+00:00"
+    },
+    {
+      "title": "langchain-core==1.9.3",
+      "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.3",
+      "source": "GitHub: langchain",
+      "published": "2026-12-09T19:30:10+00:00"
+    },
+    {
+      "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
+      "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
+      "source": "Hugging Face",
+      "published": "2026-12-09T19:14:53+00:00"
+    },
+    {
+      "title": "v2.19.0",
+      "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.19.0",
+      "source": "Anthropic Python SDK",
+      "published": "2026-12-09T18:49:16+00:00"
+    },
+    {
+      "title": "Matthew Prince\u2019s security warning has turned X into crypto vs. Cloudflare",
+      "url": "https://www.theverge.com/tech/1052926/matthew-prince-x-crypto-vs-cloudflare",
+      "source": "The Verge AI",
+      "published": "2026-12-09T13:20:18-05:00"
+    },
+    {
+      "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+      "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+      "source": "OpenAI",
+      "published": "2026-12-09T18:00:00+00:00"
+    },
+    {
+      "title": "Enable safe agentic payments through your agent with AgentCore payments",
+      "url": "https://aws.amazon.com/blogs/machine-learning/enable-safe-agentic-payments-through-your-agent-with-agentcore-payments/",
+      "source": "AWS Machine Learning",
+      "published": "2026-12-09T17:59:42+00:00"
+    },
+    {
+      "title": "AgentCore payments now supports agentic commerce, with Stripe, PayPal and Amazon Pay",
+      "url": "https://aws.amazon.com/blogs/machine-learning/agentcore-payments-now-supports-agentic-commerce-with-stripe-paypal-and-amazon-pay/",
+      "source": "AWS Machine Learning",
+      "published": "2026-12-09T17:59:36+00:00"
+    },
+    {
+      "title": "The transition to post-quantum cryptography is urgent but confusing",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1052977/the-transition-to-post-quantum-cryptography-is-urgent-but-confusing",
+      "source": "The Verge AI",
+      "published": "2026-12-09T12:34:17-05:00"
+    }
+  ]
+}
