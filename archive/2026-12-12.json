@@ -1,0 +1,325 @@
+{
+  "date": "2026-12-12",
+  "label": "Saturday, 12 December 2026",
+  "note": "Fallback ranking (AI curation failed). Window: last 24h.",
+  "sources_ok": 32,
+  "sources_failed": [
+    "Microsoft AI",
+    "VentureBeat AI",
+    "Reddit r/LocalLLaMA",
+    "Reddit r/MachineLearning",
+    "Web search"
+  ],
+  "items": [
+    {
+      "source": "OpenAI Codex releases",
+      "title": "rust-v0.178.0-alpha.4",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.178.0-alpha.4",
+      "published": "2026-12-12T15:51:22+00:00",
+      "snippet": "Release 0.178.0-alpha.4",
+      "category": "News",
+      "summary": "Release 0.178.0-alpha.4",
+      "why_it_matters": "",
+      "score": 3
+    },
+    {
+      "source": "The Verge AI",
+      "title": "AI fan films have none of their low-budget predecessors\u2019 human charm",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
+      "published": "2026-12-12T07:00:00-05:00",
+      "snippet": "Most of this year's bigger AI \"films\" like Odysseus: The Fall have just been pale imitations of studio blockbusters. They've been sloppy, but you could see how their creators were trying to mimic the look and feel of professionally produced, prestige features. But one of the latest series of AI productions to hit the internet [\u2026]",
+      "category": "News",
+      "summary": "Most of this year's bigger AI \"films\" like Odysseus: The Fall have just been pale imitations of studio blockbusters. They've been sloppy, but you could see how their creators were trying to mimic the look and feel of professionally...",
+      "why_it_matters": "",
+      "score": 3
+    },
+    {
+      "source": "Hacker News (27 pts)",
+      "title": "Is AI killing Advent of Code? It's half the size it used to be",
+      "url": "https://blog.peng.ly/advent-of-code-is-shrinking/",
+      "published": "2026-12-12T07:46:04+00:00",
+      "snippet": "",
+      "category": "News",
+      "summary": "",
+      "why_it_matters": "",
+      "score": 3
+    },
+    {
+      "source": "Hacker News (21 pts)",
+      "title": "OpenAI Misses Product Revenue Goal by 42%, Report Says",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-11/openai-misses-product-revenue-goal-by-42-wsj-says",
+      "published": "2026-12-12T05:36:53+00:00",
+      "snippet": "",
+      "category": "News",
+      "summary": "",
+      "why_it_matters": "",
+      "score": 3
+    },
+    {
+      "source": "arXiv cs.AI",
+      "title": "Are Evaluation Outcomes Artifacts of Design Choices? Lessons from Audit Studies of Generative AI Resume Screening",
+      "url": "https://arxiv.org/abs/2612.15599",
+      "published": "2026-12-12T00:00:00-05:00",
+      "snippet": "arXiv:2612.15599v1 Announce Type: new Abstract: Generative AI supports a remarkable diversity of tasks, variation in how those tasks are formulated, and a wide range of input types. This same flexibility also creates many researcher degrees of freedom in the design of evaluations, where even seemingly minor design differences can substantially affect findings. We demonstrate this phenomenon throug",
+      "category": "News",
+      "summary": "arXiv:2612.15599v1 Announce Type: new Abstract: Generative AI supports a remarkable diversity of tasks, variation in how those tasks are formulated, and a wide range of input types. This same flexibility also creates many researcher...",
+      "why_it_matters": "",
+      "score": 3
+    },
+    {
+      "source": "arXiv cs.AI",
+      "title": "ChEBI2Logic: Natural Language to Logic Translation for Chemical Classification",
+      "url": "https://arxiv.org/abs/2612.15625",
+      "published": "2026-12-12T00:00:00-05:00",
+      "snippet": "arXiv:2612.15625v1 Announce Type: new Abstract: Chemical ontologies such as the Chemical Entities of Biological Interest (ChEBI) provide structured taxonomies for organizing chemical knowledge, but manually extending these taxonomies to new molecules remains a scalability challenge. We propose ChEBI2Logic, a pipeline for automatically translating natural language definitions of chemical classes in",
+      "category": "News",
+      "summary": "arXiv:2612.15625v1 Announce Type: new Abstract: Chemical ontologies such as the Chemical Entities of Biological Interest (ChEBI) provide structured taxonomies for organizing chemical knowledge, but manually extending these taxonomies to...",
+      "why_it_matters": "",
+      "score": 3
+    },
+    {
+      "source": "OpenAI Python SDK",
+      "title": "v3.68.0",
+      "url": "https://github.com/openai/openai-python/releases/tag/v3.68.0",
+      "published": "2026-12-12T04:27:21+00:00",
+      "snippet": "3.68.0 (2026-12-12) Features api: support agent session expiration ( #4401 ) ( 2be3787 )",
+      "category": "News",
+      "summary": "3.68.0 (2026-12-12) Features api: support agent session expiration ( #4401 ) ( 2be3787 )",
+      "why_it_matters": "",
+      "score": 3
+    },
+    {
+      "source": "GitHub: llama.cpp",
+      "title": "b13209",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13209",
+      "published": "2026-12-12T03:57:21+00:00",
+      "snippet": "opencl: drop the cvt.cl printf workaround on the Adreno 850 compiler \u2026",
+      "category": "News",
+      "summary": "opencl: drop the cvt.cl printf workaround on the Adreno 850 compiler \u2026",
+      "why_it_matters": "",
+      "score": 3
+    },
+    {
+      "source": "Gemini CLI releases",
+      "title": "Release v0.75.0-nightly.20261212.g2ecf9dce4",
+      "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.75.0-nightly.20261212.g2ecf9dce4",
+      "published": "2026-12-12T01:16:46+00:00",
+      "snippet": "What's Changed fix(core): stop InvalidStream and hook-terminated turns from falling through to checkNextSpeaker by @tadipavan in #30731 fix(core): recognize symlinked agent markdown files by @duvanka-prasad in #30722 fix(core): skip unrecognized non-numeric lines in background PID parsing by @luisfelipe-alt in #30750 fix(core,cli): validate Vertex region format and workspace .env loading by @jvarg",
+      "category": "News",
+      "summary": "What's Changed fix(core): stop InvalidStream and hook-terminated turns from falling through to checkNextSpeaker by @tadipavan in #30731 fix(core): recognize symlinked agent markdown files by @duvanka-prasad in #30722 fix(core): skip...",
+      "why_it_matters": "",
+      "score": 3
+    },
+    {
+      "source": "GitHub: langchain",
+      "title": "langchain-openai==1.8.9",
+      "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-openai%3D%3D1.8.9",
+      "published": "2026-12-12T00:52:06+00:00",
+      "snippet": "Changes since langchain-openai==1.8.8 test(openai): pin test_tool_use to Chat Completions ( #42427 ) test(openai): replace retired gpt-5-nano integration model ( #42426 ) release(openai): 1.8.9 ( #42424 ) chore(core): bump LangSmith and LangGraph SDK minimums ( #42383 ) feat(openai): require a finish signal by default on OpenAI's own API ( #42351 )",
+      "category": "News",
+      "summary": "Changes since langchain-openai==1.8.8 test(openai): pin test_tool_use to Chat Completions ( #42427 ) test(openai): replace retired gpt-5-nano integration model ( #42426 ) release(openai): 1.8.9 ( #42424 ) chore(core): bump LangSmith and...",
+      "why_it_matters": "",
+      "score": 3
+    }
+  ],
+  "more": [
+    {
+      "title": "Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation",
+      "url": "https://arxiv.org/abs/2612.15631",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-12T00:00:00-05:00"
+    },
+    {
+      "title": "Preference-Guided Algorithms for Multi-objective Boolean Optimisation Problems",
+      "url": "https://arxiv.org/abs/2612.15677",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-12T00:00:00-05:00"
+    },
+    {
+      "title": "Harness/Model Co-Design at the Architectural Level via Programmable Latent Context",
+      "url": "https://arxiv.org/abs/2612.15697",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-12T00:00:00-05:00"
+    },
+    {
+      "title": "AI Goes Mainstream: The Scaling Era and the Rise of Generative AI",
+      "url": "https://arxiv.org/abs/2612.15820",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-12T00:00:00-05:00"
+    },
+    {
+      "title": "VeriTune: Synthesis-Driven Preference Alignment for LLM-Based RTL Code Generation",
+      "url": "https://arxiv.org/abs/2612.15841",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-12T00:00:00-05:00"
+    },
+    {
+      "title": "Personal Agent Market with Verification",
+      "url": "https://arxiv.org/abs/2612.15861",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-12T00:00:00-05:00"
+    },
+    {
+      "title": "Beyond Debate Collapse: Evidential Aggregation in Multi-Agent Debate under Epistemic Uncertainty",
+      "url": "https://arxiv.org/abs/2612.15896",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-12T00:00:00-05:00"
+    },
+    {
+      "title": "Agentic Skill Attribution via Causal Graph Discovery",
+      "url": "https://arxiv.org/abs/2612.15898",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-12T00:00:00-05:00"
+    },
+    {
+      "title": "Can Weight-Space Programming Misalign LLMs?",
+      "url": "https://arxiv.org/abs/2612.15908",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-12T00:00:00-05:00"
+    },
+    {
+      "title": "From Stable Semantics to Fine-grained Signals: Hierarchical Semantic Residual Learning for Scalable, Robust and Predictable Recommendation",
+      "url": "https://arxiv.org/abs/2612.15929",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-12T00:00:00-05:00"
+    },
+    {
+      "title": "Show HN: RDUI \u2013 Reaction Diffusion Sandbox (WebGPU)",
+      "url": "https://rdui.app",
+      "source": "Hacker News (21 pts)",
+      "published": "2026-12-12T03:38:42+00:00"
+    },
+    {
+      "title": "Hello, I am Dario Amodei's horse",
+      "url": "https://twitter.com/claudeligula/status/2131458547317604808",
+      "source": "Hacker News (23 pts)",
+      "published": "2026-12-12T00:32:25+00:00"
+    },
+    {
+      "title": "langgraph==1.3.3",
+      "url": "https://github.com/langchain-ai/langgraph/releases/tag/1.3.3",
+      "source": "GitHub: langgraph",
+      "published": "2026-12-12T00:30:23+00:00"
+    },
+    {
+      "title": "langgraph-sdk==0.4.17",
+      "url": "https://github.com/langchain-ai/langgraph/releases/tag/sdk%3D%3D0.4.17",
+      "source": "GitHub: langgraph",
+      "published": "2026-12-12T00:27:42+00:00"
+    },
+    {
+      "title": "Zoox co-founder\u2019s newest project is a shape-shifting delivery robot",
+      "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
+      "source": "TechCrunch AI",
+      "published": "2026-12-12T00:11:21+00:00"
+    },
+    {
+      "title": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
+      "url": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/",
+      "source": "Simon Willison",
+      "published": "2026-12-11T23:52:35+00:00"
+    },
+    {
+      "title": "0.177.3",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.3",
+      "source": "OpenAI Codex releases",
+      "published": "2026-12-11T23:28:18+00:00"
+    },
+    {
+      "title": "langchain-fireworks==1.8.1",
+      "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-fireworks%3D%3D1.8.1",
+      "source": "GitHub: langchain",
+      "published": "2026-12-11T23:18:19+00:00"
+    },
+    {
+      "title": "Google\u2019s SynthID Detector is checking for C2PA metadata now",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+      "source": "The Verge AI",
+      "published": "2026-12-11T18:13:05-05:00"
+    },
+    {
+      "title": "langchain-anthropic==1.9.1",
+      "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-anthropic%3D%3D1.9.1",
+      "source": "GitHub: langchain",
+      "published": "2026-12-11T23:08:01+00:00"
+    },
+    {
+      "title": "GPT-6.3 Astra",
+      "url": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
+      "source": "Simon Willison",
+      "published": "2026-12-11T22:30:41+00:00"
+    },
+    {
+      "title": "Ask HN: Why doesn't Anthropic ship a software factory?",
+      "url": "https://news.ycombinator.com/item?id=50859956",
+      "source": "Hacker News (26 pts)",
+      "published": "2026-12-11T22:04:24+00:00"
+    },
+    {
+      "title": "datasette-graphql 3.2a0",
+      "url": "https://simonwillison.net/2026/Dec/11/datasette-graphql/",
+      "source": "Simon Willison",
+      "published": "2026-12-11T21:16:05+00:00"
+    },
+    {
+      "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+      "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+      "source": "Hacker News (473 pts)",
+      "published": "2026-12-11T21:12:51+00:00"
+    },
+    {
+      "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
+      "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
+      "source": "TechCrunch AI",
+      "published": "2026-12-11T20:57:05+00:00"
+    },
+    {
+      "title": "v2.1.346",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.346",
+      "source": "Claude Code releases",
+      "published": "2026-12-11T19:54:56+00:00"
+    },
+    {
+      "title": "v3.67.0",
+      "url": "https://github.com/openai/openai-python/releases/tag/v3.67.0",
+      "source": "OpenAI Python SDK",
+      "published": "2026-12-11T19:46:27+00:00"
+    },
+    {
+      "title": "Google raises Gemini 4 prices by 25%",
+      "url": "https://aistudio.google.com/docs/changelog",
+      "source": "Hacker News (38 pts)",
+      "published": "2026-12-11T19:42:24+00:00"
+    },
+    {
+      "title": "rust-v0.177.2",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.2",
+      "source": "OpenAI Codex releases",
+      "published": "2026-12-11T19:32:44+00:00"
+    },
+    {
+      "title": "Introducing GPT\u20116.3 Astra",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "source": "OpenAI",
+      "published": "2026-12-11T19:00:00+00:00"
+    },
+    {
+      "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+      "source": "The Verge AI",
+      "published": "2026-12-11T14:00:00-05:00"
+    },
+    {
+      "title": "Why dim software factories are the way forward",
+      "url": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
+      "source": "MIT Technology Review AI",
+      "published": "2026-12-11T18:23:07+00:00"
+    },
+    {
+      "title": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
+      "url": "https://arxiv.org/abs/2509.24372",
+      "source": "Hacker News (220 pts)",
+      "published": "2026-12-11T17:12:56+00:00"
+    }
+  ]
+}
