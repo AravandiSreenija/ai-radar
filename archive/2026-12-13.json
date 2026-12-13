@@ -1,0 +1,205 @@
+{
+  "date": "2026-12-13",
+  "label": "Sunday, 13 December 2026",
+  "note": "Fallback ranking (AI curation failed). Window: last 24h.",
+  "sources_ok": 32,
+  "sources_failed": [
+    "Microsoft AI",
+    "VentureBeat AI",
+    "Reddit r/LocalLLaMA",
+    "Reddit r/MachineLearning",
+    "Web search"
+  ],
+  "items": [
+    {
+      "source": "TechCrunch AI",
+      "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+      "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+      "published": "2026-12-13T15:00:00+00:00",
+      "snippet": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks.",
+      "category": "News",
+      "summary": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks.",
+      "why_it_matters": "",
+      "score": 3
+    },
+    {
+      "source": "Hacker News (18 pts)",
+      "title": "Has anyone written a complex software system with Claude?",
+      "url": "https://news.ycombinator.com/item?id=50876719",
+      "published": "2026-12-13T14:22:07+00:00",
+      "snippet": "",
+      "category": "News",
+      "summary": "",
+      "why_it_matters": "",
+      "score": 3
+    },
+    {
+      "source": "Hacker News (21 pts)",
+      "title": "SciFi Book Awards Browser",
+      "url": "https://claude.ai/artifact/LFheRdvYsk5K48BocLPCSb#grid",
+      "published": "2026-12-13T04:48:48+00:00",
+      "snippet": "",
+      "category": "News",
+      "summary": "",
+      "why_it_matters": "",
+      "score": 3
+    },
+    {
+      "source": "GitHub: llama.cpp",
+      "title": "b13235",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13235",
+      "published": "2026-12-13T02:39:20+00:00",
+      "snippet": "hexagon: support for GGML_HEXAGON_STUB build for testing host-side of\u2026",
+      "category": "News",
+      "summary": "hexagon: support for GGML_HEXAGON_STUB build for testing host-side of\u2026",
+      "why_it_matters": "",
+      "score": 3
+    },
+    {
+      "source": "Gemini CLI releases",
+      "title": "Release v0.75.0-nightly.20261213.g2ecf9dce4",
+      "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.75.0-nightly.20261213.g2ecf9dce4",
+      "published": "2026-12-13T01:28:47+00:00",
+      "snippet": "Full Changelog : v0.75.0-nightly.20261212.g2ecf9dce4...v0.75.0-nightly.20261213.g2ecf9dce4",
+      "category": "News",
+      "summary": "Full Changelog : v0.75.0-nightly.20261212.g2ecf9dce4...v0.75.0-nightly.20261213.g2ecf9dce4",
+      "why_it_matters": "",
+      "score": 3
+    },
+    {
+      "source": "Simon Willison",
+      "title": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)",
+      "url": "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/",
+      "published": "2026-12-12T23:54:53+00:00",
+      "snippet": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12) This video introduces the brand new datasette-auth-atproto plugin for Datasette, which adds the ability to \"Sign in with Bluesky\", or any other AT Protocol identity, to your Datasette instance. Unlike datasette-auth-github , this plugin does not require you to first configure an OAuth provider with a ",
+      "category": "News",
+      "summary": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12) This video introduces the brand new datasette-auth-atproto plugin for Datasette, which adds the ability to \"Sign in with Bluesky\", or any...",
+      "why_it_matters": "",
+      "score": 3
+    },
+    {
+      "source": "Simon Willison",
+      "title": "datasette-auth-atproto 0.1",
+      "url": "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/",
+      "published": "2026-12-12T23:35:39+00:00",
+      "snippet": "Release: datasette-auth-atproto 0.1 A new authentication plugin for Datasette, and the subject of today's advent video . It lets you sign in to any Datasette instance using a Bluesky account or other compatible AT Protocol identifier. The experience feels a lot like OpenAI, even to the point of using a URL-like identifier (my Bluesky/AT Protocol handle is simonwillison.net ) as the identity to kic",
+      "category": "News",
+      "summary": "Release: datasette-auth-atproto 0.1 A new authentication plugin for Datasette, and the subject of today's advent video . It lets you sign in to any Datasette instance using a Bluesky account or other compatible AT Protocol identifier. The...",
+      "why_it_matters": "",
+      "score": 3
+    },
+    {
+      "source": "OpenAI Codex releases",
+      "title": "0.177.4",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.4",
+      "published": "2026-12-12T22:01:05+00:00",
+      "snippet": "Changelog Full Changelog: rust-v0.177.3...rust-v0.177.4",
+      "category": "News",
+      "summary": "Changelog Full Changelog: rust-v0.177.3...rust-v0.177.4",
+      "why_it_matters": "",
+      "score": 3
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Google may have paused its work with data labeling startup Mercor",
+      "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+      "published": "2026-12-12T20:50:56+00:00",
+      "snippet": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
+      "category": "News",
+      "summary": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
+      "why_it_matters": "",
+      "score": 3
+    },
+    {
+      "source": "OpenAI Codex releases",
+      "title": "0.178.0-alpha.5",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.178.0-alpha.5",
+      "published": "2026-12-12T20:09:29+00:00",
+      "snippet": "Release 0.178.0-alpha.5",
+      "category": "News",
+      "summary": "Release 0.178.0-alpha.5",
+      "why_it_matters": "",
+      "score": 3
+    }
+  ],
+  "more": [
+    {
+      "title": "Algebraic Independence of Odd Zeta Values [pdf]",
+      "url": "https://github.com/openai/math/blob/main/preprints/Algebraic-independence-of-odd-zeta-values-December-11-2026/paper.pdf",
+      "source": "Hacker News (66 pts)",
+      "published": "2026-12-12T22:26:36+00:00"
+    },
+    {
+      "title": "OpenAI claims a proof of Schanuel's conjecture [pdf]",
+      "url": "https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf",
+      "source": "Hacker News (120 pts)",
+      "published": "2026-12-12T21:35:37+00:00"
+    },
+    {
+      "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
+      "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
+      "source": "Hacker News (17 pts)",
+      "published": "2026-12-12T21:18:38+00:00"
+    },
+    {
+      "title": "Claude Ultra Plan now only 10x Pro",
+      "url": "https://claude.com/pricing",
+      "source": "Hacker News (68 pts)",
+      "published": "2026-12-12T21:12:15+00:00"
+    },
+    {
+      "title": "OpenAI reportedly sees major revenue slowdown",
+      "url": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98",
+      "source": "Hacker News (196 pts)",
+      "published": "2026-12-12T21:00:02+00:00"
+    },
+    {
+      "title": "Remote code execution on Baofeng DM-32UV digital radio",
+      "url": "https://github.com/MAVProxyUser/BaoFengMemoryCorruption",
+      "source": "Hacker News (24 pts)",
+      "published": "2026-12-12T19:32:17+00:00"
+    },
+    {
+      "title": "Researchers derailed AI cyberattacks with video games",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+      "source": "The Verge AI",
+      "published": "2026-12-12T14:13:02-05:00"
+    },
+    {
+      "title": "Anthropic employees using newfound wealth to build sprawling doomsday compounds",
+      "url": "https://www.the-express.com/news/us-news/221359/anthropic-employees-wealth-doomsday-compounds",
+      "source": "Hacker News (69 pts)",
+      "published": "2026-12-12T18:43:23+00:00"
+    },
+    {
+      "title": "The abc conjecture [pdf]",
+      "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
+      "source": "Hacker News (590 pts)",
+      "published": "2026-12-12T18:11:14+00:00"
+    },
+    {
+      "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+      "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+      "source": "TechCrunch AI",
+      "published": "2026-12-12T18:00:00+00:00"
+    },
+    {
+      "title": "0.178.0-alpha.4",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.178.0-alpha.4",
+      "source": "OpenAI Codex releases",
+      "published": "2026-12-12T17:37:39+00:00"
+    },
+    {
+      "title": "OpenAI\u2019s new water and power numbers are missing the big picture",
+      "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+      "source": "The Verge AI",
+      "published": "2026-12-12T12:24:57-05:00"
+    },
+    {
+      "title": "Show HN: I left AI agents running for 15 days to build a video codec",
+      "url": "https://cribbinsb.github.io/nanocodec/",
+      "source": "Hacker News (21 pts)",
+      "published": "2026-12-12T16:36:49+00:00"
+    }
+  ]
+}
