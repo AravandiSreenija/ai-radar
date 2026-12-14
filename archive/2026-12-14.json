@@ -1,0 +1,415 @@
+{
+  "date": "2026-12-14",
+  "label": "Monday, 14 December 2026",
+  "note": "Fallback ranking (AI curation failed). Window: last 24h.",
+  "sources_ok": 32,
+  "sources_failed": [
+    "Microsoft AI",
+    "VentureBeat AI",
+    "Reddit r/LocalLLaMA",
+    "Reddit r/MachineLearning",
+    "Web search"
+  ],
+  "items": [
+    {
+      "source": "OpenAI",
+      "title": "OpenAI and NORAD bring more holiday magic to \u201cNORAD Tracks Santa\u201d",
+      "url": "https://openai.com/index/norad-tracks-santa-2026",
+      "published": "2026-12-14T20:00:00+00:00",
+      "snippet": "Explore three holiday activities from OpenAI and NORAD in ChatGPT. Design an elf outfit, turn a toy idea into a coloring page, or create a holiday story.",
+      "category": "News",
+      "summary": "Explore three holiday activities from OpenAI and NORAD in ChatGPT. Design an elf outfit, turn a toy idea into a coloring page, or create a holiday story.",
+      "why_it_matters": "",
+      "score": 3
+    },
+    {
+      "source": "OpenAI Codex releases",
+      "title": "0.178.0-alpha.6",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.178.0-alpha.6",
+      "published": "2026-12-14T17:41:44+00:00",
+      "snippet": "Release 0.178.0-alpha.6",
+      "category": "News",
+      "summary": "Release 0.178.0-alpha.6",
+      "why_it_matters": "",
+      "score": 3
+    },
+    {
+      "source": "The Verge AI",
+      "title": "Apple CEO John Ternus says he uses AI \u2018many times a day,\u2019 and not just Siri",
+      "url": "https://www.theverge.com/tech/1055800/john-ternus-omr-podcast-apple-ai-interview",
+      "published": "2026-12-14T12:37:01-05:00",
+      "snippet": "If you ask John Ternus, Apple isn't \"passive\" on AI - it just doesn't want to \"ship technology for technology's sake.\" Apple's sluggish roll-out of its AI features was one of the biggest problems facing Apple's new CEO when he took over for Tim Cook earlier this year, as the company continues to lag behind [\u2026]",
+      "category": "News",
+      "summary": "If you ask John Ternus, Apple isn't \"passive\" on AI - it just doesn't want to \"ship technology for technology's sake.\" Apple's sluggish roll-out of its AI features was one of the biggest problems facing Apple's new CEO when he took over...",
+      "why_it_matters": "",
+      "score": 3
+    },
+    {
+      "source": "Hacker News (17 pts)",
+      "title": "US cybersecurity firm Kryptos Logic provided code which powered Predator spyware",
+      "url": "https://www.lighthousereports.com/investigation/hidden-exploits/",
+      "published": "2026-12-14T17:30:31+00:00",
+      "snippet": "",
+      "category": "News",
+      "summary": "",
+      "why_it_matters": "",
+      "score": 3
+    },
+    {
+      "source": "NVIDIA",
+      "title": "What Should Companies Invest in When AI Models Keep Getting Better?",
+      "url": "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better/",
+      "published": "2026-12-14T17:00:57+00:00",
+      "snippet": "Editor\u2019s note: This post is part of the Nemotron Labs blog series, which explores how the latest open models, datasets and training techniques help businesses build specialized AI systems and applications on NVIDIA platforms. Each post highlights practical ways to use an open stack to deliver real value in production \u2014 from transparent research copilots [\u2026]",
+      "category": "News",
+      "summary": "Editor\u2019s note: This post is part of the Nemotron Labs blog series, which explores how the latest open models, datasets and training techniques help businesses build specialized AI systems and applications on NVIDIA platforms. Each post...",
+      "why_it_matters": "",
+      "score": 3
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Google\u2019s new Gemini agent takes on Muse and Instinct",
+      "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
+      "published": "2026-12-14T17:00:00+00:00",
+      "snippet": "Google is making the new Gemini agent available to users in the U.S., Canada, Australia, and South Korea.",
+      "category": "News",
+      "summary": "Google is making the new Gemini agent available to users in the U.S., Canada, Australia, and South Korea.",
+      "why_it_matters": "",
+      "score": 3
+    },
+    {
+      "source": "The Verge AI",
+      "title": "Gemini AI is getting a Muse-like agentic makeover",
+      "url": "https://www.theverge.com/tech/1055733/google-gemini-ai-agent",
+      "published": "2026-12-14T12:00:00-05:00",
+      "snippet": "Google is giving Gemini a big revamp that makes it look and work more similarly to buzzy AI agents like Meta's Muse. Google is playing a little catch-up here. While Google arguably beat Meta to AI agents with the impressive Gemini Spark earlier this year, that was initially gated behind Google's AI Ultra plan, and [\u2026]",
+      "category": "News",
+      "summary": "Google is giving Gemini a big revamp that makes it look and work more similarly to buzzy AI agents like Meta's Muse. Google is playing a little catch-up here. While Google arguably beat Meta to AI agents with the impressive Gemini Spark...",
+      "why_it_matters": "",
+      "score": 3
+    },
+    {
+      "source": "GitHub: langchain",
+      "title": "langchain-openai==1.8.10",
+      "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-openai%3D%3D1.8.10",
+      "published": "2026-12-14T16:37:36+00:00",
+      "snippet": "Changes since langchain-openai==1.8.9 release(openai): 1.8.10 ( #42470 ) feat(openai): add OpenAIPromptCachingMiddleware ( #42415 ) chore(model-profiles): refresh model profile data ( #42440 )",
+      "category": "News",
+      "summary": "Changes since langchain-openai==1.8.9 release(openai): 1.8.10 ( #42470 ) feat(openai): add OpenAIPromptCachingMiddleware ( #42415 ) chore(model-profiles): refresh model profile data ( #42440 )",
+      "why_it_matters": "",
+      "score": 3
+    },
+    {
+      "source": "Hacker News (25 pts)",
+      "title": "Launch HN: AgentJam (YC W25) \u2013 Allow your agent to speak to any agent on the web",
+      "url": "https://agentjam.com",
+      "published": "2026-12-14T15:50:47+00:00",
+      "snippet": "",
+      "category": "News",
+      "summary": "",
+      "why_it_matters": "",
+      "score": 3
+    },
+    {
+      "source": "OpenAI Python SDK",
+      "title": "v3.69.0",
+      "url": "https://github.com/openai/openai-python/releases/tag/v3.69.0",
+      "published": "2026-12-14T15:30:50+00:00",
+      "snippet": "3.69.0 (2026-12-12) Features expose retry waits and call summaries in Python ( #4404 ) ( 249599d )",
+      "category": "News",
+      "summary": "3.69.0 (2026-12-12) Features expose retry waits and call summaries in Python ( #4404 ) ( 249599d )",
+      "why_it_matters": "",
+      "score": 3
+    }
+  ],
+  "more": [
+    {
+      "title": "Anthropic boss says 'we don't know how' AI models work",
+      "url": "https://www.bbc.com/news/articles/cr0qjxl5dkwdo",
+      "source": "Hacker News (20 pts)",
+      "published": "2026-12-14T15:29:52+00:00"
+    },
+    {
+      "title": "Publishers say Meta planned book-scanning operation to train AI on millions of titles",
+      "url": "https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning",
+      "source": "The Verge AI",
+      "published": "2026-12-14T10:27:04-05:00"
+    },
+    {
+      "title": "b13267",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13267",
+      "source": "GitHub: llama.cpp",
+      "published": "2026-12-14T15:09:31+00:00"
+    },
+    {
+      "title": "Stack Overflow\u2019s boss insists it isn\u2019t dying",
+      "url": "https://www.theverge.com/podcast/1049447/stack-overflow-ceo-prashanth-chandrasekar-ai-coding-agents-claude-code-codex",
+      "source": "The Verge AI",
+      "published": "2026-12-14T10:00:00-05:00"
+    },
+    {
+      "title": "Show HN: TabRetake \u2013 Re-record app demos from JSON using Playwright and FFmpeg",
+      "url": "https://github.com/gnawbit/tabretake",
+      "source": "Hacker News (24 pts)",
+      "published": "2026-12-14T14:10:09+00:00"
+    },
+    {
+      "title": "OXIL: Cold-resuming 1M-token LLM context in 24s on a 64GB M1 Max",
+      "url": "https://github.com/zach0028/oxil/blob/main/docs/ARCHITECTURE.md",
+      "source": "Hacker News (16 pts)",
+      "published": "2026-12-14T14:02:47+00:00"
+    },
+    {
+      "title": "DeepSeek v4.1 Flash 1214 after an hour of use",
+      "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
+      "source": "Hacker News (71 pts)",
+      "published": "2026-12-14T13:59:18+00:00"
+    },
+    {
+      "title": "b13265",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13265",
+      "source": "GitHub: llama.cpp",
+      "published": "2026-12-14T13:13:16+00:00"
+    },
+    {
+      "title": "Show HN: An open-source linter for SKILL.md where every rule quotes the docs",
+      "url": "https://github.com/skillland-io/skill-validator",
+      "source": "Hacker News (19 pts)",
+      "published": "2026-12-14T13:06:50+00:00"
+    },
+    {
+      "title": "b13264",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13264",
+      "source": "GitHub: llama.cpp",
+      "published": "2026-12-14T12:53:14+00:00"
+    },
+    {
+      "title": "DeepSeek-v4.1-Flash-1214",
+      "url": "https://api-docs.deepseek.com/zh-cn/updates/",
+      "source": "Hacker News (1255 pts)",
+      "published": "2026-12-14T12:40:17+00:00"
+    },
+    {
+      "title": "DeepSeek-v4.1-Flash-1214 weights are out",
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "source": "Hacker News (70 pts)",
+      "published": "2026-12-14T12:06:02+00:00"
+    },
+    {
+      "title": "b13263",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13263",
+      "source": "GitHub: llama.cpp",
+      "published": "2026-12-14T11:59:44+00:00"
+    },
+    {
+      "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
+      "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
+      "source": "MIT Technology Review AI",
+      "published": "2026-12-14T10:00:00+00:00"
+    },
+    {
+      "title": "b13269: CUDA: use the SIMT implicit GEMM conv2d on NVIDIA without MMA (#34625)",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13269",
+      "source": "GitHub: llama.cpp",
+      "published": "2026-12-14T08:09:00+00:00"
+    },
+    {
+      "title": "Auditing Semantic Fidelity in Autonomous Formalisation: Evidence from Anthropic's Lean Mechanisation of Fermat's Last Theorem",
+      "url": "https://arxiv.org/abs/2612.17398",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-14T00:00:00-05:00"
+    },
+    {
+      "title": "LLMs as Automated Trading Strategy Generators",
+      "url": "https://arxiv.org/abs/2612.17405",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-14T00:00:00-05:00"
+    },
+    {
+      "title": "Disentangling Answer Correctness and Evidence Provenance in Retrieval-Augmented Generation for Engineering Standards",
+      "url": "https://arxiv.org/abs/2612.17422",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-14T00:00:00-05:00"
+    },
+    {
+      "title": "Parasitic-Free Three-Frequency Laws for Positive Relaxation Ports",
+      "url": "https://arxiv.org/abs/2612.17425",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-14T00:00:00-05:00"
+    },
+    {
+      "title": "Proof-carrying hypothesis testing: certified statistical inference by AI",
+      "url": "https://arxiv.org/abs/2612.17446",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-14T00:00:00-05:00"
+    },
+    {
+      "title": "Learning Reusable Partial-Order Skills from Agent Traces",
+      "url": "https://arxiv.org/abs/2612.17451",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-14T00:00:00-05:00"
+    },
+    {
+      "title": "Who Said What? Decomposing Modality Information in Multimodal Chain of Thought",
+      "url": "https://arxiv.org/abs/2612.17452",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-14T00:00:00-05:00"
+    },
+    {
+      "title": "OmniMemory: Towards Unified Omnimodal Memory for Long-Horizon Interactive Assistants",
+      "url": "https://arxiv.org/abs/2612.17453",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-14T00:00:00-05:00"
+    },
+    {
+      "title": "When Should Agents Build Reusable Tools?",
+      "url": "https://arxiv.org/abs/2612.17463",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-14T00:00:00-05:00"
+    },
+    {
+      "title": "MetaEnv: Scaling World Complexity in Tool Environment Synthesis",
+      "url": "https://arxiv.org/abs/2612.17495",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-14T00:00:00-05:00"
+    },
+    {
+      "title": "The Answer Is Always First, and That Is Where Small Models Are Weakest: Position Bias in LLM Tool Selection on MetaTool Task2",
+      "url": "https://arxiv.org/abs/2612.17348",
+      "source": "arXiv cs.CL",
+      "published": "2026-12-14T00:00:00-05:00"
+    },
+    {
+      "title": "Not All Linguistic Capabilities Degrade Equally Under Quantization",
+      "url": "https://arxiv.org/abs/2612.17349",
+      "source": "arXiv cs.CL",
+      "published": "2026-12-14T00:00:00-05:00"
+    },
+    {
+      "title": "DSALT: Sparse Attention with Adaptive Windows and Content-Selected Landmarks",
+      "url": "https://arxiv.org/abs/2612.17467",
+      "source": "arXiv cs.CL",
+      "published": "2026-12-14T00:00:00-05:00"
+    },
+    {
+      "title": "Reasoning and learning about injected concepts in language models",
+      "url": "https://arxiv.org/abs/2612.17471",
+      "source": "arXiv cs.CL",
+      "published": "2026-12-14T00:00:00-05:00"
+    },
+    {
+      "title": "A Biomedical Text Corpora Dataset for Interpreting Clinical Vision-Language Models",
+      "url": "https://arxiv.org/abs/2612.17478",
+      "source": "arXiv cs.CL",
+      "published": "2026-12-14T00:00:00-05:00"
+    },
+    {
+      "title": "SEISMOS: A Statistical Signal Detection Framework for Semantic Chunking",
+      "url": "https://arxiv.org/abs/2612.17483",
+      "source": "arXiv cs.CL",
+      "published": "2026-12-14T00:00:00-05:00"
+    },
+    {
+      "title": "What Is Language? An Algebraic Approach to Its Geometry",
+      "url": "https://arxiv.org/abs/2612.17492",
+      "source": "arXiv cs.CL",
+      "published": "2026-12-14T00:00:00-05:00"
+    },
+    {
+      "title": "DAG-KBQA: Generating and Retrieving Logical Forms for Knowledge Base Question Answering via Directed Acyclic Graph Topology",
+      "url": "https://arxiv.org/abs/2612.17493",
+      "source": "arXiv cs.CL",
+      "published": "2026-12-14T00:00:00-05:00"
+    },
+    {
+      "title": "Accelerating Learned Sparse Attention via Low-bit Indexing with Grouped Execution and Refinement",
+      "url": "https://arxiv.org/abs/2612.17562",
+      "source": "arXiv cs.CL",
+      "published": "2026-12-14T00:00:00-05:00"
+    },
+    {
+      "title": "SMSPsych: Automated Multi-Label Mapping of Psychological Techniques and Factors in SMS Texts",
+      "url": "https://arxiv.org/abs/2612.17579",
+      "source": "arXiv cs.CL",
+      "published": "2026-12-14T00:00:00-05:00"
+    },
+    {
+      "title": "b13259",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13259",
+      "source": "GitHub: llama.cpp",
+      "published": "2026-12-14T04:23:42+00:00"
+    },
+    {
+      "title": "Release v0.75.0-nightly.20261214.g1ae374fd5",
+      "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.75.0-nightly.20261214.g1ae374fd5",
+      "source": "Gemini CLI releases",
+      "published": "2026-12-14T01:16:10+00:00"
+    },
+    {
+      "title": "Ask HN: What IDE are you using?",
+      "url": "https://news.ycombinator.com/item?id=50883318",
+      "source": "Hacker News (54 pts)",
+      "published": "2026-12-14T00:24:34+00:00"
+    },
+    {
+      "title": "b13258",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13258",
+      "source": "GitHub: llama.cpp",
+      "published": "2026-12-13T23:54:56+00:00"
+    },
+    {
+      "title": "b13257",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13257",
+      "source": "GitHub: llama.cpp",
+      "published": "2026-12-13T23:46:00+00:00"
+    },
+    {
+      "title": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
+      "url": "https://simonwillison.net/2026/Dec/13/shot-scraper-video/",
+      "source": "Simon Willison",
+      "published": "2026-12-13T23:45:15+00:00"
+    },
+    {
+      "title": "b13256: opencl: reuse the xmem GEMM scratch across calls (#34509)",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13256",
+      "source": "GitHub: llama.cpp",
+      "published": "2026-12-13T23:43:42+00:00"
+    },
+    {
+      "title": "b13255",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13255",
+      "source": "GitHub: llama.cpp",
+      "published": "2026-12-13T23:43:09+00:00"
+    },
+    {
+      "title": "I\u2019m leaving Canonical and planning to support open source software in Namibia",
+      "url": "https://vurt.org/articles/leaving-canonical/",
+      "source": "Hacker News (585 pts)",
+      "published": "2026-12-13T23:31:19+00:00"
+    },
+    {
+      "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+      "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+      "source": "Simon Willison",
+      "published": "2026-12-13T22:16:51+00:00"
+    },
+    {
+      "title": "In 2027, Apple could launch smart glasses and so many iPhones",
+      "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
+      "source": "TechCrunch AI",
+      "published": "2026-12-13T21:51:05+00:00"
+    },
+    {
+      "title": "Claude users\u2019 biggest request is AI safety",
+      "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+      "source": "TechCrunch AI",
+      "published": "2026-12-13T19:33:17+00:00"
+    },
+    {
+      "title": "AI is writing the equivalent of the public internet every 15 days",
+      "url": "https://www.sid.ai/research/llm-output-vs-human-text",
+      "source": "Hacker News (432 pts)",
+      "published": "2026-12-13T19:06:06+00:00"
+    }
+  ]
+}
