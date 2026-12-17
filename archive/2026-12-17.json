@@ -1,0 +1,589 @@
+{
+  "date": "2026-12-17",
+  "label": "Thursday, 17 December 2026",
+  "note": "Fallback ranking (AI curation failed). Window: last 24h.",
+  "sources_ok": 32,
+  "sources_failed": [
+    "Microsoft AI",
+    "VentureBeat AI",
+    "Reddit r/LocalLLaMA",
+    "Reddit r/MachineLearning",
+    "Web search"
+  ],
+  "items": [
+    {
+      "source": "GitHub: llama.cpp",
+      "title": "b13412",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13412",
+      "published": "2026-12-17T08:31:35+00:00",
+      "snippet": "Enable Gate/Up/Swiglu fusion ( #34973 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/82725634 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm",
+      "category": "News",
+      "summary": "Enable Gate/Up/Swiglu fusion ( #34973 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/82725634 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS...",
+      "why_it_matters": "",
+      "score": 3
+    },
+    {
+      "source": "GitHub: llama.cpp",
+      "title": "b13411",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13411",
+      "published": "2026-12-17T08:11:02+00:00",
+      "snippet": "ggml-alloc : don't insert zero-size blocks into the free list ( #34898 ) Co-authored-by: praneshgo 227579474+praneshgo@users.noreply.github.com Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/82717124 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ub",
+      "category": "News",
+      "summary": "ggml-alloc : don't insert zero-size blocks into the free list ( #34898 ) Co-authored-by: praneshgo 227579474+praneshgo@users.noreply.github.com Website: https://llama.app Attestations...",
+      "why_it_matters": "",
+      "score": 3
+    },
+    {
+      "source": "arXiv cs.AI",
+      "title": "RSIGraph: A Recursively Self-Improving Planner for Scalable Graph Reasoning",
+      "url": "https://arxiv.org/abs/2612.25152",
+      "published": "2026-12-17T00:00:00-05:00",
+      "snippet": "arXiv:2612.25152v1 Announce Type: new Abstract: Large language models (LLMs) have demonstrated strong capabilities in mathematical reasoning, yet graph algorithmic tasks remain challenging, particularly as graph size and topological complexity increase. A natural approach is to partition a graph into subgraphs and distribute the resulting reasoning subtasks across a multi-agent system. However, th",
+      "category": "News",
+      "summary": "arXiv:2612.25152v1 Announce Type: new Abstract: Large language models (LLMs) have demonstrated strong capabilities in mathematical reasoning, yet graph algorithmic tasks remain challenging, particularly as graph size and topological...",
+      "why_it_matters": "",
+      "score": 3
+    },
+    {
+      "source": "arXiv cs.AI",
+      "title": "Calibrating Agentic LLMs for Clinical Prediction",
+      "url": "https://arxiv.org/abs/2612.25160",
+      "published": "2026-12-17T00:00:00-05:00",
+      "snippet": "arXiv:2612.25160v1 Announce Type: new Abstract: Agentic Large Language Models (LLMs) show great promise in clinical prediction using real-world clinical data. While recent studies have primarily examined their discrimination performance, their calibration performance (that is, whether predicted probabilities accurately reflect absolute clinical risk) remains largely unknown. This gap limits their ",
+      "category": "News",
+      "summary": "arXiv:2612.25160v1 Announce Type: new Abstract: Agentic Large Language Models (LLMs) show great promise in clinical prediction using real-world clinical data. While recent studies have primarily examined their discrimination performance...",
+      "why_it_matters": "",
+      "score": 3
+    },
+    {
+      "source": "arXiv cs.CL",
+      "title": "Temporal Accuracy Changes and Prompt Sensitivity in Zero-Shot LLM Classifiers",
+      "url": "https://arxiv.org/abs/2612.25438",
+      "published": "2026-12-17T00:00:00-05:00",
+      "snippet": "arXiv:2612.25438v1 Announce Type: new Abstract: A later-to-earlier accuracy ratio, termed the Drift Responsiveness Score (DRS) in this study, describes relative performance change, but does not distinguish changing class proportions from changing performance within classes. We study this distinction in zero-shot language-model classification using existing predictions on HuffPost, Amazon reviews, ",
+      "category": "News",
+      "summary": "arXiv:2612.25438v1 Announce Type: new Abstract: A later-to-earlier accuracy ratio, termed the Drift Responsiveness Score (DRS) in this study, describes relative performance change, but does not distinguish changing class proportions from...",
+      "why_it_matters": "",
+      "score": 3
+    },
+    {
+      "source": "arXiv cs.CL",
+      "title": "Auditing Recall of Named Entity Recognition Systems via Representative Sentence Sampling",
+      "url": "https://arxiv.org/abs/2612.25443",
+      "published": "2026-12-17T00:00:00-05:00",
+      "snippet": "arXiv:2612.25443v1 Announce Type: new Abstract: A deployed named entity recognition (NER) system's misses leave no trace in its output, so its recall on a new, unlabeled corpus cannot be measured from predictions alone. We run several heterogeneous NER systems on one corpus and treat their disagreement as capture-recapture data. We show that classical capture-recapture estimators fail in deploymen",
+      "category": "News",
+      "summary": "arXiv:2612.25443v1 Announce Type: new Abstract: A deployed named entity recognition (NER) system's misses leave no trace in its output, so its recall on a new, unlabeled corpus cannot be measured from predictions alone. We run several...",
+      "why_it_matters": "",
+      "score": 3
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "How Higgsfield built a fast-growing business around AI video",
+      "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
+      "published": "2026-12-17T04:53:24+00:00",
+      "snippet": "Higgsfield\u2019s co-founder explains what\u2019s fueling the AI video startup\u2019s rapid growth and how it aims to stay ahead of competitors.",
+      "category": "News",
+      "summary": "Higgsfield\u2019s co-founder explains what\u2019s fueling the AI video startup\u2019s rapid growth and how it aims to stay ahead of competitors.",
+      "why_it_matters": "",
+      "score": 3
+    },
+    {
+      "source": "GitHub: ollama",
+      "title": "v0.40.23",
+      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.23",
+      "published": "2026-12-17T04:25:36+00:00",
+      "snippet": "Nemotron 3.5 Decision 8B NVIDIA's nemotron-3.5-decision is now supported locally in Ollama. It is NVIDIA's first open decision model. It takes text and returns choices, yes/no probabilities and scores for the questions you supply. It is a 7.2 GB download. ollama run nemotron-3.5-decision \"Our checkout is down.\" --ask \"Is this urgent?\" Clef 2 Cloudflare's clef-2 is now supported locally in Ollama. ",
+      "category": "News",
+      "summary": "Nemotron 3.5 Decision 8B NVIDIA's nemotron-3.5-decision is now supported locally in Ollama. It is NVIDIA's first open decision model. It takes text and returns choices, yes/no probabilities and scores for the questions you supply. It is a...",
+      "why_it_matters": "",
+      "score": 3
+    },
+    {
+      "source": "Hacker News (259 pts)",
+      "title": "Condemn Alp\u00f6ge and Anthropic's anti-scientific behavior",
+      "url": "https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/",
+      "published": "2026-12-17T04:20:49+00:00",
+      "snippet": "",
+      "category": "News",
+      "summary": "",
+      "why_it_matters": "",
+      "score": 3
+    },
+    {
+      "source": "OpenAI Codex releases",
+      "title": "0.179.0-alpha.5.1",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.179.0-alpha.5.1",
+      "published": "2026-12-17T02:10:05+00:00",
+      "snippet": "Release 0.179.0-alpha.5.1",
+      "category": "News",
+      "summary": "Release 0.179.0-alpha.5.1",
+      "why_it_matters": "",
+      "score": 3
+    }
+  ],
+  "more": [
+    {
+      "title": "b13410",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13410",
+      "source": "GitHub: llama.cpp",
+      "published": "2026-12-17T07:49:06+00:00"
+    },
+    {
+      "title": "b13409",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13409",
+      "source": "GitHub: llama.cpp",
+      "published": "2026-12-17T05:28:33+00:00"
+    },
+    {
+      "title": "Does Performance on Educational Tasks Depend on LLMs' Math Ability?",
+      "url": "https://arxiv.org/abs/2612.25177",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-17T00:00:00-05:00"
+    },
+    {
+      "title": "A Self-Improving Rubric-Generation Agent for Machine Learning Paper Reproduction",
+      "url": "https://arxiv.org/abs/2612.25198",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-17T00:00:00-05:00"
+    },
+    {
+      "title": "AIDE: End-to-end agentic AI for inverse structural design of stretchable electronics",
+      "url": "https://arxiv.org/abs/2612.25217",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-17T00:00:00-05:00"
+    },
+    {
+      "title": "Template-Guided General-Purpose Agent for Closed-Loop TCAD Device Optimization",
+      "url": "https://arxiv.org/abs/2612.25247",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-17T00:00:00-05:00"
+    },
+    {
+      "title": "RoVeRSI: Rolling-Verified Recursive Self-Improvement from Noisy Feedback in Batched Data Streams",
+      "url": "https://arxiv.org/abs/2612.25282",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-17T00:00:00-05:00"
+    },
+    {
+      "title": "Frames: The Prompt Cache as a Third Category of Agent Context, Beside Memory and Skills",
+      "url": "https://arxiv.org/abs/2612.25352",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-17T00:00:00-05:00"
+    },
+    {
+      "title": "Toposes as Bridges for Verifying Semantic Interoperability Across Lifecycle Bill-of-Materials Views",
+      "url": "https://arxiv.org/abs/2612.25357",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-17T00:00:00-05:00"
+    },
+    {
+      "title": "Predicting Next-Year Wildfire Burn Probability Across Canada from Real-world Observations",
+      "url": "https://arxiv.org/abs/2612.25373",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-17T00:00:00-05:00"
+    },
+    {
+      "title": "Grounding Beats Evolution: An Ablation Study of Literature-Grounded LLM Agents for Alpha Factor Research",
+      "url": "https://arxiv.org/abs/2612.25399",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-17T00:00:00-05:00"
+    },
+    {
+      "title": "CLAREX: Collaborative Legal Agent Retrieval via term Expansion and query reformulation over graph-based eXperiential memory",
+      "url": "https://arxiv.org/abs/2612.25402",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-17T00:00:00-05:00"
+    },
+    {
+      "title": "When Agreement Breaks: How LLMs Handle Competing Nouns in Center Embedding",
+      "url": "https://arxiv.org/abs/2612.25450",
+      "source": "arXiv cs.CL",
+      "published": "2026-12-17T00:00:00-05:00"
+    },
+    {
+      "title": "BaLeQA: A Benchmark for Bangla Legal Question Answering",
+      "url": "https://arxiv.org/abs/2612.25477",
+      "source": "arXiv cs.CL",
+      "published": "2026-12-17T00:00:00-05:00"
+    },
+    {
+      "title": "Yachachiq-Yachakuq: Teacher-Student Transfer and Candidate Reranking for Puno Quechua ASR",
+      "url": "https://arxiv.org/abs/2612.25566",
+      "source": "arXiv cs.CL",
+      "published": "2026-12-17T00:00:00-05:00"
+    },
+    {
+      "title": "AINewsFacets: A Dataset of Multi-Faceted News Framing Analysis on AI Narratives",
+      "url": "https://arxiv.org/abs/2612.25662",
+      "source": "arXiv cs.CL",
+      "published": "2026-12-17T00:00:00-05:00"
+    },
+    {
+      "title": "K-Morph = K-POS + K-Surf: Korean morphological analysis and generation",
+      "url": "https://arxiv.org/abs/2612.25711",
+      "source": "arXiv cs.CL",
+      "published": "2026-12-17T00:00:00-05:00"
+    },
+    {
+      "title": "PinPatch: Self-Evolving Agent Procedures that Learn from Failure without Self-Diagnosis",
+      "url": "https://arxiv.org/abs/2612.25716",
+      "source": "arXiv cs.CL",
+      "published": "2026-12-17T00:00:00-05:00"
+    },
+    {
+      "title": "From general benchmarks to domain-specific retrieval: evaluating Bilge-embedding-1B and competing models on Turkish financial legislation",
+      "url": "https://arxiv.org/abs/2612.25729",
+      "source": "arXiv cs.CL",
+      "published": "2026-12-17T00:00:00-05:00"
+    },
+    {
+      "title": "Internalizing the Unspoken: Test-Time Self-Distillation for Implicit Response Control in Speech Language Models",
+      "url": "https://arxiv.org/abs/2612.25816",
+      "source": "arXiv cs.CL",
+      "published": "2026-12-17T00:00:00-05:00"
+    },
+    {
+      "title": "People selectively humanize AI speakers during speech comprehension",
+      "url": "https://arxiv.org/abs/2612.25820",
+      "source": "arXiv cs.CL",
+      "published": "2026-12-17T00:00:00-05:00"
+    },
+    {
+      "title": "On Tradies and Durries: Modelling Semantic Shift in New Zealand English Hypocoristics",
+      "url": "https://arxiv.org/abs/2612.25822",
+      "source": "arXiv cs.CL",
+      "published": "2026-12-17T00:00:00-05:00"
+    },
+    {
+      "title": "b13408",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13408",
+      "source": "GitHub: llama.cpp",
+      "published": "2026-12-17T04:52:14+00:00"
+    },
+    {
+      "title": "b13407",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13407",
+      "source": "GitHub: llama.cpp",
+      "published": "2026-12-17T03:59:34+00:00"
+    },
+    {
+      "title": "b13406",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13406",
+      "source": "GitHub: llama.cpp",
+      "published": "2026-12-17T03:41:09+00:00"
+    },
+    {
+      "title": "b13405",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13405",
+      "source": "GitHub: llama.cpp",
+      "published": "2026-12-17T03:23:00+00:00"
+    },
+    {
+      "title": "b13404",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13404",
+      "source": "GitHub: llama.cpp",
+      "published": "2026-12-17T03:04:59+00:00"
+    },
+    {
+      "title": "Release v0.76.0-nightly.20261217.g34a994f4e",
+      "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.76.0-nightly.20261217.g34a994f4e",
+      "source": "Gemini CLI releases",
+      "published": "2026-12-17T01:16:32+00:00"
+    },
+    {
+      "title": "Meta\u2019s Muse can now make images and videos, so brace for holiday AI slop",
+      "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+      "source": "TechCrunch AI",
+      "published": "2026-12-17T01:09:22+00:00"
+    },
+    {
+      "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+      "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+      "source": "TechCrunch AI",
+      "published": "2026-12-17T00:21:58+00:00"
+    },
+    {
+      "title": "Datasette Enrichments (Datasette Advent Day 16)",
+      "url": "https://simonwillison.net/2026/Dec/16/datasette-enrichments/",
+      "source": "Simon Willison",
+      "published": "2026-12-16T23:54:15+00:00"
+    },
+    {
+      "title": "I don't want your goddamn Claude output",
+      "url": "https://news.ycombinator.com/item?id=50927814",
+      "source": "Hacker News (1489 pts)",
+      "published": "2026-12-16T23:28:40+00:00"
+    },
+    {
+      "title": "v2.1.351",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.351",
+      "source": "Claude Code releases",
+      "published": "2026-12-16T23:15:14+00:00"
+    },
+    {
+      "title": "Show HN: I'm 80 and built a wisdom playground with AI",
+      "url": "https://wisdomtable.ai/",
+      "source": "Hacker News (272 pts)",
+      "published": "2026-12-16T23:02:25+00:00"
+    },
+    {
+      "title": "v3.72.0",
+      "url": "https://github.com/openai/openai-python/releases/tag/v3.72.0",
+      "source": "OpenAI Python SDK",
+      "published": "2026-12-16T22:29:46+00:00"
+    },
+    {
+      "title": "xkcd 3338: Internet Friends",
+      "url": "https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends/",
+      "source": "Simon Willison",
+      "published": "2026-12-16T22:17:40+00:00"
+    },
+    {
+      "title": "Google launches Titanium, its first dedicated frontier cyber model",
+      "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+      "source": "TechCrunch AI",
+      "published": "2026-12-16T22:01:11+00:00"
+    },
+    {
+      "title": "State AGs say they don\u2019t need new laws to rein in frontier AI",
+      "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
+      "source": "TechCrunch AI",
+      "published": "2026-12-16T20:48:54+00:00"
+    },
+    {
+      "title": "The unfolding Jensen Huang scandal: a timeline",
+      "url": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+      "source": "TechCrunch AI",
+      "published": "2026-12-16T20:40:00+00:00"
+    },
+    {
+      "title": "Muse arrives on Meta AI glasses in the US",
+      "url": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
+      "source": "TechCrunch AI",
+      "published": "2026-12-16T20:38:07+00:00"
+    },
+    {
+      "title": "Build agentic customer research workflows with AWS Quick and Listen Labs",
+      "url": "https://aws.amazon.com/blogs/machine-learning/build-agentic-customer-research-workflows-with-aws-quick-and-listen-labs/",
+      "source": "AWS Machine Learning",
+      "published": "2026-12-16T20:36:31+00:00"
+    },
+    {
+      "title": "v0.40.23-rc4: mlxrunner: bypass the file cache for near-capacity Metal loads (#20593)",
+      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.23-rc4",
+      "source": "GitHub: ollama",
+      "published": "2026-12-16T20:31:46+00:00"
+    },
+    {
+      "title": "Evaluating AI agents on open-ended computer architecture design",
+      "url": "https://arxiv.org/abs/2612.21142",
+      "source": "Hacker News (20 pts)",
+      "published": "2026-12-16T20:19:19+00:00"
+    },
+    {
+      "title": "Gemini Live 1 and Gemini Live Duplex 1",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+      "source": "Hacker News (298 pts)",
+      "published": "2026-12-16T20:07:25+00:00"
+    },
+    {
+      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+      "source": "Google DeepMind",
+      "published": "2026-12-16T20:03:38+00:00"
+    },
+    {
+      "title": "v0.40.23-rc3: mlx: add GLM 5.3 and 5.3 Flash support (#20439)",
+      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.23-rc3",
+      "source": "GitHub: ollama",
+      "published": "2026-12-16T19:56:31+00:00"
+    },
+    {
+      "title": "How Sevii builds autonomous cyber defense agents with Amazon Bedrock",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-sevii-builds-autonomous-cyber-defense-agents-with-amazon-bedrock/",
+      "source": "AWS Machine Learning",
+      "published": "2026-12-16T19:53:32+00:00"
+    },
+    {
+      "title": "v2.1.350",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.350",
+      "source": "Claude Code releases",
+      "published": "2026-12-16T19:45:09+00:00"
+    },
+    {
+      "title": "Further theorems beyond the 41 dropped by Alp\u00f6ge\u2013Anon\u2013Claude",
+      "url": "https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html",
+      "source": "Hacker News (159 pts)",
+      "published": "2026-12-16T19:15:05+00:00"
+    },
+    {
+      "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
+      "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
+      "source": "TechCrunch AI",
+      "published": "2026-12-16T19:13:34+00:00"
+    },
+    {
+      "title": "Claude's Constitution",
+      "url": "https://www.anthropic.com/constitution",
+      "source": "Hacker News (19 pts)",
+      "published": "2026-12-16T18:42:37+00:00"
+    },
+    {
+      "title": "You can talk to Muse on Meta\u2019s AI smart glasses now",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
+      "source": "The Verge AI",
+      "published": "2026-12-16T13:30:00-05:00"
+    },
+    {
+      "title": "Google scraps plan to force schools to allow AI summaries to use search",
+      "url": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
+      "source": "The Verge AI",
+      "published": "2026-12-16T13:20:59-05:00"
+    },
+    {
+      "title": "v2.1.349",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.349",
+      "source": "Claude Code releases",
+      "published": "2026-12-16T18:15:07+00:00"
+    },
+    {
+      "title": "Anthropic Economic Index report: Undercurrents",
+      "url": "https://www.anthropic.com/research/economic-index-december-2026-report",
+      "source": "Hacker News (47 pts)",
+      "published": "2026-12-16T18:13:35+00:00"
+    },
+    {
+      "title": "Cognition acquires Zellic, its second cyber acquisition in as many months",
+      "url": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
+      "source": "TechCrunch AI",
+      "published": "2026-12-16T18:00:00+00:00"
+    },
+    {
+      "title": "langgraph==1.3.4",
+      "url": "https://github.com/langchain-ai/langgraph/releases/tag/1.3.4",
+      "source": "GitHub: langgraph",
+      "published": "2026-12-16T17:53:02+00:00"
+    },
+    {
+      "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
+      "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
+      "source": "TechCrunch AI",
+      "published": "2026-12-16T17:39:53+00:00"
+    },
+    {
+      "title": "Why I believe Anthropic is not trustworthy",
+      "url": "https://mrinank.substack.com/p/why-i-believe-anthropic-is-not-trustworthy",
+      "source": "Hacker News (133 pts)",
+      "published": "2026-12-16T17:29:10+00:00"
+    },
+    {
+      "title": "langgraph-checkpoint==4.4.1",
+      "url": "https://github.com/langchain-ai/langgraph/releases/tag/checkpoint%3D%3D4.4.1",
+      "source": "GitHub: langgraph",
+      "published": "2026-12-16T17:15:24+00:00"
+    },
+    {
+      "title": "New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark",
+      "url": "https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark",
+      "source": "Hacker News (220 pts)",
+      "published": "2026-12-16T16:53:55+00:00"
+    },
+    {
+      "title": "Trust in Depth at work: Let agents do more, on your terms",
+      "url": "https://aws.amazon.com/blogs/machine-learning/trust-in-depth-at-work-let-agents-do-more-on-your-terms/",
+      "source": "AWS Machine Learning",
+      "published": "2026-12-16T16:43:51+00:00"
+    },
+    {
+      "title": "v2.22.0",
+      "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.22.0",
+      "source": "Anthropic Python SDK",
+      "published": "2026-12-16T16:42:17+00:00"
+    },
+    {
+      "title": "California Brown Pelican",
+      "url": "https://simonwillison.net/2026/Dec/16/sighting-420517649/",
+      "source": "Simon Willison",
+      "published": "2026-12-16T16:35:00+00:00"
+    },
+    {
+      "title": "OpenAI thinks AI agents need to get simpler",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
+      "source": "The Verge AI",
+      "published": "2026-12-16T11:33:19-05:00"
+    },
+    {
+      "title": "Allstate has been attacked almost continuously by AI tools",
+      "url": "https://www.allstate.com/serviceupdate",
+      "source": "Hacker News (493 pts)",
+      "published": "2026-12-16T16:22:03+00:00"
+    },
+    {
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+      "source": "Google DeepMind",
+      "published": "2026-12-16T16:00:35+00:00"
+    },
+    {
+      "title": "Ramp\u2019s valuation nearly doubles in 6 months with $3B raise",
+      "url": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
+      "source": "TechCrunch AI",
+      "published": "2026-12-16T15:54:58+00:00"
+    },
+    {
+      "title": "Photoshop and Lightroom will let you disable generative AI",
+      "url": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
+      "source": "The Verge AI",
+      "published": "2026-12-16T10:45:27-05:00"
+    },
+    {
+      "title": "Bots have taken over the internet. The data confirms it",
+      "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
+      "source": "MIT Technology Review AI",
+      "published": "2026-12-16T14:00:00+00:00"
+    },
+    {
+      "title": "Modernizing enterprise infrastructure for AI",
+      "url": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
+      "source": "MIT Technology Review AI",
+      "published": "2026-12-16T13:30:00+00:00"
+    },
+    {
+      "title": "States sue AI giants to halt \u2018ultrahazardous\u2019 AI development",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
+      "source": "The Verge AI",
+      "published": "2026-12-16T08:13:06-05:00"
+    },
+    {
+      "title": "ChatGPT\u2019s Skydive is a wild vision of the AI computer future",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on",
+      "source": "The Verge AI",
+      "published": "2026-12-16T08:00:00-05:00"
+    },
+    {
+      "title": "Making data security an advantage in the AI era",
+      "url": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
+      "source": "MIT Technology Review AI",
+      "published": "2026-12-16T13:00:00+00:00"
+    },
+    {
+      "title": "Hugging Face Memo Series",
+      "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+      "source": "Hugging Face",
+      "published": "2026-12-16T12:20:44+00:00"
+    },
+    {
+      "title": "AI shopping is glitchy, messy, and maybe great for business",
+      "url": "https://www.theverge.com/report/1054844/agentic-shopping-bots-blockers-capitalism",
+      "source": "The Verge AI",
+      "published": "2026-12-16T07:00:00-05:00"
+    },
+    {
+      "title": "v1.2.0",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/v1.2.0",
+      "source": "GitHub: llama.cpp",
+      "published": "2026-12-16T10:53:20+00:00"
+    }
+  ]
+}
