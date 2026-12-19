@@ -1,0 +1,391 @@
+{
+  "date": "2026-12-19",
+  "label": "Saturday, 19 December 2026",
+  "note": "Fallback ranking (AI curation failed). Window: last 24h.",
+  "sources_ok": 32,
+  "sources_failed": [
+    "Microsoft AI",
+    "VentureBeat AI",
+    "Reddit r/LocalLLaMA",
+    "Reddit r/MachineLearning",
+    "Web search"
+  ],
+  "items": [
+    {
+      "source": "GitHub: ollama",
+      "title": "v0.40.25-rc0: Add muse-glimmer-1.5 (#20680)",
+      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.25-rc0",
+      "published": "2026-12-19T07:55:59+00:00",
+      "snippet": "mlxrunner: support Muse Glimmer 1.5 Normalize Hugging Face embeddings after lookup and use split-half RoPE for text and vision. Respect the vision position indexing flag while retaining the original flat checkpoint layout. Select the Glimmer 1.5 renderer for numeric reasoning budgets and tool history. Cover both layouts and compare rendered prompts with the publisher template.",
+      "category": "News",
+      "summary": "mlxrunner: support Muse Glimmer 1.5 Normalize Hugging Face embeddings after lookup and use split-half RoPE for text and vision. Respect the vision position indexing flag while retaining the original flat checkpoint layout. Select the...",
+      "why_it_matters": "",
+      "score": 3
+    },
+    {
+      "source": "GitHub: llama.cpp",
+      "title": "b13501: vocab : initialize regex match outputs (#35193)",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13501",
+      "published": "2026-12-19T07:29:25+00:00",
+      "snippet": "Assisted-by: dsh:llama.cpp/ggml-org/NemoChonk-Nano-95B-A7B-Preview-GGUF (RTX 5090 32GB, DDR5 128GB)",
+      "category": "News",
+      "summary": "Assisted-by: dsh:llama.cpp/ggml-org/NemoChonk-Nano-95B-A7B-Preview-GGUF (RTX 5090 32GB, DDR5 128GB)",
+      "why_it_matters": "",
+      "score": 3
+    },
+    {
+      "source": "OpenAI Codex releases",
+      "title": "rust-v0.180.0-alpha.10",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.10",
+      "published": "2026-12-19T06:57:06+00:00",
+      "snippet": "Release 0.180.0-alpha.10",
+      "category": "News",
+      "summary": "Release 0.180.0-alpha.10",
+      "why_it_matters": "",
+      "score": 3
+    },
+    {
+      "source": "Hacker News (189 pts)",
+      "title": "42% of websites that accepted \"Reject all\" still loaded trackers",
+      "url": "https://opendingo.com/research/2026-11-popular-websites",
+      "published": "2026-12-19T05:17:10+00:00",
+      "snippet": "",
+      "category": "News",
+      "summary": "",
+      "why_it_matters": "",
+      "score": 3
+    },
+    {
+      "source": "Hacker News (19 pts)",
+      "title": "Anthropic Expands Blocks on LLM Research",
+      "url": "https://twitter.com/Sam_McCandlish/status/2134118897267728668",
+      "published": "2026-12-19T04:20:40+00:00",
+      "snippet": "",
+      "category": "News",
+      "summary": "",
+      "why_it_matters": "",
+      "score": 3
+    },
+    {
+      "source": "GitHub: llama.cpp",
+      "title": "b13499",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13499",
+      "published": "2026-12-19T02:58:51+00:00",
+      "snippet": "models : apply the attention output gate to the strided view, drop th\u2026",
+      "category": "News",
+      "summary": "models : apply the attention output gate to the strided view, drop th\u2026",
+      "why_it_matters": "",
+      "score": 3
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "a16z star Martin Casado on why we shouldn\u2019t fear an AI security apocalypse",
+      "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+      "published": "2026-12-18T23:43:27+00:00",
+      "snippet": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
+      "category": "News",
+      "summary": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
+      "why_it_matters": "",
+      "score": 3
+    },
+    {
+      "source": "GitHub: MCP Python SDK",
+      "title": "v2.4.0",
+      "url": "https://github.com/modelcontextprotocol/python-sdk/releases/tag/v2.4.0",
+      "published": "2026-12-18T23:33:21+00:00",
+      "snippet": "Version 2.4.0 adds four major features: A new OAuth client. Pass auth= to Client , and the SDK gets, stores and refreshes access tokens for you. It works in CLIs, background services and web applications with many users. Skills. A server can publish Agent Skills alongside its tools, and a client can list and read them. An expanded extensions API. An extension can define a request once for both the",
+      "category": "News",
+      "summary": "Version 2.4.0 adds four major features: A new OAuth client. Pass auth= to Client , and the SDK gets, stores and refreshes access tokens for you. It works in CLIs, background services and web applications with many users. Skills. A server...",
+      "why_it_matters": "",
+      "score": 3
+    },
+    {
+      "source": "The Verge AI",
+      "title": "ChatGPT\u2019s Skydive voice control is now on Windows",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+      "published": "2026-12-18T18:04:08-05:00",
+      "snippet": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also opening up Skydive access to more affordable ChatGPT plans, at least temporarily; the feature initially launched for Pro plans (which start at [\u2026]",
+      "category": "News",
+      "summary": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also opening up Skydive access to more...",
+      "why_it_matters": "",
+      "score": 3
+    },
+    {
+      "source": "The Verge AI",
+      "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
+      "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+      "published": "2026-12-18T17:37:33-05:00",
+      "snippet": "Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI. Now the Federal Trade Commission (FTC) and the Department of Justice (DOJ) issued a policy statement about these \"reverse acquihires\" saying that the deals still need to be reported [\u2026]",
+      "category": "News",
+      "summary": "Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI. Now the Federal Trade Commission (FTC) and the Department of Justice (DOJ)...",
+      "why_it_matters": "",
+      "score": 3
+    }
+  ],
+  "more": [
+    {
+      "title": "Ask HN: How can one help improve open models?",
+      "url": "https://news.ycombinator.com/item?id=50960937",
+      "source": "Hacker News (192 pts)",
+      "published": "2026-12-19T03:07:18+00:00"
+    },
+    {
+      "title": "b13494",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13494",
+      "source": "GitHub: llama.cpp",
+      "published": "2026-12-19T02:33:53+00:00"
+    },
+    {
+      "title": "b13492",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13492",
+      "source": "GitHub: llama.cpp",
+      "published": "2026-12-19T01:53:47+00:00"
+    },
+    {
+      "title": "Expanding our safeguards on AI research",
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "source": "Hacker News (477 pts)",
+      "published": "2026-12-19T01:45:19+00:00"
+    },
+    {
+      "title": "b13491",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13491",
+      "source": "GitHub: llama.cpp",
+      "published": "2026-12-19T01:39:00+00:00"
+    },
+    {
+      "title": "b13489",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13489",
+      "source": "GitHub: llama.cpp",
+      "published": "2026-12-19T01:08:15+00:00"
+    },
+    {
+      "title": "Three bugs in Anthropic's verified Rattle parser",
+      "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+      "source": "Hacker News (447 pts)",
+      "published": "2026-12-18T23:17:24+00:00"
+    },
+    {
+      "title": "b13496: mtmd : write the video buffer to ffmpeg in chunks (#34199)",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13496",
+      "source": "GitHub: llama.cpp",
+      "published": "2026-12-18T22:46:02+00:00"
+    },
+    {
+      "title": "rust-v0.180.0-alpha.9",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.9",
+      "source": "OpenAI Codex releases",
+      "published": "2026-12-18T22:34:06+00:00"
+    },
+    {
+      "title": "b13495",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13495",
+      "source": "GitHub: llama.cpp",
+      "published": "2026-12-18T22:27:55+00:00"
+    },
+    {
+      "title": "0.180.0-alpha.8",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.8",
+      "source": "OpenAI Codex releases",
+      "published": "2026-12-18T22:23:08+00:00"
+    },
+    {
+      "title": "b13493: sycl : support add() ut for f16_fp32 to fix the ut crash (#34567)",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13493",
+      "source": "GitHub: llama.cpp",
+      "published": "2026-12-18T22:20:40+00:00"
+    },
+    {
+      "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+      "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+      "source": "TechCrunch AI",
+      "published": "2026-12-18T22:19:44+00:00"
+    },
+    {
+      "title": "b13490",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13490",
+      "source": "GitHub: llama.cpp",
+      "published": "2026-12-18T21:53:51+00:00"
+    },
+    {
+      "title": "v3.74.1",
+      "url": "https://github.com/openai/openai-python/releases/tag/v3.74.1",
+      "source": "OpenAI Python SDK",
+      "published": "2026-12-18T21:48:54+00:00"
+    },
+    {
+      "title": "Search open data portals and import data into Datasette (Datasette Advent Day 18)",
+      "url": "https://simonwillison.net/2026/Dec/18/search-open-data-portals/",
+      "source": "Simon Willison",
+      "published": "2026-12-18T21:31:00+00:00"
+    },
+    {
+      "title": "New versions of CockroachDB are going to be closed source",
+      "url": "https://www.cockroachlabs.com/blog/source-code-protection/",
+      "source": "Hacker News (334 pts)",
+      "published": "2026-12-18T20:50:26+00:00"
+    },
+    {
+      "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+      "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+      "source": "TechCrunch AI",
+      "published": "2026-12-18T20:48:26+00:00"
+    },
+    {
+      "title": "v2.1.353",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.353",
+      "source": "Claude Code releases",
+      "published": "2026-12-18T20:34:55+00:00"
+    },
+    {
+      "title": "The Last Humans Writing Code Have One Move Left",
+      "url": "https://www.youtube.com/watch?v=a6qA68Wehkw",
+      "source": "Hacker News (19 pts)",
+      "published": "2026-12-18T20:10:21+00:00"
+    },
+    {
+      "title": "datasette-import-from-url 0.1a1",
+      "url": "https://simonwillison.net/2026/Dec/18/datasette-import-from-url/",
+      "source": "Simon Willison",
+      "published": "2026-12-18T19:58:31+00:00"
+    },
+    {
+      "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
+      "url": "https://github.com/V3sr/chonk.cpp",
+      "source": "Hacker News (289 pts)",
+      "published": "2026-12-18T19:57:18+00:00"
+    },
+    {
+      "title": "datasette-open-data-search 0.1a0",
+      "url": "https://simonwillison.net/2026/Dec/18/datasette-open-data-search/",
+      "source": "Simon Willison",
+      "published": "2026-12-18T19:54:46+00:00"
+    },
+    {
+      "title": "Introducing GLM 5.4 on Amazon Bedrock",
+      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-glm-5-4-on-amazon-bedrock/",
+      "source": "AWS Machine Learning",
+      "published": "2026-12-18T19:10:24+00:00"
+    },
+    {
+      "title": "Set numeric targets in Amazon SageMaker AI inference recommendations",
+      "url": "https://aws.amazon.com/blogs/machine-learning/set-numeric-targets-in-amazon-sagemaker-ai-inference-recommendations/",
+      "source": "AWS Machine Learning",
+      "published": "2026-12-18T18:44:55+00:00"
+    },
+    {
+      "title": "v2.23.0",
+      "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.23.0",
+      "source": "Anthropic Python SDK",
+      "published": "2026-12-18T18:43:12+00:00"
+    },
+    {
+      "title": "How we moved 80% of our AI workload to a 4B model",
+      "url": "https://www.morphik.ai/guides/why-we-finetuned-a-4b-model-to-code-invoices",
+      "source": "Hacker News (16 pts)",
+      "published": "2026-12-18T18:19:38+00:00"
+    },
+    {
+      "title": "Understanding AI agent costs: Agent-level cost visibility with Amazon Bedrock AgentCore",
+      "url": "https://aws.amazon.com/blogs/machine-learning/understanding-ai-agent-costs-agent-level-cost-visibility-with-amazon-bedrock-agentcore/",
+      "source": "AWS Machine Learning",
+      "published": "2026-12-18T18:17:12+00:00"
+    },
+    {
+      "title": "Swarmholler: Search Anna's Archive and other book and paper catalogs offline",
+      "url": "https://github.com/emberian/swarmholler",
+      "source": "Hacker News (285 pts)",
+      "published": "2026-12-18T18:04:36+00:00"
+    },
+    {
+      "title": "0.180.0-alpha.7",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.7",
+      "source": "OpenAI Codex releases",
+      "published": "2026-12-18T17:40:55+00:00"
+    },
+    {
+      "title": "ijson-pyodide 3.6.0.post1",
+      "url": "https://simonwillison.net/2026/Dec/18/ijson-pyodide/",
+      "source": "Simon Willison",
+      "published": "2026-12-18T17:30:39+00:00"
+    },
+    {
+      "title": "v3.74.0",
+      "url": "https://github.com/openai/openai-python/releases/tag/v3.74.0",
+      "source": "OpenAI Python SDK",
+      "published": "2026-12-18T17:09:18+00:00"
+    },
+    {
+      "title": "How We Built Intelligent UI in ChatGPT",
+      "url": "https://openai.com/index/how-we-built-intelligent-ui/",
+      "source": "Hacker News (19 pts)",
+      "published": "2026-12-18T17:06:17+00:00"
+    },
+    {
+      "title": "Ask HN: What is the point of LICENCE in the AI age?",
+      "url": "https://news.ycombinator.com/item?id=50954030",
+      "source": "Hacker News (171 pts)",
+      "published": "2026-12-18T16:59:32+00:00"
+    },
+    {
+      "title": "langgraph==1.3.5",
+      "url": "https://github.com/langchain-ai/langgraph/releases/tag/1.3.5",
+      "source": "GitHub: langgraph",
+      "published": "2026-12-18T16:12:26+00:00"
+    },
+    {
+      "title": "langgraph-prebuilt==1.2.0",
+      "url": "https://github.com/langchain-ai/langgraph/releases/tag/prebuilt%3D%3D1.2.0",
+      "source": "GitHub: langgraph",
+      "published": "2026-12-18T16:06:58+00:00"
+    },
+    {
+      "title": "Google\u2019s 2026 year in review: Research breakthroughs for the agentic era",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+      "source": "Google AI",
+      "published": "2026-12-18T16:00:00+00:00"
+    },
+    {
+      "title": "OpenAI adds live video chat to ChatGPT",
+      "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+      "source": "TechCrunch AI",
+      "published": "2026-12-18T16:00:00+00:00"
+    },
+    {
+      "title": "datasette-unsafe-root-for-all 0.1a0",
+      "url": "https://simonwillison.net/2026/Dec/18/datasette-unsafe-root-for-all/",
+      "source": "Simon Willison",
+      "published": "2026-12-18T15:33:37+00:00"
+    },
+    {
+      "title": "langchain-fireworks==1.8.2",
+      "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-fireworks%3D%3D1.8.2",
+      "source": "GitHub: langchain",
+      "published": "2026-12-18T14:50:42+00:00"
+    },
+    {
+      "title": "v0.36.0rc1",
+      "url": "https://github.com/vllm-project/vllm/releases/tag/v0.36.0rc1",
+      "source": "GitHub: vllm",
+      "published": "2026-12-18T13:18:22+00:00"
+    },
+    {
+      "title": "Anthropic wants scientists to test Claude\u2019s thousands of biology \u2018discoveries\u2019",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
+      "source": "The Verge AI",
+      "published": "2026-12-18T08:00:03-05:00"
+    },
+    {
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "url": "https://openai.com/index/human-oversight-of-ai-research",
+      "source": "OpenAI",
+      "published": "2026-12-18T11:30:00+00:00"
+    },
+    {
+      "title": "rust-v0.180.0-alpha.6",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.6",
+      "source": "OpenAI Codex releases",
+      "published": "2026-12-18T11:00:59+00:00"
+    }
+  ]
+}
