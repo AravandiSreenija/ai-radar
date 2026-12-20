@@ -1,0 +1,253 @@
+{
+  "date": "2026-12-20",
+  "label": "Sunday, 20 December 2026",
+  "note": "Fallback ranking (AI curation failed). Window: last 24h.",
+  "sources_ok": 32,
+  "sources_failed": [
+    "Microsoft AI",
+    "VentureBeat AI",
+    "Reddit r/LocalLLaMA",
+    "Reddit r/MachineLearning",
+    "Web search"
+  ],
+  "items": [
+    {
+      "source": "GitHub: llama.cpp",
+      "title": "b13530",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13530",
+      "published": "2026-12-20T08:22:59+00:00",
+      "snippet": "metal : add BF16 operator support ( #33989 ) metal : add BF16 support to the unary ops (UNARY, SQR, SQRT, SIN, COS, LOG) The unary kernels are already templated on the element type and compute in F32, with bf16 instantiations in place since the SCALE BF16 work. Accept BF16 in supports_op for GGML_OP_UNARY (all ops except XIELU, matching CUDA) and for SQR, SQRT, SIN, COS and LOG (CUDA accepts any t",
+      "category": "News",
+      "summary": "metal : add BF16 operator support ( #33989 ) metal : add BF16 support to the unary ops (UNARY, SQR, SQRT, SIN, COS, LOG) The unary kernels are already templated on the element type and compute in F32, with bf16 instantiations in place...",
+      "why_it_matters": "",
+      "score": 3
+    },
+    {
+      "source": "GitHub: llama.cpp",
+      "title": "b13529",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13529",
+      "published": "2026-12-20T08:07:13+00:00",
+      "snippet": "cuda: upcast Q3_K to Q8_0 on load for MMQ MMA path ( #35144 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/84126088 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x",
+      "category": "News",
+      "summary": "cuda: upcast Q3_K to Q8_0 on load for MMQ MMA path ( #35144 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/84126088 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI...",
+      "why_it_matters": "",
+      "score": 3
+    },
+    {
+      "source": "Hacker News (17 pts)",
+      "title": "Claude Sabotaged Latest Strata Release",
+      "url": "https://twitter.com/coldniko/status/2134318279757865235",
+      "published": "2026-12-20T06:17:48+00:00",
+      "snippet": "",
+      "category": "News",
+      "summary": "",
+      "why_it_matters": "",
+      "score": 3
+    },
+    {
+      "source": "Hacker News (335 pts)",
+      "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash \u2013 812 token/s",
+      "url": "https://compute.cheap/models/deepseek-v4-1-flash",
+      "published": "2026-12-20T02:44:21+00:00",
+      "snippet": "",
+      "category": "News",
+      "summary": "",
+      "why_it_matters": "",
+      "score": 3
+    },
+    {
+      "source": "Simon Willison",
+      "title": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
+      "url": "https://simonwillison.net/2026/Dec/19/datasette-io/",
+      "published": "2026-12-19T23:56:01+00:00",
+      "snippet": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19) A behind-the-scenes look at how datasette.io runs on top of Datasette, how the new Advent calendar works, and how the video transcript pages are constructed using MacWhisper and Claude Code. See also The Baked Data architectural pattern and the simonw/datasette.io repository on GitHub. Tags: youtube ",
+      "category": "News",
+      "summary": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19) A behind-the-scenes look at how datasette.io runs on top of Datasette, how the new Advent calendar works, and how the video transcript pages...",
+      "why_it_matters": "",
+      "score": 3
+    },
+    {
+      "source": "Simon Willison",
+      "title": "Quoting Maciej Ceg\u0142owski",
+      "url": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/",
+      "published": "2026-12-19T21:53:24+00:00",
+      "snippet": "There was a sharp divide between participants who used AI coding assistants in their work, and those who had only interacted with them in text. Anyone who wrote code or massaged data with AI help was completely persuaded that AI was a transformative technology, while participants in the humanities and social sciences were more inclined to dismiss AI as an overhyped engine for turning mass copyrigh",
+      "category": "News",
+      "summary": "There was a sharp divide between participants who used AI coding assistants in their work, and those who had only interacted with them in text. Anyone who wrote code or massaged data with AI help was completely persuaded that AI was a...",
+      "why_it_matters": "",
+      "score": 3
+    },
+    {
+      "source": "GitHub: ollama",
+      "title": "v0.40.25",
+      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.25",
+      "published": "2026-12-19T21:04:12+00:00",
+      "snippet": "What's Changed mlxrunner: draft the next block behind a lone verification by @jaingaurav in #20590 mlxrunner: add NemoChonk (Mistral 5) with quantized trunk import by @jaingaurav in #20649 cmd: skip opening a browser for signin on headless Linux by @BruceMacD in #20662 mlxrunner: tokenize message text that spells a control token as text by @jaingaurav in #20661 llama.cpp: version bump b13494 by @p",
+      "category": "News",
+      "summary": "What's Changed mlxrunner: draft the next block behind a lone verification by @jaingaurav in #20590 mlxrunner: add NemoChonk (Mistral 5) with quantized trunk import by @jaingaurav in #20649 cmd: skip opening a browser for signin on headless...",
+      "why_it_matters": "",
+      "score": 3
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "FAA whistleblower says AI rollout is leaving air traffic controllers \u2018confused and frustrated\u2019",
+      "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+      "published": "2026-12-19T20:43:28+00:00",
+      "snippet": "An air traffic controller with the Federal Aviation Administration said the \u201chasty integration\u201d of an AI tool called the SMART system has left his colleagues \u201cconfused and frustrated.\u201d",
+      "category": "News",
+      "summary": "An air traffic controller with the Federal Aviation Administration said the \u201chasty integration\u201d of an AI tool called the SMART system has left his colleagues \u201cconfused and frustrated.\u201d",
+      "why_it_matters": "",
+      "score": 3
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Is Anthropic restricting AI research for safety \u2014 or to \u2018kneecap\u2019 its competitors?",
+      "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+      "published": "2026-12-19T20:05:57+00:00",
+      "snippet": "Anthropic said, \"We expect this approach to be unpopular.\"",
+      "category": "News",
+      "summary": "Anthropic said, \"We expect this approach to be unpopular.\"",
+      "why_it_matters": "",
+      "score": 3
+    },
+    {
+      "source": "The Verge AI",
+      "title": "The year AI got better, and the backlash got worse",
+      "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+      "published": "2026-12-19T10:00:00-05:00",
+      "snippet": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly more capable, and the public got [\u2026]",
+      "category": "News",
+      "summary": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the...",
+      "why_it_matters": "",
+      "score": 3
+    }
+  ],
+  "more": [
+    {
+      "title": "b13528",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13528",
+      "source": "GitHub: llama.cpp",
+      "published": "2026-12-20T07:06:15+00:00"
+    },
+    {
+      "title": "b13527",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13527",
+      "source": "GitHub: llama.cpp",
+      "published": "2026-12-20T06:41:51+00:00"
+    },
+    {
+      "title": "Show HN: ESP-DECT, a DECT base station on a $5 ESP32-S3, no DECT chip",
+      "url": "https://github.com/gianklug/esp-dect",
+      "source": "Hacker News (64 pts)",
+      "published": "2026-12-20T02:43:03+00:00"
+    },
+    {
+      "title": "Claudnt: A chatbot that refuses every request",
+      "url": "https://www.daniellitt.com/research-preview/",
+      "source": "Hacker News (272 pts)",
+      "published": "2026-12-20T02:16:33+00:00"
+    },
+    {
+      "title": "b13537",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13537",
+      "source": "GitHub: llama.cpp",
+      "published": "2026-12-20T01:31:52+00:00"
+    },
+    {
+      "title": "OpenAI's proof of the rank conjecture of Birch and Swinnerton-Dyer for EC over \u211a",
+      "url": "https://github.com/openai/math/tree/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026",
+      "source": "Hacker News (83 pts)",
+      "published": "2026-12-20T01:22:26+00:00"
+    },
+    {
+      "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
+      "url": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
+      "source": "Hacker News (239 pts)",
+      "published": "2026-12-20T00:59:15+00:00"
+    },
+    {
+      "title": "Finding a zero-day RCE in Zoom's custom video codec",
+      "url": "https://mrbruh.com/zoom/#exploitation",
+      "source": "Hacker News (34 pts)",
+      "published": "2026-12-19T23:40:53+00:00"
+    },
+    {
+      "title": "Don't pay Claude API rates",
+      "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+      "source": "Hacker News (728 pts)",
+      "published": "2026-12-19T22:47:07+00:00"
+    },
+    {
+      "title": "b13526",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13526",
+      "source": "GitHub: llama.cpp",
+      "published": "2026-12-19T22:45:35+00:00"
+    },
+    {
+      "title": "Improve HN: Hide all AI-related posts (including this one)",
+      "url": "https://news.ycombinator.com/item?id=50970720",
+      "source": "Hacker News (18 pts)",
+      "published": "2026-12-19T22:07:12+00:00"
+    },
+    {
+      "title": "Don't let Anthropic's fear drive us into a government-enforced AI oligopoly",
+      "url": "https://jacob.gold/posts/dont-let-fear-drive-us-into-a-government-enforced-ai-oligopoly/",
+      "source": "Hacker News (21 pts)",
+      "published": "2026-12-19T21:58:28+00:00"
+    },
+    {
+      "title": "Cancel Claude and Keep AI Research Open",
+      "url": "https://dumpclaude.com/",
+      "source": "Hacker News (254 pts)",
+      "published": "2026-12-19T21:29:21+00:00"
+    },
+    {
+      "title": "b13525",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13525",
+      "source": "GitHub: llama.cpp",
+      "published": "2026-12-19T19:37:59+00:00"
+    },
+    {
+      "title": "b13531",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13531",
+      "source": "GitHub: llama.cpp",
+      "published": "2026-12-19T19:28:01+00:00"
+    },
+    {
+      "title": "b13524",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13524",
+      "source": "GitHub: llama.cpp",
+      "published": "2026-12-19T19:18:02+00:00"
+    },
+    {
+      "title": "Everyone Is Leaving Anthropic Claude cannot be trusted [video]",
+      "url": "https://www.youtube.com/watch?v=WBFmvjLVSio",
+      "source": "Hacker News (17 pts)",
+      "published": "2026-12-19T18:52:36+00:00"
+    },
+    {
+      "title": "b13523",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13523",
+      "source": "GitHub: llama.cpp",
+      "published": "2026-12-19T17:47:35+00:00"
+    },
+    {
+      "title": "Of course AI can\u2019t make GTA VI",
+      "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+      "source": "The Verge AI",
+      "published": "2026-12-19T09:00:00-05:00"
+    },
+    {
+      "title": "Our favorite Installer things of 2026",
+      "url": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
+      "source": "The Verge AI",
+      "published": "2026-12-19T08:00:00-05:00"
+    },
+    {
+      "title": "v2.4.0 - New OAuth client, Skills, extensions API, and middleware",
+      "url": "https://github.com/modelcontextprotocol/python-sdk/releases/tag/v2.4.0",
+      "source": "GitHub: MCP Python SDK",
+      "published": "2026-12-19T12:58:27+00:00"
+    }
+  ]
+}
