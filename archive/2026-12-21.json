@@ -1,0 +1,445 @@
+{
+  "date": "2026-12-21",
+  "label": "Monday, 21 December 2026",
+  "note": "Fallback ranking (AI curation failed). Window: last 24h.",
+  "sources_ok": 32,
+  "sources_failed": [
+    "Microsoft AI",
+    "VentureBeat AI",
+    "Reddit r/LocalLLaMA",
+    "Reddit r/MachineLearning",
+    "Web search"
+  ],
+  "items": [
+    {
+      "source": "GitHub: llama.cpp",
+      "title": "b13565: CUDA: add a mul_mat path for very small K (#35314)",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13565",
+      "published": "2026-12-21T09:20:44+00:00",
+      "snippet": "CUDA: add a mul_mat path for very small K Assisted-by: Claude Opus 5.5 CUDA: small-K mul_mat review nits test-backend-ops ran n = 100003 for every weight type, K and M. These 45 cases took most of the time of the new cases. One such case per weight type is kept. ggml_cuda_op_mul_mat applies the weight scale after every path that does not fold it, so the small-K path does not have to reject scaled ",
+      "category": "News",
+      "summary": "CUDA: add a mul_mat path for very small K Assisted-by: Claude Opus 5.5 CUDA: small-K mul_mat review nits test-backend-ops ran n = 100003 for every weight type, K and M. These 45 cases took most of the time of the new cases. One such case...",
+      "why_it_matters": "",
+      "score": 3
+    },
+    {
+      "source": "OpenAI Codex releases",
+      "title": "rust-v0.180.0-alpha.16",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.16",
+      "published": "2026-12-21T09:15:21+00:00",
+      "snippet": "Release 0.180.0-alpha.16",
+      "category": "News",
+      "summary": "Release 0.180.0-alpha.16",
+      "why_it_matters": "",
+      "score": 3
+    },
+    {
+      "source": "GitHub: llama.cpp",
+      "title": "b13563",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13563",
+      "published": "2026-12-21T08:20:57+00:00",
+      "snippet": "Add MoE Cache Warmup ( #35301 ) Adds a warmup to populate the MoE cache during model load. Enabled by default, disabled with env LLAMA_MOE_CACHE_WARMUP=0 Prevents first requests from prompt processing with empty cache, improving E2E TTFT significantly with longer prompts. Assisted-by: Glimmer 1.5 30b Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/844716",
+      "category": "News",
+      "summary": "Add MoE Cache Warmup ( #35301 ) Adds a warmup to populate the MoE cache during model load. Enabled by default, disabled with env LLAMA_MOE_CACHE_WARMUP=0 Prevents first requests from prompt processing with empty cache, improving E2E TTFT...",
+      "why_it_matters": "",
+      "score": 3
+    },
+    {
+      "source": "GitHub: langchain",
+      "title": "langchain-openrouter==0.3.1",
+      "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-openrouter%3D%3D0.3.1",
+      "published": "2026-12-21T06:57:58+00:00",
+      "snippet": "Changes since langchain-openrouter==0.3.0 test(openrouter): replace retired audio test model ( #42579 ) release(openrouter): 0.3.1 ( #42576 ) chore(model-profiles): refresh model profile data ( #42559 ) feat: support Python 3.15 in partner packages ( #42531 ) chore(model-profiles): refresh model profile data ( #42529 ) chore(model-profiles): refresh model profile data ( #42484 ) chore(model-profil",
+      "category": "News",
+      "summary": "Changes since langchain-openrouter==0.3.0 test(openrouter): replace retired audio test model ( #42579 ) release(openrouter): 0.3.1 ( #42576 ) chore(model-profiles): refresh model profile data ( #42559 ) feat: support Python 3.15 in partner...",
+      "why_it_matters": "",
+      "score": 3
+    },
+    {
+      "source": "GitHub: langchain",
+      "title": "langchain-fireworks==1.8.3",
+      "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-fireworks%3D%3D1.8.3",
+      "published": "2026-12-21T06:56:26+00:00",
+      "snippet": "Changes since langchain-fireworks==1.8.2 release(fireworks): 1.8.3 ( #42577 ) chore(model-profiles): refresh model profile data ( #42559 ) feat: support Python 3.15 in partner packages ( #42531 ) chore(model-profiles): refresh model profile data ( #42529 )",
+      "category": "News",
+      "summary": "Changes since langchain-fireworks==1.8.2 release(fireworks): 1.8.3 ( #42577 ) chore(model-profiles): refresh model profile data ( #42559 ) feat: support Python 3.15 in partner packages ( #42531 ) chore(model-profiles): refresh model...",
+      "why_it_matters": "",
+      "score": 3
+    },
+    {
+      "source": "OpenAI Codex releases",
+      "title": "0.180.0-alpha.15",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.15",
+      "published": "2026-12-21T06:39:45+00:00",
+      "snippet": "Release 0.180.0-alpha.15",
+      "category": "News",
+      "summary": "Release 0.180.0-alpha.15",
+      "why_it_matters": "",
+      "score": 3
+    },
+    {
+      "source": "arXiv cs.AI",
+      "title": "Consilient persona induction from observed behaviour for user simulation by language models",
+      "url": "https://arxiv.org/abs/2612.29581",
+      "published": "2026-12-21T00:00:00-05:00",
+      "snippet": "arXiv:2612.29581v1 Announce Type: new Abstract: Language models are nowadays used to generate so-called silicon samples by simulating users from personas which are short textual descriptions of users induced from their behavioural history. A persona can, however, match the history yet predict poorly in new contexts if competing explanations fit the history. For example, a user who reads political ",
+      "category": "News",
+      "summary": "arXiv:2612.29581v1 Announce Type: new Abstract: Language models are nowadays used to generate so-called silicon samples by simulating users from personas which are short textual descriptions of users induced from their behavioural history....",
+      "why_it_matters": "",
+      "score": 3
+    },
+    {
+      "source": "arXiv cs.AI",
+      "title": "NVIDIA-Labs Open Computer Agent (NOCA): Secure, Scalable Computer Use",
+      "url": "https://arxiv.org/abs/2612.29645",
+      "published": "2026-12-21T00:00:00-05:00",
+      "snippet": "arXiv:2612.29645v1 Announce Type: new Abstract: Computer-use agents operate a machine through its graphical interface, browser, and shell, which lets them complete workflows that no application API exposes. Such an agent acts with a user's authority while it reads content that anyone may have written, so the central security question is whether it can complete an authorized task while controls out",
+      "category": "News",
+      "summary": "arXiv:2612.29645v1 Announce Type: new Abstract: Computer-use agents operate a machine through its graphical interface, browser, and shell, which lets them complete workflows that no application API exposes. Such an agent acts with a user's...",
+      "why_it_matters": "",
+      "score": 3
+    },
+    {
+      "source": "arXiv cs.CL",
+      "title": "LLMs Judge You Harshly When You Speak Figuratively",
+      "url": "https://arxiv.org/abs/2612.29571",
+      "published": "2026-12-21T00:00:00-05:00",
+      "snippet": "arXiv:2612.29571v1 Announce Type: new Abstract: LLMs are increasingly used to judge people and their work, from moral advice to scientific paper review. We show that these judgments become harsher when the question is phrased figuratively. Given a moral scenario, we rewrite only the question as metaphor, hyperbole, simile and sarcasm, verified by human annotators to preserve the same meaning. We t",
+      "category": "News",
+      "summary": "arXiv:2612.29571v1 Announce Type: new Abstract: LLMs are increasingly used to judge people and their work, from moral advice to scientific paper review. We show that these judgments become harsher when the question is phrased figuratively....",
+      "why_it_matters": "",
+      "score": 3
+    },
+    {
+      "source": "arXiv cs.CL",
+      "title": "Zero-LLM Cross-Lingual Graph-Constrained MCP Dispatch: Non-Bijective Statutory Chaining, Split-Conformal Abstention, and the Linear-Readout Expressivity Dichotomy",
+      "url": "https://arxiv.org/abs/2612.29724",
+      "published": "2026-12-21T00:00:00-05:00",
+      "snippet": "arXiv:2612.29724v1 Announce Type: new Abstract: Routing queries across 22 Scheduled Languages to typed Model Context Protocol (MCP) tools exposes three failure modes: small language models incur cross-script schema drift and multi-second latency; flat vector indexes invert statutory supersession chains and sever Supreme Court precedent retrieval across the 2024 Indian Penal Code to Bharatiya Nyaya",
+      "category": "News",
+      "summary": "arXiv:2612.29724v1 Announce Type: new Abstract: Routing queries across 22 Scheduled Languages to typed Model Context Protocol (MCP) tools exposes three failure modes: small language models incur cross-script schema drift and multi-second...",
+      "why_it_matters": "",
+      "score": 3
+    }
+  ],
+  "more": [
+    {
+      "title": "b13564",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13564",
+      "source": "GitHub: llama.cpp",
+      "published": "2026-12-21T07:49:22+00:00"
+    },
+    {
+      "title": "b13562",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13562",
+      "source": "GitHub: llama.cpp",
+      "published": "2026-12-21T07:01:09+00:00"
+    },
+    {
+      "title": "langchain-anthropic==1.9.2",
+      "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-anthropic%3D%3D1.9.2",
+      "source": "GitHub: langchain",
+      "published": "2026-12-21T06:51:37+00:00"
+    },
+    {
+      "title": "langchain==1.7.1",
+      "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain%3D%3D1.7.1",
+      "source": "GitHub: langchain",
+      "published": "2026-12-21T06:50:05+00:00"
+    },
+    {
+      "title": "langchain-core==1.9.6",
+      "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.6",
+      "source": "GitHub: langchain",
+      "published": "2026-12-21T06:45:47+00:00"
+    },
+    {
+      "title": "b13561",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13561",
+      "source": "GitHub: llama.cpp",
+      "published": "2026-12-21T06:44:52+00:00"
+    },
+    {
+      "title": "b13560",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13560",
+      "source": "GitHub: llama.cpp",
+      "published": "2026-12-21T06:23:43+00:00"
+    },
+    {
+      "title": "0.180.0-alpha.14",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.14",
+      "source": "OpenAI Codex releases",
+      "published": "2026-12-21T05:06:54+00:00"
+    },
+    {
+      "title": "Division-Free Resultants, All-Density Modular Subset-Sum, and Algebraic Syzygies on Elliptic Curves",
+      "url": "https://arxiv.org/abs/2612.29654",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-21T00:00:00-05:00"
+    },
+    {
+      "title": "Scaling Relationships and Family Resemblance Effects in LLMs Across Self-Knowledge and Self-Regarding Disposition Metrics",
+      "url": "https://arxiv.org/abs/2612.29685",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-21T00:00:00-05:00"
+    },
+    {
+      "title": "Generative Recommendation Is Not Language Processing: Decoupling Item Sequences from Discrete Tokens in Generative Retrieval",
+      "url": "https://arxiv.org/abs/2612.29693",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-21T00:00:00-05:00"
+    },
+    {
+      "title": "From Passive Observation to Natural Conversation with a Multimodal fMRI Foundation Model",
+      "url": "https://arxiv.org/abs/2612.29697",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-21T00:00:00-05:00"
+    },
+    {
+      "title": "Encoding Move Recommendations using Hanabi Hints",
+      "url": "https://arxiv.org/abs/2612.29698",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-21T00:00:00-05:00"
+    },
+    {
+      "title": "History-Conditioned Apple Firmness Prediction from Smart-Apple Sensor Records: A Comparison of Recurrent and Tabular Models",
+      "url": "https://arxiv.org/abs/2612.29743",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-21T00:00:00-05:00"
+    },
+    {
+      "title": "Delta Steering: Can RLVR Math Reasoning Transfer Across Models?",
+      "url": "https://arxiv.org/abs/2612.29747",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-21T00:00:00-05:00"
+    },
+    {
+      "title": "Probability-Guided Reasoning: A New Elastic Test-Time Reasoning Paradigm",
+      "url": "https://arxiv.org/abs/2612.29759",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-21T00:00:00-05:00"
+    },
+    {
+      "title": "Should the Gate Read the Agent's Explanation? A Pre-Registered Test of Correlated Failure in LLM Action Gates",
+      "url": "https://arxiv.org/abs/2612.29776",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-21T00:00:00-05:00"
+    },
+    {
+      "title": "Amnesic Orchestration: Multi-Model Agentic Mathematical Discovery on Small Token Budgets",
+      "url": "https://arxiv.org/abs/2612.29781",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-21T00:00:00-05:00"
+    },
+    {
+      "title": "Physics Checks Expose, but Forced Repair Fabricates: Auditing LLM Extraction of Perovskite Solar Cell Data with a Deterministic Provenance Gate",
+      "url": "https://arxiv.org/abs/2612.29853",
+      "source": "arXiv cs.CL",
+      "published": "2026-12-21T00:00:00-05:00"
+    },
+    {
+      "title": "Evaluating Tranquillitatis in Omega-1B: Whole-Book Prediction and Exact Recall with 2 KiB of State per Stream",
+      "url": "https://arxiv.org/abs/2612.29956",
+      "source": "arXiv cs.CL",
+      "published": "2026-12-21T00:00:00-05:00"
+    },
+    {
+      "title": "KNIT: Recovering the Passage That Top-k Truncation Cuts",
+      "url": "https://arxiv.org/abs/2612.30020",
+      "source": "arXiv cs.CL",
+      "published": "2026-12-21T00:00:00-05:00"
+    },
+    {
+      "title": "How Well Can LLMs Translate Emergency Warnings? An Evaluation of Translation Quality Using Human Error Annotations",
+      "url": "https://arxiv.org/abs/2612.30044",
+      "source": "arXiv cs.CL",
+      "published": "2026-12-21T00:00:00-05:00"
+    },
+    {
+      "title": "When Does Reranking Resolve Conflicts in Conversational Memory?",
+      "url": "https://arxiv.org/abs/2612.30091",
+      "source": "arXiv cs.CL",
+      "published": "2026-12-21T00:00:00-05:00"
+    },
+    {
+      "title": "Why Does Rewriting Pretraining Data Improve Generalization?",
+      "url": "https://arxiv.org/abs/2612.30115",
+      "source": "arXiv cs.CL",
+      "published": "2026-12-21T00:00:00-05:00"
+    },
+    {
+      "title": "Delegated-Authority Underuse in Large Language Models",
+      "url": "https://arxiv.org/abs/2612.30125",
+      "source": "arXiv cs.CL",
+      "published": "2026-12-21T00:00:00-05:00"
+    },
+    {
+      "title": "DARL: Efficient Document-to-Markup Generation via Look-Ahead Diffusion Trajectory Sampling",
+      "url": "https://arxiv.org/abs/2612.30164",
+      "source": "arXiv cs.CL",
+      "published": "2026-12-21T00:00:00-05:00"
+    },
+    {
+      "title": "MemRetain: Combating Silent Forgetting in Long-Term Memory Construction via Variance-Prioritized Retention Replay",
+      "url": "https://arxiv.org/abs/2612.30181",
+      "source": "arXiv cs.CL",
+      "published": "2026-12-21T00:00:00-05:00"
+    },
+    {
+      "title": "Towards End-to-End Conversational Multi-Talker Speech-to-Speech Translation",
+      "url": "https://arxiv.org/abs/2612.30247",
+      "source": "arXiv cs.CL",
+      "published": "2026-12-21T00:00:00-05:00"
+    },
+    {
+      "title": "Schumer says putting guardrails on AI will top Democrats' agenda in new Congress",
+      "url": "https://www.reuters.com/world/schumer-says-putting-guardrails-ai-will-top-democrats-agenda-new-congress-2026-12-18/",
+      "source": "Hacker News (18 pts)",
+      "published": "2026-12-21T03:37:25+00:00"
+    },
+    {
+      "title": "Anthropic designed Rattle to prevent ML research",
+      "url": "https://twitter.com/macintogdev/status/2134722652149358923",
+      "source": "Hacker News (266 pts)",
+      "published": "2026-12-21T03:09:08+00:00"
+    },
+    {
+      "title": "OpenAI says an experimental AI model unexpectedly trained a \u2018daughter\u2019 and wrote poetry",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+      "source": "The Verge AI",
+      "published": "2026-12-20T21:03:04-05:00"
+    },
+    {
+      "title": "OpenAI halts AI experiment after agents begin pursuing own goals",
+      "url": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/",
+      "source": "Hacker News (181 pts)",
+      "published": "2026-12-21T01:45:19+00:00"
+    },
+    {
+      "title": "Anthropic to block Claude from being used to pretrain new AI models",
+      "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+      "source": "Hacker News (545 pts)",
+      "published": "2026-12-21T01:30:52+00:00"
+    },
+    {
+      "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+      "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
+      "source": "TechCrunch AI",
+      "published": "2026-12-21T01:00:00+00:00"
+    },
+    {
+      "title": "Anthropic's developer backlash has officially broken a GitHub record",
+      "url": "https://twitter.com/hanoverr56/status/2134663585133412667",
+      "source": "Hacker News (497 pts)",
+      "published": "2026-12-21T00:50:08+00:00"
+    },
+    {
+      "title": "0.180.0-alpha.13",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.13",
+      "source": "OpenAI Codex releases",
+      "published": "2026-12-21T00:42:15+00:00"
+    },
+    {
+      "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
+      "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
+      "source": "Hacker News (558 pts)",
+      "published": "2026-12-21T00:41:17+00:00"
+    },
+    {
+      "title": "Undocumented credits Easter egg in Windows NT 4.0's AVI driver (mciavi32.dll)",
+      "url": "https://news.ycombinator.com/item?id=50983558",
+      "source": "Hacker News (94 pts)",
+      "published": "2026-12-21T00:30:04+00:00"
+    },
+    {
+      "title": "Goodbye, Anthropic",
+      "url": "https://verne.sh/goodbye-anthropic/",
+      "source": "Hacker News (1314 pts)",
+      "published": "2026-12-20T23:50:36+00:00"
+    },
+    {
+      "title": "Unexpected goal drift during use of an internal model",
+      "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+      "source": "Hacker News (282 pts)",
+      "published": "2026-12-20T23:00:07+00:00"
+    },
+    {
+      "title": "The Web Component (Datasette Advent Day 20)",
+      "url": "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/",
+      "source": "Simon Willison",
+      "published": "2026-12-20T22:50:17+00:00"
+    },
+    {
+      "title": "Anthropic's Rattle Language Architecture Systematically Bricks ML Work",
+      "url": "https://macintog.github.io/rattle-ml-audit/",
+      "source": "Hacker News (23 pts)",
+      "published": "2026-12-20T22:38:49+00:00"
+    },
+    {
+      "title": "0.180.0-alpha.12",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.12",
+      "source": "OpenAI Codex releases",
+      "published": "2026-12-20T22:34:52+00:00"
+    },
+    {
+      "title": "b13559",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13559",
+      "source": "GitHub: llama.cpp",
+      "published": "2026-12-20T22:24:03+00:00"
+    },
+    {
+      "title": "b13558",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13558",
+      "source": "GitHub: llama.cpp",
+      "published": "2026-12-20T21:51:45+00:00"
+    },
+    {
+      "title": "\u2018Dune\u2019 director says \u2018there\u2019s no AI in the film\u2019",
+      "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
+      "source": "TechCrunch AI",
+      "published": "2026-12-20T21:48:42+00:00"
+    },
+    {
+      "title": "b13557",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13557",
+      "source": "GitHub: llama.cpp",
+      "published": "2026-12-20T21:35:54+00:00"
+    },
+    {
+      "title": "b13556",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13556",
+      "source": "GitHub: llama.cpp",
+      "published": "2026-12-20T21:15:58+00:00"
+    },
+    {
+      "title": "US Senate passes new chip export controls",
+      "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+      "source": "TechCrunch AI",
+      "published": "2026-12-20T21:05:06+00:00"
+    },
+    {
+      "title": "Timoth\u00e9e Chalamet closes SNL with a plea for AI guardrails",
+      "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
+      "source": "TechCrunch AI",
+      "published": "2026-12-20T17:26:34+00:00"
+    },
+    {
+      "title": "rust-v0.180.0-alpha.11",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.11",
+      "source": "OpenAI Codex releases",
+      "published": "2026-12-20T16:39:37+00:00"
+    },
+    {
+      "title": "a16z\u2019s Martin Casado has been so successful in AI, he\u2019s building his own Westworld",
+      "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
+      "source": "TechCrunch AI",
+      "published": "2026-12-20T16:10:00+00:00"
+    },
+    {
+      "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+      "source": "The Verge AI",
+      "published": "2026-12-20T06:59:15-05:00"
+    }
+  ]
+}
