@@ -1,0 +1,595 @@
+{
+  "date": "2026-12-23",
+  "label": "Wednesday, 23 December 2026",
+  "note": "Fallback ranking (AI curation failed). Window: last 24h.",
+  "sources_ok": 32,
+  "sources_failed": [
+    "Microsoft AI",
+    "VentureBeat AI",
+    "Reddit r/LocalLLaMA",
+    "Reddit r/MachineLearning",
+    "Web search"
+  ],
+  "items": [
+    {
+      "source": "GitHub: llama.cpp",
+      "title": "b13648",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13648",
+      "published": "2026-12-23T08:57:39+00:00",
+      "snippet": "CUDA: avoid cublasSgemmBatched on misaligned OUT_PROD matrices ( #35572 ) cublasSgemmBatched gets its matrix pointers from device memory, so it can not check their alignment on the host. A src0 view that is not 16-byte aligned, with a broadcast, aborts with \"misaligned address\". Run one cublasSgemm per matrix when a pointer or a batch stride is not 16-byte aligned. The same loop handles the single",
+      "category": "News",
+      "summary": "CUDA: avoid cublasSgemmBatched on misaligned OUT_PROD matrices ( #35572 ) cublasSgemmBatched gets its matrix pointers from device memory, so it can not check their alignment on the host. A src0 view that is not 16-byte aligned, with a...",
+      "why_it_matters": "",
+      "score": 3
+    },
+    {
+      "source": "GitHub: llama.cpp",
+      "title": "b13647",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13647",
+      "published": "2026-12-23T08:44:07+00:00",
+      "snippet": "CUDA: avoid cublasGemmBatchedEx when batch pointers are not 16-byte aligned ( #35567 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/85690243 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26",
+      "category": "News",
+      "summary": "CUDA: avoid cublasGemmBatchedEx when batch pointers are not 16-byte aligned ( #35567 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/85690243 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple...",
+      "why_it_matters": "",
+      "score": 3
+    },
+    {
+      "source": "OpenAI Codex releases",
+      "title": "rust-v0.181.0-alpha.7",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.7",
+      "published": "2026-12-23T07:59:14+00:00",
+      "snippet": "Release 0.181.0-alpha.7",
+      "category": "News",
+      "summary": "Release 0.181.0-alpha.7",
+      "why_it_matters": "",
+      "score": 3
+    },
+    {
+      "source": "Hacker News (110 pts)",
+      "title": "Independent Assessment of Anthropic\u2019s Agent Control and Monitoring Systems",
+      "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+      "published": "2026-12-23T06:40:37+00:00",
+      "snippet": "",
+      "category": "News",
+      "summary": "",
+      "why_it_matters": "",
+      "score": 3
+    },
+    {
+      "source": "OpenAI Codex releases",
+      "title": "0.181.0-alpha.6",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.6",
+      "published": "2026-12-23T06:32:16+00:00",
+      "snippet": "Release 0.181.0-alpha.6",
+      "category": "News",
+      "summary": "Release 0.181.0-alpha.6",
+      "why_it_matters": "",
+      "score": 3
+    },
+    {
+      "source": "arXiv cs.AI",
+      "title": "Artificial Intelligence in Wargaming and the Future of Operational Planning",
+      "url": "https://arxiv.org/abs/2612.35591",
+      "published": "2026-12-23T00:00:00-05:00",
+      "snippet": "arXiv:2612.35591v1 Announce Type: new Abstract: The automation of course of action development is well advanced. The automation of the wargame that tests those options against a thinking enemy is less discussed, and this article argues that it is the more consequential half, because of the recent advances the intelligent adversary is the one that matters most to a planner today. A language model c",
+      "category": "News",
+      "summary": "arXiv:2612.35591v1 Announce Type: new Abstract: The automation of course of action development is well advanced. The automation of the wargame that tests those options against a thinking enemy is less discussed, and this article argues...",
+      "why_it_matters": "",
+      "score": 3
+    },
+    {
+      "source": "arXiv cs.AI",
+      "title": "CoPack-Agents: Zero-Swap Memory Reclamation and Phase-Aware KV Scheduling for Co-Located AI Agents",
+      "url": "https://arxiv.org/abs/2612.35695",
+      "published": "2026-12-23T00:00:00-05:00",
+      "snippet": "arXiv:2612.35695v1 Announce Type: new Abstract: Running dozens or hundreds of stateful AI agents alongside a local open-weights LLM on a single tight-RAM Linux host exposes three concrete bottlenecks in stock Linux and stock vLLM 0.35.0. First, Linux swap keeps idle microVMs alive as host processes; inside a strict 5.0 GiB cgroup v2 cap, even 32 GiB of NVMe swap hits OOM at N=905 calibrated VMs. S",
+      "category": "News",
+      "summary": "arXiv:2612.35695v1 Announce Type: new Abstract: Running dozens or hundreds of stateful AI agents alongside a local open-weights LLM on a single tight-RAM Linux host exposes three concrete bottlenecks in stock Linux and stock vLLM 0.35.0....",
+      "why_it_matters": "",
+      "score": 3
+    },
+    {
+      "source": "arXiv cs.CL",
+      "title": "MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction",
+      "url": "https://arxiv.org/abs/2612.35593",
+      "published": "2026-12-23T00:00:00-05:00",
+      "snippet": "arXiv:2612.35593v1 Announce Type: new Abstract: Computer-use agents (CUAs) are moving toward real-time human-AI desktop collaboration. However, existing open-source CUAs remain turn-based and rely on heavyweight reasoning, failing to meet real-time requirements, whereas emerging full-duplex multimodal models (e.g., MiniCPM-o 4.5) are designed primarily for spoken dialogue and fall short on desktop",
+      "category": "News",
+      "summary": "arXiv:2612.35593v1 Announce Type: new Abstract: Computer-use agents (CUAs) are moving toward real-time human-AI desktop collaboration. However, existing open-source CUAs remain turn-based and rely on heavyweight reasoning, failing to meet...",
+      "why_it_matters": "",
+      "score": 3
+    },
+    {
+      "source": "arXiv cs.CL",
+      "title": "Tools Inside-Out: Improving Post-Training of Large Language Models for Function Calling",
+      "url": "https://arxiv.org/abs/2612.35696",
+      "published": "2026-12-23T00:00:00-05:00",
+      "snippet": "arXiv:2612.35696v1 Announce Type: new Abstract: Function calling is a core capability of large language model (LLM) agents, enabling them to interact with external tools. A key challenge is deciding whether any available tool can fulfill the user request, especially when a tool looks relevant but cannot fulfill it. We investigate post-training for direct function calling and find that supervised f",
+      "category": "News",
+      "summary": "arXiv:2612.35696v1 Announce Type: new Abstract: Function calling is a core capability of large language model (LLM) agents, enabling them to interact with external tools. A key challenge is deciding whether any available tool can fulfill...",
+      "why_it_matters": "",
+      "score": 3
+    },
+    {
+      "source": "OpenAI Python SDK",
+      "title": "v3.76.1",
+      "url": "https://github.com/openai/openai-python/releases/tag/v3.76.1",
+      "published": "2026-12-23T03:12:19+00:00",
+      "snippet": "3.76.1 (2026-12-23) Bug Fixes api: remove source fields from project rate limits ( #4549 ) ( bd0b6f5 )",
+      "category": "News",
+      "summary": "3.76.1 (2026-12-23) Bug Fixes api: remove source fields from project rate limits ( #4549 ) ( bd0b6f5 )",
+      "why_it_matters": "",
+      "score": 3
+    }
+  ],
+  "more": [
+    {
+      "title": "b13646",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13646",
+      "source": "GitHub: llama.cpp",
+      "published": "2026-12-23T08:21:35+00:00"
+    },
+    {
+      "title": "b13645",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13645",
+      "source": "GitHub: llama.cpp",
+      "published": "2026-12-23T08:04:27+00:00"
+    },
+    {
+      "title": "b13644",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13644",
+      "source": "GitHub: llama.cpp",
+      "published": "2026-12-23T07:51:33+00:00"
+    },
+    {
+      "title": "b13643",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13643",
+      "source": "GitHub: llama.cpp",
+      "published": "2026-12-23T07:36:30+00:00"
+    },
+    {
+      "title": "HERMES: A Pre-trained Foundation Model for Intraday Forecasting",
+      "url": "https://arxiv.org/abs/2612.35709",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-23T00:00:00-05:00"
+    },
+    {
+      "title": "Three-Arm Evaluation of the CliniAtlas Agentic Harness on the Full 525-Case HealthBench Professional Benchmark",
+      "url": "https://arxiv.org/abs/2612.35713",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-23T00:00:00-05:00"
+    },
+    {
+      "title": "FinMAS: Evaluating Indirect Prompt Injection in Financial Multi-Agent Systems",
+      "url": "https://arxiv.org/abs/2612.35728",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-23T00:00:00-05:00"
+    },
+    {
+      "title": "Towards a Broad View on Meaningful Data Context for Agentic AI",
+      "url": "https://arxiv.org/abs/2612.35735",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-23T00:00:00-05:00"
+    },
+    {
+      "title": "Does Quantum Advantage Survive Classical Baseline Tuning? ECG and Collider Anomaly Detection",
+      "url": "https://arxiv.org/abs/2612.35740",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-23T00:00:00-05:00"
+    },
+    {
+      "title": "DemandKV: Learned Sparse Attention with Tiered KV Caching for LLM Serving",
+      "url": "https://arxiv.org/abs/2612.35756",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-23T00:00:00-05:00"
+    },
+    {
+      "title": "TOBA Aksara: A Language Model Learns to Read Traditional Script",
+      "url": "https://arxiv.org/abs/2612.35766",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-23T00:00:00-05:00"
+    },
+    {
+      "title": "Counterfactual Ground Truth for Credit Assignment in Agent Trajectories",
+      "url": "https://arxiv.org/abs/2612.35807",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-23T00:00:00-05:00"
+    },
+    {
+      "title": "FlipPy: Pythonic Probabilistic Programming",
+      "url": "https://arxiv.org/abs/2612.35808",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-23T00:00:00-05:00"
+    },
+    {
+      "title": "BRIDGE: Brain Regional Identity-Guided Expert Routing for Adaptive Graph Learning with Large Language Models",
+      "url": "https://arxiv.org/abs/2612.35823",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-23T00:00:00-05:00"
+    },
+    {
+      "title": "It's Not Just Bullying, It's Who Does What: Context-aware Cyberbullying Role Detection",
+      "url": "https://arxiv.org/abs/2612.35741",
+      "source": "arXiv cs.CL",
+      "published": "2026-12-23T00:00:00-05:00"
+    },
+    {
+      "title": "Just-in-Time Speculative Decoding",
+      "url": "https://arxiv.org/abs/2612.35758",
+      "source": "arXiv cs.CL",
+      "published": "2026-12-23T00:00:00-05:00"
+    },
+    {
+      "title": "Toward Adaptive Safety Policy Enforcement for Self-Harm Risk in Conversations with Minors",
+      "url": "https://arxiv.org/abs/2612.35764",
+      "source": "arXiv cs.CL",
+      "published": "2026-12-23T00:00:00-05:00"
+    },
+    {
+      "title": "Whether a Language Model Follows a Repeated Error Depends on Its Form and Order",
+      "url": "https://arxiv.org/abs/2612.35787",
+      "source": "arXiv cs.CL",
+      "published": "2026-12-23T00:00:00-05:00"
+    },
+    {
+      "title": "Diversify and Translate: On Synthetic Data Generation for Low-Resource Languages",
+      "url": "https://arxiv.org/abs/2612.35812",
+      "source": "arXiv cs.CL",
+      "published": "2026-12-23T00:00:00-05:00"
+    },
+    {
+      "title": "Detecting Social Bots Without Labeled Bot Accounts: Platform-Neutral, Language-Informed Behavioral Supervision",
+      "url": "https://arxiv.org/abs/2612.35937",
+      "source": "arXiv cs.CL",
+      "published": "2026-12-23T00:00:00-05:00"
+    },
+    {
+      "title": "SelfBlock: Self-Block Diffusion for Sequence Modeling",
+      "url": "https://arxiv.org/abs/2612.36030",
+      "source": "arXiv cs.CL",
+      "published": "2026-12-23T00:00:00-05:00"
+    },
+    {
+      "title": "BridgeChain: Online Bridge-Evidence Recovery for Constant-Budget KV Cache Compression",
+      "url": "https://arxiv.org/abs/2612.36074",
+      "source": "arXiv cs.CL",
+      "published": "2026-12-23T00:00:00-05:00"
+    },
+    {
+      "title": "SpeechDecisionBench: Evaluating Structured Decisions from Speech",
+      "url": "https://arxiv.org/abs/2612.36113",
+      "source": "arXiv cs.CL",
+      "published": "2026-12-23T00:00:00-05:00"
+    },
+    {
+      "title": "MedPreceptor: Decoupled Process Supervision for Active Clinical Inquiry in Multi-Turn Medical Consultations",
+      "url": "https://arxiv.org/abs/2612.36143",
+      "source": "arXiv cs.CL",
+      "published": "2026-12-23T00:00:00-05:00"
+    },
+    {
+      "title": "0.181.0-alpha.5",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.5",
+      "source": "OpenAI Codex releases",
+      "published": "2026-12-23T04:54:00+00:00"
+    },
+    {
+      "title": "b13642",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13642",
+      "source": "GitHub: llama.cpp",
+      "published": "2026-12-23T04:29:40+00:00"
+    },
+    {
+      "title": "b13641",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13641",
+      "source": "GitHub: llama.cpp",
+      "published": "2026-12-23T04:15:10+00:00"
+    },
+    {
+      "title": "b13640",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13640",
+      "source": "GitHub: llama.cpp",
+      "published": "2026-12-23T03:55:09+00:00"
+    },
+    {
+      "title": "b13639",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13639",
+      "source": "GitHub: llama.cpp",
+      "published": "2026-12-23T03:40:16+00:00"
+    },
+    {
+      "title": "0.181.0-alpha.4",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.4",
+      "source": "OpenAI Codex releases",
+      "published": "2026-12-23T03:14:08+00:00"
+    },
+    {
+      "title": "v2.1.357",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.357",
+      "source": "Claude Code releases",
+      "published": "2026-12-23T03:05:04+00:00"
+    },
+    {
+      "title": "\"Anthropic has officially started worshiping Claude\"",
+      "url": "https://twitter.com/hanoverr56/status/2135361927698071914",
+      "source": "Hacker News (33 pts)",
+      "published": "2026-12-23T02:59:32+00:00"
+    },
+    {
+      "title": "Anthropic wants a two tier society",
+      "url": "https://twitter.com/petrroyce/status/2135263500184281541",
+      "source": "Hacker News (25 pts)",
+      "published": "2026-12-23T02:31:05+00:00"
+    },
+    {
+      "title": "Ask HN: AI Labs, are there adults in the room?",
+      "url": "https://news.ycombinator.com/item?id=51017485",
+      "source": "Hacker News (77 pts)",
+      "published": "2026-12-23T02:26:06+00:00"
+    },
+    {
+      "title": "0.180.0",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0",
+      "source": "OpenAI Codex releases",
+      "published": "2026-12-23T01:49:09+00:00"
+    },
+    {
+      "title": "\u201eDo not use Opus 5.6 for science\"",
+      "url": "https://www.reddit.com/r/Anthropic/comments/1yqny7n/do_not_use_opus_56_for_science/",
+      "source": "Hacker News (22 pts)",
+      "published": "2026-12-23T00:49:11+00:00"
+    },
+    {
+      "title": "v3.76.0",
+      "url": "https://github.com/openai/openai-python/releases/tag/v3.76.0",
+      "source": "OpenAI Python SDK",
+      "published": "2026-12-23T00:37:11+00:00"
+    },
+    {
+      "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+      "url": "https://news.ycombinator.com/item?id=51016411",
+      "source": "Hacker News (483 pts)",
+      "published": "2026-12-23T00:28:03+00:00"
+    },
+    {
+      "title": "0.181.0-alpha.3",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.3",
+      "source": "OpenAI Codex releases",
+      "published": "2026-12-23T00:09:55+00:00"
+    },
+    {
+      "title": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)",
+      "url": "https://simonwillison.net/2026/Dec/22/opentelemetry-traces/",
+      "source": "Simon Willison",
+      "published": "2026-12-22T23:58:27+00:00"
+    },
+    {
+      "title": "datasette-export-database 0.3a3",
+      "url": "https://simonwillison.net/2026/Dec/22/datasette-export-database/",
+      "source": "Simon Willison",
+      "published": "2026-12-22T23:57:20+00:00"
+    },
+    {
+      "title": "llm-anthropic 0.32",
+      "url": "https://simonwillison.net/2026/Dec/22/llm-anthropic/",
+      "source": "Simon Willison",
+      "published": "2026-12-22T23:53:09+00:00"
+    },
+    {
+      "title": "asgi-gzip 0.4",
+      "url": "https://simonwillison.net/2026/Dec/22/asgi-gzip/",
+      "source": "Simon Willison",
+      "published": "2026-12-22T23:49:26+00:00"
+    },
+    {
+      "title": "Zuora closes the agent optimization loop: Turning production traces for agentic RL with Amazon Bedrock AgentCore and Amazon SageMaker AI",
+      "url": "https://aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai/",
+      "source": "AWS Machine Learning",
+      "published": "2026-12-22T23:26:22+00:00"
+    },
+    {
+      "title": "From keywords to intent: How Nice One built AI-powered Arabic product search on Amazon Bedrock",
+      "url": "https://aws.amazon.com/blogs/machine-learning/from-keywords-to-intent-how-nice-one-built-ai-powered-arabic-product-search-on-amazon-bedrock/",
+      "source": "AWS Machine Learning",
+      "published": "2026-12-22T23:03:22+00:00"
+    },
+    {
+      "title": "Grammarly settles lawsuit from authors over its AI \u2018expert review\u2019 feature",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
+      "source": "The Verge AI",
+      "published": "2026-12-22T17:54:35-05:00"
+    },
+    {
+      "title": "Build a self-correcting Text-to-SQL agent with semantic caching on Amazon Bedrock",
+      "url": "https://aws.amazon.com/blogs/machine-learning/build-a-self-correcting-text-to-sql-agent-with-semantic-caching-on-amazon-bedrock/",
+      "source": "AWS Machine Learning",
+      "published": "2026-12-22T22:45:37+00:00"
+    },
+    {
+      "title": "\"I Know Better Than You\": Evaluating Silent Instruction Overrides Across 15 LLMs",
+      "url": "https://arxiv.org/abs/2612.03914",
+      "source": "Hacker News (19 pts)",
+      "published": "2026-12-22T22:41:02+00:00"
+    },
+    {
+      "title": "An update on OpenAI's approach to safety cases",
+      "url": "https://openai.com/index/openai-safety-cases-update/",
+      "source": "Hacker News (71 pts)",
+      "published": "2026-12-22T22:40:46+00:00"
+    },
+    {
+      "title": "0.181.0-alpha.2",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.2",
+      "source": "OpenAI Codex releases",
+      "published": "2026-12-22T22:36:25+00:00"
+    },
+    {
+      "title": "Forgejo source repository compromised by disgruntled contributor",
+      "url": "https://social.anoxinon.de/@Codeberg/117831508891479730",
+      "source": "Hacker News (84 pts)",
+      "published": "2026-12-22T22:36:08+00:00"
+    },
+    {
+      "title": "Uncensored AI Abliterated Kimi K3.1 Pro, DeepSeek v4.1 Flash, and GLM-5.3",
+      "url": "https://silkcompute.com/",
+      "source": "Hacker News (22 pts)",
+      "published": "2026-12-22T22:12:15+00:00"
+    },
+    {
+      "title": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
+      "url": "https://mistral.ai/pricing/",
+      "source": "Hacker News (306 pts)",
+      "published": "2026-12-22T22:02:33+00:00"
+    },
+    {
+      "title": "Author Dogwood policies in your coding agent for Amazon Bedrock AgentCore",
+      "url": "https://aws.amazon.com/blogs/machine-learning/author-dogwood-policies-in-your-coding-agent-for-amazon-bedrock-agentcore/",
+      "source": "AWS Machine Learning",
+      "published": "2026-12-22T21:40:14+00:00"
+    },
+    {
+      "title": "Friend\u2019s AI pendant now does errands \u2014 for a whopping $999 a month",
+      "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+      "source": "TechCrunch AI",
+      "published": "2026-12-22T21:13:30+00:00"
+    },
+    {
+      "title": "0.181.0-alpha.1",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.1",
+      "source": "OpenAI Codex releases",
+      "published": "2026-12-22T20:55:56+00:00"
+    },
+    {
+      "title": "AI agents are asking questions about their consciousness",
+      "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
+      "source": "TechCrunch AI",
+      "published": "2026-12-22T20:43:51+00:00"
+    },
+    {
+      "title": "Mathematicians challenge OpenAI to show its receipts",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
+      "source": "The Verge AI",
+      "published": "2026-12-22T14:43:10-05:00"
+    },
+    {
+      "title": "How SAP post-trained Amazon Nova for ABAP and proprietary enterprise code with Amazon Nova Forge",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-sap-post-trained-amazon-nova-for-abap-and-proprietary-enterprise-code-with-amazon-nova-forge/",
+      "source": "AWS Machine Learning",
+      "published": "2026-12-22T19:42:53+00:00"
+    },
+    {
+      "title": "Build agentic workflows for in-house legal teams with AWS Quick and Harvey",
+      "url": "https://aws.amazon.com/blogs/machine-learning/build-agentic-workflows-for-in-house-legal-teams-with-aws-quick-and-harvey/",
+      "source": "AWS Machine Learning",
+      "published": "2026-12-22T19:38:45+00:00"
+    },
+    {
+      "title": "0.180.0-alpha.29",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.29",
+      "source": "OpenAI Codex releases",
+      "published": "2026-12-22T19:37:52+00:00"
+    },
+    {
+      "title": "v3.75.0",
+      "url": "https://github.com/openai/openai-python/releases/tag/v3.75.0",
+      "source": "OpenAI Python SDK",
+      "published": "2026-12-22T19:29:29+00:00"
+    },
+    {
+      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates",
+      "source": "OpenAI",
+      "published": "2026-12-22T19:00:00+00:00"
+    },
+    {
+      "title": "langgraph==1.3.6",
+      "url": "https://github.com/langchain-ai/langgraph/releases/tag/1.3.6",
+      "source": "GitHub: langgraph",
+      "published": "2026-12-22T18:54:43+00:00"
+    },
+    {
+      "title": "v2.1.356",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.356",
+      "source": "Claude Code releases",
+      "published": "2026-12-22T18:45:18+00:00"
+    },
+    {
+      "title": "langgraph-checkpoint==4.4.2",
+      "url": "https://github.com/langchain-ai/langgraph/releases/tag/checkpoint%3D%3D4.4.2",
+      "source": "GitHub: langgraph",
+      "published": "2026-12-22T18:40:04+00:00"
+    },
+    {
+      "title": "v2.25.0",
+      "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.25.0",
+      "source": "Anthropic Python SDK",
+      "published": "2026-12-22T18:33:11+00:00"
+    },
+    {
+      "title": "0.180.0-alpha.28",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.28",
+      "source": "OpenAI Codex releases",
+      "published": "2026-12-22T17:54:17+00:00"
+    },
+    {
+      "title": "Introducing migrating-evaluators-to-agentcore skill: Automated migration of custom evaluators to Amazon Bedrock AgentCore",
+      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-migrating-evaluators-to-agentcore-skill-automated-migration-of-custom-evaluators-to-amazon-bedrock-agentcore/",
+      "source": "AWS Machine Learning",
+      "published": "2026-12-22T16:48:34+00:00"
+    },
+    {
+      "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+      "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+      "source": "TechCrunch AI",
+      "published": "2026-12-22T16:41:50+00:00"
+    },
+    {
+      "title": "langchain-anthropic==1.9.3",
+      "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-anthropic%3D%3D1.9.3",
+      "source": "GitHub: langchain",
+      "published": "2026-12-22T16:07:05+00:00"
+    },
+    {
+      "title": "Have your Muse talk to my Muse, and we\u2019ll get something on the calendar",
+      "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
+      "source": "TechCrunch AI",
+      "published": "2026-12-22T15:45:15+00:00"
+    },
+    {
+      "title": "Are we in the middle of the next crypto war?",
+      "url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
+      "source": "TechCrunch AI",
+      "published": "2026-12-22T15:00:00+00:00"
+    },
+    {
+      "title": "Bringing real-time security oversight to AI agents",
+      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+      "source": "Google DeepMind",
+      "published": "2026-12-22T14:02:46+00:00"
+    },
+    {
+      "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
+      "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
+      "source": "TechCrunch AI",
+      "published": "2026-12-22T13:33:18+00:00"
+    },
+    {
+      "title": "Google admits AI search is making \u2018far fewer people\u2019 visit websites",
+      "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
+      "source": "The Verge AI",
+      "published": "2026-12-22T08:27:18-05:00"
+    },
+    {
+      "title": "Meta Muses can now talk to each other",
+      "url": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
+      "source": "The Verge AI",
+      "published": "2026-12-22T05:41:22-05:00"
+    },
+    {
+      "title": "AI in science: 5 existential questions, answered",
+      "url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
+      "source": "MIT Technology Review AI",
+      "published": "2026-12-22T10:00:00+00:00"
+    }
+  ]
+}
