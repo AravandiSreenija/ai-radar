@@ -1,0 +1,421 @@
+{
+  "date": "2026-12-25",
+  "label": "Friday, 25 December 2026",
+  "note": "Fallback ranking (AI curation failed). Window: last 24h.",
+  "sources_ok": 32,
+  "sources_failed": [
+    "Microsoft AI",
+    "VentureBeat AI",
+    "Reddit r/LocalLLaMA",
+    "Reddit r/MachineLearning",
+    "Web search"
+  ],
+  "items": [
+    {
+      "source": "GitHub: llama.cpp",
+      "title": "b13710",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13710",
+      "published": "2026-12-25T05:53:15+00:00",
+      "snippet": "opencl : add CONV_3D GMEM bin kernel ( #32269 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/86638805 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ub",
+      "category": "News",
+      "summary": "opencl : add CONV_3D GMEM bin kernel ( #32269 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/86638805 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled)...",
+      "why_it_matters": "",
+      "score": 3
+    },
+    {
+      "source": "arXiv cs.AI",
+      "title": "What Language Model Agents Can Infer from the Weights of DNA and Protein Models",
+      "url": "https://arxiv.org/abs/2612.39780",
+      "published": "2026-12-25T00:00:00-05:00",
+      "snippet": "arXiv:2612.39780v1 Announce Type: new Abstract: Recent work reports that language-model agents can infer properties of neural networks directly from their weights. For biological sequence models, we are often interested in what a model learned from its training data, including which organisms contributed sequences, which task it learned and which motifs it recognises. We tested five large language",
+      "category": "News",
+      "summary": "arXiv:2612.39780v1 Announce Type: new Abstract: Recent work reports that language-model agents can infer properties of neural networks directly from their weights. For biological sequence models, we are often interested in what a model...",
+      "why_it_matters": "",
+      "score": 3
+    },
+    {
+      "source": "arXiv cs.AI",
+      "title": "Safe Automated Research",
+      "url": "https://arxiv.org/abs/2612.39815",
+      "published": "2026-12-25T00:00:00-05:00",
+      "snippet": "arXiv:2612.39815v1 Announce Type: new Abstract: As AI systems approach human-level capabilities in reasoning and problem-solving, we face an unprecedented opportunity: the automation of alignment research. This thesis reframes the superalignment problem from controlling superintelligence to creating trustworthy automated research assistants who can work thousands of hours on alignment problems. Th",
+      "category": "News",
+      "summary": "arXiv:2612.39815v1 Announce Type: new Abstract: As AI systems approach human-level capabilities in reasoning and problem-solving, we face an unprecedented opportunity: the automation of alignment research. This thesis reframes the...",
+      "why_it_matters": "",
+      "score": 3
+    },
+    {
+      "source": "arXiv cs.CL",
+      "title": "PeerEval: An Open Toolkit and Leaderboard for Ranking LLMs by Peer Review",
+      "url": "https://arxiv.org/abs/2612.39779",
+      "published": "2026-12-25T00:00:00-05:00",
+      "snippet": "arXiv:2612.39779v1 Announce Type: new Abstract: Large language models (LLMs) are increasingly evaluated by other LLMs, but a single judge brings its own preferences into the ranking, including a strong preference for its own answers. We present PeerEval, an open toolkit and public leaderboard that ranks LLMs by peer review: every model answers the same questions, every model judges anonymous pairs",
+      "category": "News",
+      "summary": "arXiv:2612.39779v1 Announce Type: new Abstract: Large language models (LLMs) are increasingly evaluated by other LLMs, but a single judge brings its own preferences into the ranking, including a strong preference for its own answers. We...",
+      "why_it_matters": "",
+      "score": 3
+    },
+    {
+      "source": "arXiv cs.CL",
+      "title": "HandyMem: A Live Conversational Memory System for Edge Devices",
+      "url": "https://arxiv.org/abs/2612.39825",
+      "published": "2026-12-25T00:00:00-05:00",
+      "snippet": "arXiv:2612.39825v1 Announce Type: new Abstract: AI assistants on phones should keep their memory of past conversations on the device, for privacy and offline use. Most memory systems write that memory with a language model as the conversation unfolds, and on a phone that writer shares one chip and one battery with the model that answers. We present HandyMem, an on-device memory with no LLM calls o",
+      "category": "News",
+      "summary": "arXiv:2612.39825v1 Announce Type: new Abstract: AI assistants on phones should keep their memory of past conversations on the device, for privacy and offline use. Most memory systems write that memory with a language model as the...",
+      "why_it_matters": "",
+      "score": 3
+    },
+    {
+      "source": "Hacker News (67 pts)",
+      "title": "Windows 3.1 source code from OS/2 leaked",
+      "url": "https://archive.org/details/ibm-os2-v2.x-windows-3.1-source-code",
+      "published": "2026-12-25T04:43:34+00:00",
+      "snippet": "",
+      "category": "News",
+      "summary": "",
+      "why_it_matters": "",
+      "score": 3
+    },
+    {
+      "source": "OpenAI Codex releases",
+      "title": "0.181.0-alpha.22",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.22",
+      "published": "2026-12-25T04:38:52+00:00",
+      "snippet": "Release 0.181.0-alpha.22",
+      "category": "News",
+      "summary": "Release 0.181.0-alpha.22",
+      "why_it_matters": "",
+      "score": 3
+    },
+    {
+      "source": "GitHub: llama.cpp",
+      "title": "b13709",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13709",
+      "published": "2026-12-25T04:25:29+00:00",
+      "snippet": "sycl: fix local memory size in SOFT_MAX ( #35708 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/86621013 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan)",
+      "category": "News",
+      "summary": "sycl: fix local memory size in SOFT_MAX ( #35708 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/86621013 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled)...",
+      "why_it_matters": "",
+      "score": 3
+    },
+    {
+      "source": "OpenAI Codex releases",
+      "title": "0.181.0-alpha.21",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.21",
+      "published": "2026-12-25T01:50:48+00:00",
+      "snippet": "Release 0.181.0-alpha.21",
+      "category": "News",
+      "summary": "Release 0.181.0-alpha.21",
+      "why_it_matters": "",
+      "score": 3
+    },
+    {
+      "source": "GitHub: ollama",
+      "title": "v0.40.26",
+      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.26",
+      "published": "2026-12-25T00:38:52+00:00",
+      "snippet": "What's Changed More reliable tool calling with Muse Glimmer 1.0 and 1.5 ( #20728 , #20855 ) Faster responses in Claude Code on the MLX runner: the prompt cache is now kept when a client edits a reply before sending it back ( #20855 ) Faster streaming of long responses through the OpenAI-compatible Responses API ( #20733 ) /v1/chat/completions no longer returns an error when an earlier tool call ha",
+      "category": "News",
+      "summary": "What's Changed More reliable tool calling with Muse Glimmer 1.0 and 1.5 ( #20728 , #20855 ) Faster responses in Claude Code on the MLX runner: the prompt cache is now kept when a client edits a reply before sending it back ( #20855 )...",
+      "why_it_matters": "",
+      "score": 3
+    }
+  ],
+  "more": [
+    {
+      "title": "Design and Analysis of Nano Medical Foundation Models",
+      "url": "https://arxiv.org/abs/2612.39824",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-25T00:00:00-05:00"
+    },
+    {
+      "title": "Incremental Observation Opportunity Generation for Rolling Satellite Scheduling of Moving Vessels",
+      "url": "https://arxiv.org/abs/2612.39826",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-25T00:00:00-05:00"
+    },
+    {
+      "title": "Can Scalability Laws Extrapolate? A Cross-Domain Benchmark of Retrograde Performance Curves",
+      "url": "https://arxiv.org/abs/2612.39836",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-25T00:00:00-05:00"
+    },
+    {
+      "title": "MateriAl: A virtual characterization engineer for short fiber-reinforced composites",
+      "url": "https://arxiv.org/abs/2612.39837",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-25T00:00:00-05:00"
+    },
+    {
+      "title": "BV-SALA Savings Layer: Verifiable Measurement of Cost Savings in Large Language Model Applications (Open-Core Edition)",
+      "url": "https://arxiv.org/abs/2612.39856",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-25T00:00:00-05:00"
+    },
+    {
+      "title": "GRAM: Graph-Aware Relation-Conditioned Multimodal Retrieval for Knowledge Graph-Augmented Generation",
+      "url": "https://arxiv.org/abs/2612.39857",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-25T00:00:00-05:00"
+    },
+    {
+      "title": "GeoTENET: When Plans Meet Evidence in Geospatial Agentic Reasoning",
+      "url": "https://arxiv.org/abs/2612.39907",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-25T00:00:00-05:00"
+    },
+    {
+      "title": "A Policy-Driven Automated Red-Teaming Framework for Large Language Models",
+      "url": "https://arxiv.org/abs/2612.39937",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-25T00:00:00-05:00"
+    },
+    {
+      "title": "OOCO: Objective-Oriented Content Optimization on Discrete Symbolic Manifolds",
+      "url": "https://arxiv.org/abs/2612.39938",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-25T00:00:00-05:00"
+    },
+    {
+      "title": "Inference-Time Attention Manipulation",
+      "url": "https://arxiv.org/abs/2612.39943",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-25T00:00:00-05:00"
+    },
+    {
+      "title": "What Does Another Question Add? Speech Scores, Follow-up Items, and Interview Text at PHQ-9 Thresholds",
+      "url": "https://arxiv.org/abs/2612.39864",
+      "source": "arXiv cs.CL",
+      "published": "2026-12-25T00:00:00-05:00"
+    },
+    {
+      "title": "ALET: Evaluating When and How to Call Tools in Turkish Conversations",
+      "url": "https://arxiv.org/abs/2612.39880",
+      "source": "arXiv cs.CL",
+      "published": "2026-12-25T00:00:00-05:00"
+    },
+    {
+      "title": "Domain Robust, Fast, And Compact Neural Language Models",
+      "url": "https://arxiv.org/abs/2612.39947",
+      "source": "arXiv cs.CL",
+      "published": "2026-12-25T00:00:00-05:00"
+    },
+    {
+      "title": "Local Large Language Models on a Consumer Mac Approach Cloud Accuracy but Lag on Long Contexts",
+      "url": "https://arxiv.org/abs/2612.39960",
+      "source": "arXiv cs.CL",
+      "published": "2026-12-25T00:00:00-05:00"
+    },
+    {
+      "title": "Look It Up: A Static Token Table Carries Most of a Routed FFN's Gain",
+      "url": "https://arxiv.org/abs/2612.39962",
+      "source": "arXiv cs.CL",
+      "published": "2026-12-25T00:00:00-05:00"
+    },
+    {
+      "title": "Who Grades the Answer? Judge Choice and Token Budgets in Medical Sycophancy Evaluation",
+      "url": "https://arxiv.org/abs/2612.39972",
+      "source": "arXiv cs.CL",
+      "published": "2026-12-25T00:00:00-05:00"
+    },
+    {
+      "title": "Grounded Entity-Attribute-Value Extraction from Operational Documents",
+      "url": "https://arxiv.org/abs/2612.39997",
+      "source": "arXiv cs.CL",
+      "published": "2026-12-25T00:00:00-05:00"
+    },
+    {
+      "title": "A Good Hunch: Search Agents Write Part of the Answer Before They See a Result",
+      "url": "https://arxiv.org/abs/2612.40000",
+      "source": "arXiv cs.CL",
+      "published": "2026-12-25T00:00:00-05:00"
+    },
+    {
+      "title": "GraphRAG Without a Graph Database: Dual-Index Triplet Retrieval on a Standard Search Engine",
+      "url": "https://arxiv.org/abs/2612.40121",
+      "source": "arXiv cs.CL",
+      "published": "2026-12-25T00:00:00-05:00"
+    },
+    {
+      "title": "When Models Prefer What Humans Strongly Reject: Revision in Open-Ended Domains",
+      "url": "https://arxiv.org/abs/2612.40127",
+      "source": "arXiv cs.CL",
+      "published": "2026-12-25T00:00:00-05:00"
+    },
+    {
+      "title": "b13708",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13708",
+      "source": "GitHub: llama.cpp",
+      "published": "2026-12-25T00:54:35+00:00"
+    },
+    {
+      "title": "0.181.0-alpha.20",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.20",
+      "source": "OpenAI Codex releases",
+      "published": "2026-12-25T00:00:40+00:00"
+    },
+    {
+      "title": "b13707",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13707",
+      "source": "GitHub: llama.cpp",
+      "published": "2026-12-24T23:26:43+00:00"
+    },
+    {
+      "title": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)",
+      "url": "https://simonwillison.net/2026/Dec/24/dbshare-town/",
+      "source": "Simon Willison",
+      "published": "2026-12-24T22:58:15+00:00"
+    },
+    {
+      "title": "b13706",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13706",
+      "source": "GitHub: llama.cpp",
+      "published": "2026-12-24T22:41:12+00:00"
+    },
+    {
+      "title": "In defense of OpenAI\u2019s anti-capitalist poet AI agents",
+      "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+      "source": "TechCrunch AI",
+      "published": "2026-12-24T22:32:42+00:00"
+    },
+    {
+      "title": "v0.36.0",
+      "url": "https://github.com/vllm-project/vllm/releases/tag/v0.36.0",
+      "source": "GitHub: vllm",
+      "published": "2026-12-24T22:26:14+00:00"
+    },
+    {
+      "title": "0.181.0-alpha.19",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.19",
+      "source": "OpenAI Codex releases",
+      "published": "2026-12-24T22:25:46+00:00"
+    },
+    {
+      "title": "Anthropic took $265.62, locked my account 48h later, and refused any refund [pdf]",
+      "url": "https://rockdesk.io/Evidence_Packet_TS-01a2a3d0.pdf",
+      "source": "Hacker News (106 pts)",
+      "published": "2026-12-24T22:16:21+00:00"
+    },
+    {
+      "title": "b13705",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13705",
+      "source": "GitHub: llama.cpp",
+      "published": "2026-12-24T21:09:31+00:00"
+    },
+    {
+      "title": "b13704",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13704",
+      "source": "GitHub: llama.cpp",
+      "published": "2026-12-24T20:35:20+00:00"
+    },
+    {
+      "title": "b13703",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13703",
+      "source": "GitHub: llama.cpp",
+      "published": "2026-12-24T20:18:07+00:00"
+    },
+    {
+      "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+      "url": "https://github.com/openai/codex/issues/70477",
+      "source": "Hacker News (487 pts)",
+      "published": "2026-12-24T20:02:13+00:00"
+    },
+    {
+      "title": "b13702",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13702",
+      "source": "GitHub: llama.cpp",
+      "published": "2026-12-24T19:49:39+00:00"
+    },
+    {
+      "title": "b13701",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13701",
+      "source": "GitHub: llama.cpp",
+      "published": "2026-12-24T19:34:48+00:00"
+    },
+    {
+      "title": "0.181.0-alpha.18",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.18",
+      "source": "OpenAI Codex releases",
+      "published": "2026-12-24T18:17:22+00:00"
+    },
+    {
+      "title": "Rabbit R1 gets a \u2018rebirth\u2019 with OS3 software overhaul",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+      "source": "The Verge AI",
+      "published": "2026-12-24T13:00:00-05:00"
+    },
+    {
+      "title": "Survey results: Would you go back to a pre-LLM world/industry?",
+      "url": "https://cassidoo.co/post/pre-llm-world-survey/",
+      "source": "Hacker News (16 pts)",
+      "published": "2026-12-24T16:48:43+00:00"
+    },
+    {
+      "title": "0.181.0-alpha.17",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.17",
+      "source": "OpenAI Codex releases",
+      "published": "2026-12-24T16:38:21+00:00"
+    },
+    {
+      "title": "Why tech made us feel insane this year",
+      "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+      "source": "TechCrunch AI",
+      "published": "2026-12-24T16:01:28+00:00"
+    },
+    {
+      "title": "Ask HN: Is leasing Apple Studio M5 Ultra 256GB RAM the best AI subscription?",
+      "url": "https://news.ycombinator.com/item?id=51039208",
+      "source": "Hacker News (131 pts)",
+      "published": "2026-12-24T15:58:39+00:00"
+    },
+    {
+      "title": "Tell HN: Merry Christmas",
+      "url": "https://news.ycombinator.com/item?id=51039205",
+      "source": "Hacker News (1299 pts)",
+      "published": "2026-12-24T15:58:26+00:00"
+    },
+    {
+      "title": "Popular to-do app Things now works with ChatGPT and Claude",
+      "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+      "source": "TechCrunch AI",
+      "published": "2026-12-24T15:00:00+00:00"
+    },
+    {
+      "title": "0.181.0-alpha.16",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.16",
+      "source": "OpenAI Codex releases",
+      "published": "2026-12-24T14:59:09+00:00"
+    },
+    {
+      "title": "Meta employees knew AI answers might \u2018drive traffic away from publishers\u2019",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+      "source": "The Verge AI",
+      "published": "2026-12-24T08:08:03-05:00"
+    },
+    {
+      "title": "OpenAI has banned composing music in Codex",
+      "url": "https://www.reddit.com/r/codex/s/Tgrc4tzo4a",
+      "source": "Hacker News (347 pts)",
+      "published": "2026-12-24T12:47:51+00:00"
+    },
+    {
+      "title": "The night sky is not your server farm",
+      "url": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
+      "source": "The Verge AI",
+      "published": "2026-12-24T07:00:00-05:00"
+    },
+    {
+      "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+      "source": "The Verge AI",
+      "published": "2026-12-24T05:50:37-05:00"
+    },
+    {
+      "title": "AI is giving people an extreme case of future shock",
+      "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+      "source": "MIT Technology Review AI",
+      "published": "2026-12-24T10:00:00+00:00"
+    }
+  ]
+}
