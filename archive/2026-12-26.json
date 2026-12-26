@@ -1,0 +1,224 @@
+{
+  "date": "2026-12-26",
+  "label": "Saturday, 26 December 2026",
+  "note": "Fallback ranking (AI curation failed). Window: last 24h.",
+  "sources_ok": 32,
+  "sources_failed": [
+    "Microsoft AI",
+    "VentureBeat AI",
+    "Reddit r/LocalLLaMA",
+    "Reddit r/MachineLearning",
+    "Web search"
+  ],
+  "items": [
+    {
+      "source": "Simon Willison",
+      "title": "Quoting Sholto Douglas, Anthropic",
+      "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
+      "published": "2026-12-26T05:10:47+00:00",
+      "snippet": "5.6 is spiky - it is the smartest model available, but it is also too paranoid about rules, laws and guardrails. This obsession is the single greatest thing holding back our internal productivity (see pic 2 ) - we are making progress, but haven't fixed the issue yet. To get the most out of it, you need to regularly clean out the rules it makes for itself, and get it to check that it isn't over-com",
+      "category": "News",
+      "summary": "5.6 is spiky - it is the smartest model available, but it is also too paranoid about rules, laws and guardrails. This obsession is the single greatest thing holding back our internal productivity (see pic 2 ) - we are making progress, but...",
+      "why_it_matters": "",
+      "score": 3
+    },
+    {
+      "source": "GitHub: llama.cpp",
+      "title": "b13719",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13719",
+      "published": "2026-12-26T02:19:39+00:00",
+      "snippet": "sycl: wrap the sequence index in the FA mask scan for shared masks (#\u2026",
+      "category": "News",
+      "summary": "sycl: wrap the sequence index in the FA mask scan for shared masks (#\u2026",
+      "why_it_matters": "",
+      "score": 3
+    },
+    {
+      "source": "GitHub: llama.cpp",
+      "title": "b13718",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13718",
+      "published": "2026-12-26T02:04:56+00:00",
+      "snippet": "sycl: Add kv_rows support for GGML_OP_FLASH_ATTN_EXT on SYCL ( #33487 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/86956238 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN",
+      "category": "News",
+      "summary": "sycl: Add kv_rows support for GGML_OP_FLASH_ATTN_EXT on SYCL ( #33487 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/86956238 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64...",
+      "why_it_matters": "",
+      "score": 3
+    },
+    {
+      "source": "Hacker News (85 pts)",
+      "title": "Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
+      "url": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6",
+      "published": "2026-12-26T01:55:21+00:00",
+      "snippet": "",
+      "category": "News",
+      "summary": "",
+      "why_it_matters": "",
+      "score": 3
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "2026 was the year AI pace-quitting became a thing",
+      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+      "published": "2026-12-25T23:25:29+00:00",
+      "snippet": "Forget rage-quitting \u2014 AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
+      "category": "News",
+      "summary": "Forget rage-quitting \u2014 AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
+      "why_it_matters": "",
+      "score": 3
+    },
+    {
+      "source": "Hacker News (185 pts)",
+      "title": "Evil Attractor States in LLMs",
+      "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
+      "published": "2026-12-25T23:17:07+00:00",
+      "snippet": "",
+      "category": "News",
+      "summary": "",
+      "why_it_matters": "",
+      "score": 3
+    },
+    {
+      "source": "Simon Willison",
+      "title": "Pelican brass band Christmas carols",
+      "url": "https://simonwillison.net/2026/Dec/25/pelican-brass-band/",
+      "published": "2026-12-25T15:45:33+00:00",
+      "snippet": "For Christmas Day, I had Claude (Opus 5.6) create this animated scene of a pelican brass band performing classic Christmas carols to an audience of lollipopping harbor seals. Don't miss the diva pelican hidden in the gift box at the back of the scene! Tags: claude",
+      "category": "News",
+      "summary": "For Christmas Day, I had Claude (Opus 5.6) create this animated scene of a pelican brass band performing classic Christmas carols to an audience of lollipopping harbor seals. Don't miss the diva pelican hidden in the gift box at the back...",
+      "why_it_matters": "",
+      "score": 3
+    },
+    {
+      "source": "The Verge AI",
+      "title": "Jensen Huang and the dark side of the founder myth",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+      "published": "2026-12-25T07:00:00-05:00",
+      "snippet": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to come back signaled his regret at resigning, and he got [\u2026]",
+      "category": "News",
+      "summary": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to...",
+      "why_it_matters": "",
+      "score": 3
+    },
+    {
+      "source": "GitHub: vllm",
+      "title": "v0.36.0",
+      "url": "https://github.com/vllm-project/vllm/releases/tag/v0.36.0",
+      "published": "2026-12-25T10:21:27+00:00",
+      "snippet": "v0.36.0 Highlights This release features 1,055 commits from 427 contributors (107 new)! New models & multimodal support : Qwen4 MoE across NVIDIA, AMD ROCm, and Intel XPU with RedHat NVFP4 and DGX Spark recipes ( #71659 , #71866 , #60650 , #74366 ); Amazon-FMR Ergo on NVIDIA and AMD MI350X/MI355X with Hopper Humming MXFP4xBlockFP8, fused QK-norm/RoPE/KV-insert, and specialized decode ( #71117 , #7",
+      "category": "News",
+      "summary": "v0.36.0 Highlights This release features 1,055 commits from 427 contributors (107 new)! New models & multimodal support : Qwen4 MoE across NVIDIA, AMD ROCm, and Intel XPU with RedHat NVFP4 and DGX Spark recipes ( #71659 , #71866 , #60650...",
+      "why_it_matters": "",
+      "score": 3
+    }
+  ],
+  "more": [
+    {
+      "title": "b13717",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13717",
+      "source": "GitHub: llama.cpp",
+      "published": "2026-12-26T01:42:56+00:00"
+    },
+    {
+      "title": "b13716",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13716",
+      "source": "GitHub: llama.cpp",
+      "published": "2026-12-26T00:26:01+00:00"
+    },
+    {
+      "title": "b13715",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13715",
+      "source": "GitHub: llama.cpp",
+      "published": "2026-12-25T23:39:04+00:00"
+    },
+    {
+      "title": "b13714",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13714",
+      "source": "GitHub: llama.cpp",
+      "published": "2026-12-25T21:49:59+00:00"
+    },
+    {
+      "title": "Show HN: Zr \u2013 Ruby compiler written in Ruby",
+      "url": "https://github.com/ryanseys/zr",
+      "source": "Hacker News (18 pts)",
+      "published": "2026-12-25T21:17:37+00:00"
+    },
+    {
+      "title": "b13713",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13713",
+      "source": "GitHub: llama.cpp",
+      "published": "2026-12-25T20:45:57+00:00"
+    },
+    {
+      "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+      "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+      "source": "Hacker News (359 pts)",
+      "published": "2026-12-25T19:58:31+00:00"
+    },
+    {
+      "title": "Ask HN: What fiction books have you been reading in 2026?",
+      "url": "https://news.ycombinator.com/item?id=51053147",
+      "source": "Hacker News (379 pts)",
+      "published": "2026-12-25T19:53:20+00:00"
+    },
+    {
+      "title": "Ask HN: How to use left over tokens of LLM subscriptions",
+      "url": "https://news.ycombinator.com/item?id=51053043",
+      "source": "Hacker News (32 pts)",
+      "published": "2026-12-25T19:42:37+00:00"
+    },
+    {
+      "title": "Sonic the Hedgehog 1 and 2 source code",
+      "url": "https://hiddenpalace.org/News/Merry_Christmas_2026!_NEVER_SEEN",
+      "source": "Hacker News (22 pts)",
+      "published": "2026-12-25T19:32:12+00:00"
+    },
+    {
+      "title": "Show HN: Kiri \u2013 macOS text editor with SSH, GB files, and live Markdown preview",
+      "url": "https://github.com/ErikHellman/kiri/",
+      "source": "Hacker News (59 pts)",
+      "published": "2026-12-25T17:15:56+00:00"
+    },
+    {
+      "title": "Show HN: \"Full Weights\" DeepSeek v4.1 Flash, 2x M5 Ultra 256GB, Tensor Parallel",
+      "url": "https://github.com/cr0sh/leo-public",
+      "source": "Hacker News (36 pts)",
+      "published": "2026-12-25T16:15:17+00:00"
+    },
+    {
+      "title": "Claude Opus 5.6 writes a synthwave demo for threejs, C64, 286 and Atari STE",
+      "url": "https://www.szymkowiak.fr/blog/synthwave-c64-threejs_en/",
+      "source": "Hacker News (26 pts)",
+      "published": "2026-12-25T16:13:28+00:00"
+    },
+    {
+      "title": "b13712",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13712",
+      "source": "GitHub: llama.cpp",
+      "published": "2026-12-25T16:09:59+00:00"
+    },
+    {
+      "title": "Mistral Vibe harness update significantly boosts Mistral 5 benchmark scores",
+      "url": "https://twitter.com/MistralAI/status/2136113685974421903",
+      "source": "Hacker News (38 pts)",
+      "published": "2026-12-25T15:36:31+00:00"
+    },
+    {
+      "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+      "url": "https://news.ycombinator.com/item?id=51050528",
+      "source": "Hacker News (305 pts)",
+      "published": "2026-12-25T15:34:21+00:00"
+    },
+    {
+      "title": "b13711",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13711",
+      "source": "GitHub: llama.cpp",
+      "published": "2026-12-25T14:47:07+00:00"
+    },
+    {
+      "title": "How I build and release Datasette plugins (Datasette Advent Day 25)",
+      "url": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/",
+      "source": "Simon Willison",
+      "published": "2026-12-25T11:31:54+00:00"
+    }
+  ]
+}
