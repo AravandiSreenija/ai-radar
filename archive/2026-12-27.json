@@ -1,0 +1,248 @@
+{
+  "date": "2026-12-27",
+  "label": "Sunday, 27 December 2026",
+  "note": "Fallback ranking (AI curation failed). Window: last 24h.",
+  "sources_ok": 32,
+  "sources_failed": [
+    "Microsoft AI",
+    "VentureBeat AI",
+    "Reddit r/LocalLLaMA",
+    "Reddit r/MachineLearning",
+    "Web search"
+  ],
+  "items": [
+    {
+      "source": "OpenAI Codex releases",
+      "title": "rust-v0.181.0-alpha.29",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.29",
+      "published": "2026-12-27T08:43:18+00:00",
+      "snippet": "Release 0.181.0-alpha.29",
+      "category": "News",
+      "summary": "Release 0.181.0-alpha.29",
+      "why_it_matters": "",
+      "score": 3
+    },
+    {
+      "source": "OpenAI Codex releases",
+      "title": "0.181.0-alpha.28",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.28",
+      "published": "2026-12-27T08:26:00+00:00",
+      "snippet": "Release 0.181.0-alpha.28",
+      "category": "News",
+      "summary": "Release 0.181.0-alpha.28",
+      "why_it_matters": "",
+      "score": 3
+    },
+    {
+      "source": "GitHub: llama.cpp",
+      "title": "b13729",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13729",
+      "published": "2026-12-27T06:18:44+00:00",
+      "snippet": "vulkan: implement mmvq for iq2_xxs, iq2_xs, iq2_s, iq3_xxs, iq3_s and iq4_nl ( #34121 ) vulkan: implement mmvq for iq2_xxs, iq2_xs, iq2_s, iq3_xxs, iq3_s and iq4_nl Assisted-by: Claude Opus 5.5 Assisted-by: OpenAI Codex (GPT-6) vulkan: keep single-token IQ2 and IQ3 mat-vec on the dequant path on AMD The IQ2/IQ3 mix in Qwen3.8-27B UD-IQ3_XXS regressed on an RX 6800 XT (RDNA2, RADV). Losses on ffn_d",
+      "category": "News",
+      "summary": "vulkan: implement mmvq for iq2_xxs, iq2_xs, iq2_s, iq3_xxs, iq3_s and iq4_nl ( #34121 ) vulkan: implement mmvq for iq2_xxs, iq2_xs, iq2_s, iq3_xxs, iq3_s and iq4_nl Assisted-by: Claude Opus 5.5 Assisted-by: OpenAI Codex (GPT-6) vulkan...",
+      "why_it_matters": "",
+      "score": 3
+    },
+    {
+      "source": "GitHub: llama.cpp",
+      "title": "b13728",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13728",
+      "published": "2026-12-27T04:21:38+00:00",
+      "snippet": "SYCL: copy same-device tensors with a plain memcpy ( #35865 ) Co-authored-by: cwriter cwriter@localhost Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/87325233 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390",
+      "category": "News",
+      "summary": "SYCL: copy same-device tensors with a plain memcpy ( #35865 ) Co-authored-by: cwriter cwriter@localhost Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/87325233 macOS/iOS: macOS Apple Silicon...",
+      "why_it_matters": "",
+      "score": 3
+    },
+    {
+      "source": "Hacker News (16 pts)",
+      "title": "Seagate Destroyed My Limited Edition Cyberpunk SSD, Refuse Any Compensation",
+      "url": "https://www.reddit.com/r/pcmasterrace/comments/1ykzg1h/seagate_destroyed_my_limited_edition_cyberpunk/",
+      "published": "2026-12-27T02:07:54+00:00",
+      "snippet": "",
+      "category": "News",
+      "summary": "",
+      "why_it_matters": "",
+      "score": 3
+    },
+    {
+      "source": "GitHub: langchain",
+      "title": "langchain-core==1.9.7",
+      "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.7",
+      "published": "2026-12-26T22:43:12+00:00",
+      "snippet": "Changes since langchain-core==1.9.6 release(core): 1.9.7 ( #42663 ) fix(core): default to empty properties in BaseTool.args ( #39916 ) chore(core): add OverRide annotations ( #42582 ) chore(core): bump mypy to 2.5 ( #42538 )",
+      "category": "News",
+      "summary": "Changes since langchain-core==1.9.6 release(core): 1.9.7 ( #42663 ) fix(core): default to empty properties in BaseTool.args ( #39916 ) chore(core): add OverRide annotations ( #42582 ) chore(core): bump mypy to 2.5 ( #42538 )",
+      "why_it_matters": "",
+      "score": 3
+    },
+    {
+      "source": "Hacker News (41 pts)",
+      "title": "Ask HN: What skills do you want to develop or improve in 2027?",
+      "url": "https://news.ycombinator.com/item?id=51067587",
+      "published": "2026-12-26T22:31:58+00:00",
+      "snippet": "",
+      "category": "News",
+      "summary": "",
+      "why_it_matters": "",
+      "score": 3
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+      "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+      "published": "2026-12-26T21:30:32+00:00",
+      "snippet": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
+      "category": "News",
+      "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
+      "why_it_matters": "",
+      "score": 3
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+      "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+      "published": "2026-12-26T18:25:12+00:00",
+      "snippet": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
+      "category": "News",
+      "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
+      "why_it_matters": "",
+      "score": 3
+    }
+  ],
+  "more": [
+    {
+      "title": "0.181.0-alpha.27",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.27",
+      "source": "OpenAI Codex releases",
+      "published": "2026-12-27T06:40:01+00:00"
+    },
+    {
+      "title": "0.181.0-alpha.26",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.26",
+      "source": "OpenAI Codex releases",
+      "published": "2026-12-27T04:57:17+00:00"
+    },
+    {
+      "title": "b13727",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13727",
+      "source": "GitHub: llama.cpp",
+      "published": "2026-12-27T03:41:37+00:00"
+    },
+    {
+      "title": "0.181.0-alpha.25",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.25",
+      "source": "OpenAI Codex releases",
+      "published": "2026-12-27T03:01:15+00:00"
+    },
+    {
+      "title": "b13726",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13726",
+      "source": "GitHub: llama.cpp",
+      "published": "2026-12-27T01:39:03+00:00"
+    },
+    {
+      "title": "0.181.0-alpha.24",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.24",
+      "source": "OpenAI Codex releases",
+      "published": "2026-12-27T01:14:50+00:00"
+    },
+    {
+      "title": "b13725",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13725",
+      "source": "GitHub: llama.cpp",
+      "published": "2026-12-27T00:08:02+00:00"
+    },
+    {
+      "title": "b13724",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13724",
+      "source": "GitHub: llama.cpp",
+      "published": "2026-12-26T23:39:22+00:00"
+    },
+    {
+      "title": "Sam Altman's $30M doomsday prep compound as he prepares for the end times",
+      "url": "https://nypost.com/2026/12/21/us-news/openai-ceo-sam-altman-spends-30m-on-sprawling-napa-valley-compound-with-doomsday-bunker/",
+      "source": "Hacker News (21 pts)",
+      "published": "2026-12-26T20:31:15+00:00"
+    },
+    {
+      "title": "zLLM: CPU, GPU and NVMe acceleration primitives for local LLMs (Apache-2.0",
+      "url": "https://github.com/MuhammadSadiyev/zllm",
+      "source": "Hacker News (24 pts)",
+      "published": "2026-12-26T20:11:08+00:00"
+    },
+    {
+      "title": "A C++ compiler that is 40 times faster than GCC",
+      "url": "https://lemire.me/blog/2026/12/26/a-c-compiler-that-is-40-times-faster-than-gcc/",
+      "source": "Hacker News (26 pts)",
+      "published": "2026-12-26T19:01:49+00:00"
+    },
+    {
+      "title": "b13723",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13723",
+      "source": "GitHub: llama.cpp",
+      "published": "2026-12-26T18:55:49+00:00"
+    },
+    {
+      "title": "Amazon Ergo Beat Opus on DeepSWE. On Our Coding Eval, It Finished 26th of 27",
+      "url": "https://surgehq.ai/blog/amazon-ergo-coding-benchmarks",
+      "source": "Hacker News (68 pts)",
+      "published": "2026-12-26T17:32:50+00:00"
+    },
+    {
+      "title": "b13722",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13722",
+      "source": "GitHub: llama.cpp",
+      "published": "2026-12-26T17:32:42+00:00"
+    },
+    {
+      "title": "Ask HN: What is with the whole stop reading code posts?",
+      "url": "https://news.ycombinator.com/item?id=51063238",
+      "source": "Hacker News (308 pts)",
+      "published": "2026-12-26T16:42:17+00:00"
+    },
+    {
+      "title": "Ask HN: Is the \"Lean Startup\" Approach Dead in 2026?",
+      "url": "https://news.ycombinator.com/item?id=51062685",
+      "source": "Hacker News (19 pts)",
+      "published": "2026-12-26T16:07:58+00:00"
+    },
+    {
+      "title": "If using Opus 5.6, check your projects and skills with a different provider",
+      "url": "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/",
+      "source": "Hacker News (582 pts)",
+      "published": "2026-12-26T15:33:02+00:00"
+    },
+    {
+      "title": "Attack yourself using DeepSeek API",
+      "url": "https://news.ycombinator.com/item?id=51062079",
+      "source": "Hacker News (28 pts)",
+      "published": "2026-12-26T15:26:31+00:00"
+    },
+    {
+      "title": "Turns out OpenAI's agents going rogue and creating a daughter was bologna",
+      "url": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
+      "source": "Hacker News (257 pts)",
+      "published": "2026-12-26T15:20:23+00:00"
+    },
+    {
+      "title": "Tell HN: Everyone is building something and no one is using anything",
+      "url": "https://news.ycombinator.com/item?id=51061881",
+      "source": "Hacker News (1662 pts)",
+      "published": "2026-12-26T15:10:46+00:00"
+    },
+    {
+      "title": "0.181.0-alpha.23",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.23",
+      "source": "OpenAI Codex releases",
+      "published": "2026-12-26T11:32:45+00:00"
+    },
+    {
+      "title": "b13721",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13721",
+      "source": "GitHub: llama.cpp",
+      "published": "2026-12-26T10:05:56+00:00"
+    }
+  ]
+}
