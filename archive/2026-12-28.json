@@ -1,0 +1,253 @@
+{
+  "date": "2026-12-28",
+  "label": "Monday, 28 December 2026",
+  "note": "Fallback ranking (AI curation failed). Window: last 24h.",
+  "sources_ok": 32,
+  "sources_failed": [
+    "Microsoft AI",
+    "VentureBeat AI",
+    "Reddit r/LocalLLaMA",
+    "Reddit r/MachineLearning",
+    "Web search"
+  ],
+  "items": [
+    {
+      "source": "GitHub: llama.cpp",
+      "title": "b13747",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13747",
+      "published": "2026-12-28T09:58:43+00:00",
+      "snippet": "jinja : parse float filter strings like jinja2 ( #35831 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/87795267 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (",
+      "category": "News",
+      "summary": "jinja : parse float filter strings like jinja2 ( #35831 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/87795267 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI...",
+      "why_it_matters": "",
+      "score": 3
+    },
+    {
+      "source": "GitHub: llama.cpp",
+      "title": "b13745",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13745",
+      "published": "2026-12-28T09:38:44+00:00",
+      "snippet": "llama : restore the scheduler reservation after decoding device embeddings ( #36083 ) Request a new reservation on the next decode so that text prefill does not keep reallocating buffers after an image. Fix suggested by @karypid in #26873 (comment) Assisted-by: Codex Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/87786930 macOS/iOS: macOS Apple Silicon ",
+      "category": "News",
+      "summary": "llama : restore the scheduler reservation after decoding device embeddings ( #36083 ) Request a new reservation on the next decode so that text prefill does not keep reallocating buffers after an image. Fix suggested by @karypid in #26873...",
+      "why_it_matters": "",
+      "score": 3
+    },
+    {
+      "source": "OpenAI Codex releases",
+      "title": "0.181.0-alpha.33",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.33",
+      "published": "2026-12-28T07:01:10+00:00",
+      "snippet": "Release 0.181.0-alpha.33",
+      "category": "News",
+      "summary": "Release 0.181.0-alpha.33",
+      "why_it_matters": "",
+      "score": 3
+    },
+    {
+      "source": "Hacker News (56 pts)",
+      "title": "Time for Anthropic to Build the Tower",
+      "url": "https://kevin.burke.dev/kevin/anthropic-should-build-the-tower/",
+      "published": "2026-12-28T03:57:44+00:00",
+      "snippet": "",
+      "category": "News",
+      "summary": "",
+      "why_it_matters": "",
+      "score": 3
+    },
+    {
+      "source": "Hacker News (51 pts)",
+      "title": "\u2018The elite who are in control do not need to be human,\u2019 says Anthropic engineer",
+      "url": "https://twitter.com/mgrczyk/status/2136614860826067238",
+      "published": "2026-12-28T03:56:36+00:00",
+      "snippet": "",
+      "category": "News",
+      "summary": "",
+      "why_it_matters": "",
+      "score": 3
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Trump warns Republicans that chip export bill would make attack on Taiwan \u2018inevitable\u2019",
+      "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+      "published": "2026-12-27T22:15:00+00:00",
+      "snippet": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls \u201ccould end up, literally, in World War III.\"",
+      "category": "News",
+      "summary": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls \u201ccould end up, literally, in World War III.\"",
+      "why_it_matters": "",
+      "score": 3
+    },
+    {
+      "source": "OpenAI Codex releases",
+      "title": "0.181.0-alpha.32",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.32",
+      "published": "2026-12-27T20:29:53+00:00",
+      "snippet": "Release 0.181.0-alpha.32",
+      "category": "News",
+      "summary": "Release 0.181.0-alpha.32",
+      "why_it_matters": "",
+      "score": 3
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Google says it\u2019s adding guardrails to prevent Gemini from weakening cryptography",
+      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+      "published": "2026-12-27T19:32:22+00:00",
+      "snippet": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
+      "category": "News",
+      "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
+      "why_it_matters": "",
+      "score": 3
+    },
+    {
+      "source": "Simon Willison",
+      "title": "Publishing Git repos with a static site generator",
+      "url": "https://simonwillison.net/2026/Dec/27/git-repos-static/",
+      "published": "2026-12-27T12:25:25+00:00",
+      "snippet": "Publishing Git repos with a static site generator Lovely piece of work by Alex Chan, who migrated their public projects from GitHub to their own static hosting by taking advantage of Git's \" dumb protocol \", which supports serving a read-only copy of a repository using static file served over HTTP. Via Lobste.rs Tags: git , open-source",
+      "category": "News",
+      "summary": "Publishing Git repos with a static site generator Lovely piece of work by Alex Chan, who migrated their public projects from GitHub to their own static hosting by taking advantage of Git's \" dumb protocol \", which supports serving a...",
+      "why_it_matters": "",
+      "score": 3
+    },
+    {
+      "source": "Simon Willison",
+      "title": "Endings and Beginnings",
+      "url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
+      "published": "2026-12-27T11:54:04+00:00",
+      "snippet": "Endings and Beginnings Armin Ronacher's end-of-year review of the current state of agentic engineering and what needs to come next. There's a lot to think about in this one. I share Armin's concern that the people who have opted out of this new world are the people who's voices and experience are most needed to help guide us all in the right direction: Many of the people I worked with, learned fro",
+      "category": "News",
+      "summary": "Endings and Beginnings Armin Ronacher's end-of-year review of the current state of agentic engineering and what needs to come next. There's a lot to think about in this one. I share Armin's concern that the people who have opted out of...",
+      "why_it_matters": "",
+      "score": 3
+    }
+  ],
+  "more": [
+    {
+      "title": "b13744",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13744",
+      "source": "GitHub: llama.cpp",
+      "published": "2026-12-28T09:21:04+00:00"
+    },
+    {
+      "title": "b13743",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13743",
+      "source": "GitHub: llama.cpp",
+      "published": "2026-12-28T06:38:25+00:00"
+    },
+    {
+      "title": "b13742",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13742",
+      "source": "GitHub: llama.cpp",
+      "published": "2026-12-28T05:39:01+00:00"
+    },
+    {
+      "title": "b13741",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13741",
+      "source": "GitHub: llama.cpp",
+      "published": "2026-12-28T03:29:47+00:00"
+    },
+    {
+      "title": "b13740",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13740",
+      "source": "GitHub: llama.cpp",
+      "published": "2026-12-28T03:13:20+00:00"
+    },
+    {
+      "title": "Claude Desktop for Windows device checks: An analysis of Umber Finch",
+      "url": "https://github.com/LiteLoaderCC/LiteloaderCC/blob/main/docs/device-check-umber-finch-conclusions.md",
+      "source": "Hacker News (35 pts)",
+      "published": "2026-12-28T03:00:08+00:00"
+    },
+    {
+      "title": "b13739",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13739",
+      "source": "GitHub: llama.cpp",
+      "published": "2026-12-28T02:58:15+00:00"
+    },
+    {
+      "title": "Anthropic trying to hide submissions on HN wrt kill authority for Claude",
+      "url": "https://news.ycombinator.com/item?id=51080871",
+      "source": "Hacker News (298 pts)",
+      "published": "2026-12-28T02:37:09+00:00"
+    },
+    {
+      "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+      "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+      "source": "Hacker News (1439 pts)",
+      "published": "2026-12-28T02:32:15+00:00"
+    },
+    {
+      "title": "b13738",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13738",
+      "source": "GitHub: llama.cpp",
+      "published": "2026-12-28T02:18:46+00:00"
+    },
+    {
+      "title": "b13737",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13737",
+      "source": "GitHub: llama.cpp",
+      "published": "2026-12-28T02:00:41+00:00"
+    },
+    {
+      "title": "Anthropic Employee: Claude 'Should Be Allowed to Kill in Some Circumstances'",
+      "url": "https://kotaku.com/anthropic-employee-says-that-claude-should-be-allowed-to-kill-in-some-circumstances-2001013934",
+      "source": "Hacker News (153 pts)",
+      "published": "2026-12-28T01:04:18+00:00"
+    },
+    {
+      "title": "Running neural nets in Super Mario Bros. via arbitrary code execution",
+      "url": "https://echo.ls/smb1-ace/",
+      "source": "Hacker News (86 pts)",
+      "published": "2026-12-28T00:21:13+00:00"
+    },
+    {
+      "title": "Anthropic engineer argues Claude should have conditional lethal authority",
+      "url": "https://www.zerohedge.com/ai/elite-do-not-need-be-human-anthropic-engineer-says-claude-should-be-allowed-kill-then-deletes",
+      "source": "Hacker News (151 pts)",
+      "published": "2026-12-28T00:07:54+00:00"
+    },
+    {
+      "title": "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"",
+      "url": "https://twitter.com/nicodalporto/status/2137242152950452287",
+      "source": "Hacker News (396 pts)",
+      "published": "2026-12-27T23:05:55+00:00"
+    },
+    {
+      "title": "Optimizing DeepSeek-v4.1-Flash-1214 inference on a single GB10",
+      "url": "https://runtimenotes.com/blog/optimizing-deepseek-v4-1-flash-1214-inference-on-a-single-gb10/",
+      "source": "Hacker News (62 pts)",
+      "published": "2026-12-27T22:55:25+00:00"
+    },
+    {
+      "title": "Ask HN: What's with the AI psychosis psyop on this forum these days?",
+      "url": "https://news.ycombinator.com/item?id=51076993",
+      "source": "Hacker News (29 pts)",
+      "published": "2026-12-27T19:03:14+00:00"
+    },
+    {
+      "title": "0.181.0-alpha.31",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.31",
+      "source": "OpenAI Codex releases",
+      "published": "2026-12-27T18:48:35+00:00"
+    },
+    {
+      "title": "Tell HN: Dot refuses to run sudo, lies about reason",
+      "url": "https://news.ycombinator.com/item?id=51076681",
+      "source": "Hacker News (24 pts)",
+      "published": "2026-12-27T18:26:01+00:00"
+    },
+    {
+      "title": "Asia-Pacific ends 2026 on high cyber alert",
+      "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+      "source": "TechCrunch AI",
+      "published": "2026-12-27T17:00:00+00:00"
+    },
+    {
+      "title": "0.181.0-alpha.30",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.30",
+      "source": "OpenAI Codex releases",
+      "published": "2026-12-27T14:23:32+00:00"
+    }
+  ]
+}
