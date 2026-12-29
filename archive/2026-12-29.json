@@ -1,0 +1,283 @@
+{
+  "date": "2026-12-29",
+  "label": "Tuesday, 29 December 2026",
+  "note": "Fallback ranking (AI curation failed). Window: last 24h.",
+  "sources_ok": 32,
+  "sources_failed": [
+    "Microsoft AI",
+    "VentureBeat AI",
+    "Reddit r/LocalLLaMA",
+    "Reddit r/MachineLearning",
+    "Web search"
+  ],
+  "items": [
+    {
+      "source": "GitHub: llama.cpp",
+      "title": "b13793",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13793",
+      "published": "2026-12-29T07:33:43+00:00",
+      "snippet": "CUDA: 16-byte vector paths for the DSV4_HC_PRE and DSV4_HC_POST prompt kernels ( #36036 ) The scalar kernels give each thread one element, with 64-bit index math per element. For BF16 streams that is a 2-byte load per thread. Add vector kernels in which each thread handles 16 bytes of a row: 8 BF16 or 4 F32 values. They cover the identity comb of DSV4_HC_POST and the plain and gated DSV4_HC_PRE, w",
+      "category": "News",
+      "summary": "CUDA: 16-byte vector paths for the DSV4_HC_PRE and DSV4_HC_POST prompt kernels ( #36036 ) The scalar kernels give each thread one element, with 64-bit index math per element. For BF16 streams that is a 2-byte load per thread. Add vector...",
+      "why_it_matters": "",
+      "score": 3
+    },
+    {
+      "source": "Hacker News (54 pts)",
+      "title": "Ask HN: Did Anthropic succeed in their quest to become the most hated company?",
+      "url": "https://news.ycombinator.com/item?id=51100230",
+      "published": "2026-12-29T07:17:37+00:00",
+      "snippet": "",
+      "category": "News",
+      "summary": "",
+      "why_it_matters": "",
+      "score": 3
+    },
+    {
+      "source": "GitHub: langgraph",
+      "title": "langgraph-checkpoint-postgres==3.3.1",
+      "url": "https://github.com/langchain-ai/langgraph/releases/tag/checkpointpostgres%3D%3D3.3.1",
+      "published": "2026-12-29T05:17:54+00:00",
+      "snippet": "Changes since checkpointpostgres==3.3.0 release(checkpoint-postgres): 3.3.1 ( #10353 ) feat(checkpoint-postgres): prune threads that use a DeltaChannel ( #10351 ) release(checkpoint): 4.4.2, langgraph 1.3.6 ( #10290 ) release(checkpoint): 4.4.1 ( #10207 ) release(checkpoint): 4.4.0, checkpoint-conformance 0.0.3 ( #10136 ) chore(checkpoint-postgres): bump httpx2 from 2.3.0 to 2.12.0 in /libs/checkp",
+      "category": "News",
+      "summary": "Changes since checkpointpostgres==3.3.0 release(checkpoint-postgres): 3.3.1 ( #10353 ) feat(checkpoint-postgres): prune threads that use a DeltaChannel ( #10351 ) release(checkpoint): 4.4.2, langgraph 1.3.6 ( #10290 ) release(checkpoint)...",
+      "why_it_matters": "",
+      "score": 3
+    },
+    {
+      "source": "Hacker News (35 pts)",
+      "title": "Anthropic under fire for hoovering up metadata on Claude users",
+      "url": "https://www.theregister.com/security/2026/12/28/anthropic-under-fire-for-hoovering-up-metadata-on-claude-users/5318502",
+      "published": "2026-12-29T05:03:20+00:00",
+      "snippet": "",
+      "category": "News",
+      "summary": "",
+      "why_it_matters": "",
+      "score": 3
+    },
+    {
+      "source": "GitHub: langchain",
+      "title": "langchain-core==1.9.8",
+      "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.8",
+      "published": "2026-12-29T02:04:14+00:00",
+      "snippet": "Changes since langchain-core==1.9.7 release(core): 1.9.8 ( #42700 ) fix(core): keep declared message fields when converting message dicts ( #42696 )",
+      "category": "News",
+      "summary": "Changes since langchain-core==1.9.7 release(core): 1.9.8 ( #42700 ) fix(core): keep declared message fields when converting message dicts ( #42696 )",
+      "why_it_matters": "",
+      "score": 3
+    },
+    {
+      "source": "GitHub: llama.cpp",
+      "title": "b13792",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13792",
+      "published": "2026-12-29T00:17:38+00:00",
+      "snippet": "opencl : fix flash attention on Intel GPUs with a context of 2048 or more ( #36129 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/88114481 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.0",
+      "category": "News",
+      "summary": "opencl : fix flash attention on Intel GPUs with a context of 2048 or more ( #36129 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/88114481 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple...",
+      "why_it_matters": "",
+      "score": 3
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "AI\u2019s gift to workers in 2027 could be more security holes to patch",
+      "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+      "published": "2026-12-28T22:30:28+00:00",
+      "snippet": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
+      "category": "News",
+      "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
+      "why_it_matters": "",
+      "score": 3
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Can a word-guessing game keep AI under control?",
+      "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+      "published": "2026-12-28T21:27:00+00:00",
+      "snippet": "Perplexity offers a way to accurately measure the capabilities of frontier AI models \u2014 but it's not as simple as it sounds.",
+      "category": "News",
+      "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models \u2014 but it's not as simple as it sounds.",
+      "why_it_matters": "",
+      "score": 3
+    },
+    {
+      "source": "AWS Machine Learning",
+      "title": "How WEX built a shared, identity-aware MCP Gateway for people and agents with Amazon Bedrock AgentCore",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore/",
+      "published": "2026-12-28T18:05:17+00:00",
+      "snippet": "How WEX and AWS Professional Services built a shared, identity-aware Model Context Protocol (MCP) gateway on Amazon Bedrock AgentCore. It gives nearly 6,500 people and a growing number of AI agents governed, Okta-authenticated access to enterprise systems like Jira, GitHub, and Splunk, with every action attributable to a named identity.",
+      "category": "News",
+      "summary": "How WEX and AWS Professional Services built a shared, identity-aware Model Context Protocol (MCP) gateway on Amazon Bedrock AgentCore. It gives nearly 6,500 people and a growing number of AI agents governed, Okta-authenticated access to...",
+      "why_it_matters": "",
+      "score": 3
+    },
+    {
+      "source": "OpenAI Codex releases",
+      "title": "0.181.0-alpha.34",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.34",
+      "published": "2026-12-28T18:03:38+00:00",
+      "snippet": "Release 0.181.0-alpha.34",
+      "category": "News",
+      "summary": "Release 0.181.0-alpha.34",
+      "why_it_matters": "",
+      "score": 3
+    }
+  ],
+  "more": [
+    {
+      "title": "N America's First Project Submission Vibe Coders Association- Ship now!!!",
+      "url": "https://vcac-app.vercel.app/login",
+      "source": "Hacker News (20 pts)",
+      "published": "2026-12-29T01:49:27+00:00"
+    },
+    {
+      "title": "Removing a fraud prevention test from Claude",
+      "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+      "source": "Hacker News (617 pts)",
+      "published": "2026-12-29T01:18:53+00:00"
+    },
+    {
+      "title": "b13791",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13791",
+      "source": "GitHub: llama.cpp",
+      "published": "2026-12-29T00:01:10+00:00"
+    },
+    {
+      "title": "b13789",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13789",
+      "source": "GitHub: llama.cpp",
+      "published": "2026-12-28T23:32:09+00:00"
+    },
+    {
+      "title": "b13774",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13774",
+      "source": "GitHub: llama.cpp",
+      "published": "2026-12-28T23:09:11+00:00"
+    },
+    {
+      "title": "Hit a Guardrail- File a Chargeback",
+      "url": "https://news.ycombinator.com/item?id=51095831",
+      "source": "Hacker News (27 pts)",
+      "published": "2026-12-28T22:53:08+00:00"
+    },
+    {
+      "title": "b13773",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13773",
+      "source": "GitHub: llama.cpp",
+      "published": "2026-12-28T22:49:05+00:00"
+    },
+    {
+      "title": "The recovery of the Morris Worm's original source code, after 38 years",
+      "url": "https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm",
+      "source": "Hacker News (222 pts)",
+      "published": "2026-12-28T22:13:22+00:00"
+    },
+    {
+      "title": "b13782",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13782",
+      "source": "GitHub: llama.cpp",
+      "published": "2026-12-28T22:08:45+00:00"
+    },
+    {
+      "title": "b13762",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13762",
+      "source": "GitHub: llama.cpp",
+      "published": "2026-12-28T22:06:19+00:00"
+    },
+    {
+      "title": "Show HN: Stem Fission, a new music source separation model",
+      "url": "https://github.com/facebookresearch/stem-fission",
+      "source": "Hacker News (115 pts)",
+      "published": "2026-12-28T21:28:47+00:00"
+    },
+    {
+      "title": "LLMs compel us to do more and more, faster and faster, less and less well",
+      "url": "https://www.pnas.org/doi/10.1073/pnas.2625657124",
+      "source": "Hacker News (24 pts)",
+      "published": "2026-12-28T20:56:14+00:00"
+    },
+    {
+      "title": "b13760",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13760",
+      "source": "GitHub: llama.cpp",
+      "published": "2026-12-28T20:46:08+00:00"
+    },
+    {
+      "title": "Fraude \u2013 Anthropic Wall of Shame",
+      "url": "https://edison-land.github.io/fraude/?lang=en",
+      "source": "Hacker News (493 pts)",
+      "published": "2026-12-28T20:39:57+00:00"
+    },
+    {
+      "title": "Regulators blamed brain injuries related to Six Flags' roller coaster on riders",
+      "url": "https://lamaterial.com/p/x2-six-flags-investigation",
+      "source": "Hacker News (126 pts)",
+      "published": "2026-12-28T20:39:24+00:00"
+    },
+    {
+      "title": "Check if Claude Desktop's hidden device check ran on your computer",
+      "url": "https://github.com/LayoutXML/Umber-Finch-check",
+      "source": "Hacker News (951 pts)",
+      "published": "2026-12-28T20:36:56+00:00"
+    },
+    {
+      "title": "Time to DeClaude",
+      "url": "https://de-claude.net/",
+      "source": "Hacker News (1710 pts)",
+      "published": "2026-12-28T20:36:07+00:00"
+    },
+    {
+      "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+      "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+      "source": "TechCrunch AI",
+      "published": "2026-12-28T20:33:01+00:00"
+    },
+    {
+      "title": "b13761: CUDA: few-row MMQ for F8_E4M3 MUL_MAT_ID (#35548)",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13761",
+      "source": "GitHub: llama.cpp",
+      "published": "2026-12-28T18:39:08+00:00"
+    },
+    {
+      "title": "Introducing Amazon Bedrock Managed Agents for OpenAI (preview)",
+      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/",
+      "source": "AWS Machine Learning",
+      "published": "2026-12-28T17:08:11+00:00"
+    },
+    {
+      "title": "Design for fast-changing models: Managing foundation model end-of-life on Amazon Bedrock",
+      "url": "https://aws.amazon.com/blogs/machine-learning/design-for-fast-changing-models-managing-foundation-model-end-of-life-on-amazon-bedrock/",
+      "source": "AWS Machine Learning",
+      "published": "2026-12-28T16:30:45+00:00"
+    },
+    {
+      "title": "6 ways to stick to your 2027 resolutions with Search",
+      "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+      "source": "Google AI",
+      "published": "2026-12-28T16:00:00+00:00"
+    },
+    {
+      "title": "Trump refuses to sign tougher AI export control bill \u2014 but will let it become law",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+      "source": "The Verge AI",
+      "published": "2026-12-28T10:13:10-05:00"
+    },
+    {
+      "title": "I\u2019m ready to hand my inbox over to AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
+      "source": "The Verge AI",
+      "published": "2026-12-28T08:00:00-05:00"
+    },
+    {
+      "title": "The year AI broke our faith in the written world",
+      "url": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
+      "source": "The Verge AI",
+      "published": "2026-12-28T07:30:00-05:00"
+    },
+    {
+      "title": "The AI race to where?",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
+      "source": "The Verge AI",
+      "published": "2026-12-28T07:00:00-05:00"
+    }
+  ]
+}
