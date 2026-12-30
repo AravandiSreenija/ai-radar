@@ -1,0 +1,451 @@
+{
+  "date": "2026-12-30",
+  "label": "Wednesday, 30 December 2026",
+  "note": "Fallback ranking (AI curation failed). Window: last 24h.",
+  "sources_ok": 32,
+  "sources_failed": [
+    "Microsoft AI",
+    "VentureBeat AI",
+    "Reddit r/LocalLLaMA",
+    "Reddit r/MachineLearning",
+    "Web search"
+  ],
+  "items": [
+    {
+      "source": "GitHub: llama.cpp",
+      "title": "b13813",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13813",
+      "published": "2026-12-30T09:42:03+00:00",
+      "snippet": "dflash : slice output rows in draft graphs to fix reserve buffer bloat ( #33537 ) Assisted-by: Antigravity Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/88829769 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s",
+      "category": "News",
+      "summary": "dflash : slice output rows in draft graphs to fix reserve buffer bloat ( #33537 ) Assisted-by: Antigravity Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/88829769 macOS/iOS: macOS Apple Silicon...",
+      "why_it_matters": "",
+      "score": 3
+    },
+    {
+      "source": "GitHub: llama.cpp",
+      "title": "b13812",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13812",
+      "published": "2026-12-30T09:11:39+00:00",
+      "snippet": "openvino: fixes, perf improvements, speculative decoding fixes, CPU offload, NPU vision input ( #36281 ) ggml-openvino : skip the compile lock on NPU cache hits With GGML_OPENVINO_RELEASE_WEIGHTS enabled, ov_graph_compute_static() used to take the shared compilation mutex after every inference to release the host weights. Even a cached decode that had already finished on the NPU could not return i",
+      "category": "News",
+      "summary": "openvino: fixes, perf improvements, speculative decoding fixes, CPU offload, NPU vision input ( #36281 ) ggml-openvino : skip the compile lock on NPU cache hits With GGML_OPENVINO_RELEASE_WEIGHTS enabled, ov_graph_compute_static() used to...",
+      "why_it_matters": "",
+      "score": 3
+    },
+    {
+      "source": "Hacker News (97 pts)",
+      "title": "Beating Neural Nets with Code",
+      "url": "https://trinkle23897.github.io/beating-neural-nets/",
+      "published": "2026-12-30T06:35:19+00:00",
+      "snippet": "",
+      "category": "News",
+      "summary": "",
+      "why_it_matters": "",
+      "score": 3
+    },
+    {
+      "source": "Hacker News (19 pts)",
+      "title": "Anthropic refused $100k refund to AI researcher",
+      "url": "https://twitter.com/VictorTaelin/status/2138069426578805175",
+      "published": "2026-12-30T05:54:05+00:00",
+      "snippet": "",
+      "category": "News",
+      "summary": "",
+      "why_it_matters": "",
+      "score": 3
+    },
+    {
+      "source": "arXiv cs.AI",
+      "title": "Preference elicitation without a fixed method: inferring a multi-criteria method and its parameters with a prior-data fitted network",
+      "url": "https://arxiv.org/abs/2612.45468",
+      "published": "2026-12-30T00:00:00-05:00",
+      "snippet": "arXiv:2612.45468v1 Announce Type: new Abstract: Elicitation procedures in multi-criteria decision aid infer the parameters of a method from the answers of a decision maker to a few questions. The method is usually fixed before the elicitation starts, and the answers serve only to set its parameters. We propose to infer the method together with its parameters. A prior-data fitted network is a neura",
+      "category": "News",
+      "summary": "arXiv:2612.45468v1 Announce Type: new Abstract: Elicitation procedures in multi-criteria decision aid infer the parameters of a method from the answers of a decision maker to a few questions. The method is usually fixed before the...",
+      "why_it_matters": "",
+      "score": 3
+    },
+    {
+      "source": "arXiv cs.AI",
+      "title": "How Many Agents Can an LLM Route Over? Accuracy, Latency, and Cost in a Production Multi-Agent Routing System",
+      "url": "https://arxiv.org/abs/2612.45484",
+      "published": "2026-12-30T00:00:00-05:00",
+      "snippet": "arXiv:2612.45484v1 Announce Type: new Abstract: With the rapid increase in sub-agents (tools, or skills), routing at scale becomes a critical bottleneck in building effective multi-agent systems. Listing all sub-agents in the native function-calling interface or prompts fails at scale due to limited context length, attention degradation, and prohibitive latency and cost. Several work investigated ",
+      "category": "News",
+      "summary": "arXiv:2612.45484v1 Announce Type: new Abstract: With the rapid increase in sub-agents (tools, or skills), routing at scale becomes a critical bottleneck in building effective multi-agent systems. Listing all sub-agents in the native...",
+      "why_it_matters": "",
+      "score": 3
+    },
+    {
+      "source": "arXiv cs.CL",
+      "title": "Gifted Education for Capable LLMs: What Sparse Teaching Improves When Every Answer Is Right",
+      "url": "https://arxiv.org/abs/2612.45520",
+      "published": "2026-12-30T00:00:00-05:00",
+      "snippet": "arXiv:2612.45520v1 Announce Type: new Abstract: What can a teacher still improve when the student already gets every answer right? Drawing on gifted education, we study how sparse in-context teaching changes the efficiency and solution strategies of large language models (LLMs) when accuracy is near its ceiling. On 200 procedural mathematics problems, gemini-4-hydrogen produces correct answers wit",
+      "category": "News",
+      "summary": "arXiv:2612.45520v1 Announce Type: new Abstract: What can a teacher still improve when the student already gets every answer right? Drawing on gifted education, we study how sparse in-context teaching changes the efficiency and solution...",
+      "why_it_matters": "",
+      "score": 3
+    },
+    {
+      "source": "arXiv cs.CL",
+      "title": "Steering with a Single Token Can Change a Language Model's Choice of Strategy",
+      "url": "https://arxiv.org/abs/2612.45557",
+      "published": "2026-12-30T00:00:00-05:00",
+      "snippet": "arXiv:2612.45557v1 Announce Type: new Abstract: Can steering with a single token change a language model's choice of strategy without prescribing a method? We select 30 feed-forward channels by their alignment with the token's output vector and apply fixed offsets only during thinking. On 100 theorems sampled twice, Qwen3-4B-Thinking-2507 produced 152 valid proofs in 200 attempts per condition. St",
+      "category": "News",
+      "summary": "arXiv:2612.45557v1 Announce Type: new Abstract: Can steering with a single token change a language model's choice of strategy without prescribing a method? We select 30 feed-forward channels by their alignment with the token's output...",
+      "why_it_matters": "",
+      "score": 3
+    },
+    {
+      "source": "Simon Willison",
+      "title": "Jarvis",
+      "url": "https://simonwillison.net/2026/Dec/30/jarvis/",
+      "published": "2026-12-30T01:28:11+00:00",
+      "snippet": "Using OpenAI's Skydive to voice control Bambu Studio on my Mac, describing a simple 3D object out loud which it then models and sends to the printer , is the most Tony Stark Jarvis experience I've ever had. Tags: generative-ai , openai , 3d-printing , ai , llms",
+      "category": "News",
+      "summary": "Using OpenAI's Skydive to voice control Bambu Studio on my Mac, describing a simple 3D object out loud which it then models and sends to the printer , is the most Tony Stark Jarvis experience I've ever had. Tags: generative-ai , openai...",
+      "why_it_matters": "",
+      "score": 3
+    },
+    {
+      "source": "Simon Willison",
+      "title": "Quoting Amos Wenger",
+      "url": "https://simonwillison.net/2026/Dec/30/amos-wenger/",
+      "published": "2026-12-30T01:19:23+00:00",
+      "snippet": "I did enjoy writing code by hand, just like I enjoyed arguing over the merits of zero-based indexing over one-based indexing, in my twenties. Your mileage may vary: you\u2019re entitled to your own deeply held convictions no matter your age. For me, it feels like I\u2019ve graduated to a new level of agency. I never wanted to be a software engineer, or an artisanal coder. As a kid? I wanted to be an invento",
+      "category": "News",
+      "summary": "I did enjoy writing code by hand, just like I enjoyed arguing over the merits of zero-based indexing over one-based indexing, in my twenties. Your mileage may vary: you\u2019re entitled to your own deeply held convictions no matter your age....",
+      "why_it_matters": "",
+      "score": 3
+    }
+  ],
+  "more": [
+    {
+      "title": "Anthropic removes hidden Claude Desktop system scanner after backlash",
+      "url": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/",
+      "source": "Hacker News (27 pts)",
+      "published": "2026-12-30T05:23:10+00:00"
+    },
+    {
+      "title": "Beating Super Mario Bros. In Under 1 Minute",
+      "url": "https://0fps.net/2026/12/30/finding-code-execution-in-world-1-2-of-super-mario-bros/",
+      "source": "Hacker News (32 pts)",
+      "published": "2026-12-30T05:06:33+00:00"
+    },
+    {
+      "title": "The Label Is Not the Truth: Rethinking How We Evaluate LLM Judges for Enterprise Agents",
+      "url": "https://arxiv.org/abs/2612.45506",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-30T00:00:00-05:00"
+    },
+    {
+      "title": "ScattSBDD: Multi-Scale Graph Scattering-Enhanced Diffusion for Structure-Based Drug Design",
+      "url": "https://arxiv.org/abs/2612.45519",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-30T00:00:00-05:00"
+    },
+    {
+      "title": "An AI-Augmented Holistic Approach to Building Maintenance",
+      "url": "https://arxiv.org/abs/2612.45553",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-30T00:00:00-05:00"
+    },
+    {
+      "title": "ORPilot 0.2: Improving Modeling Reliability through Solution Validation and Retrieval Augmented Generation for Intermediate Representation",
+      "url": "https://arxiv.org/abs/2612.45556",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-30T00:00:00-05:00"
+    },
+    {
+      "title": "From Prompt to Impact: A Multi-Agent System for Causal Analysis with Credibility-Gated Estimation",
+      "url": "https://arxiv.org/abs/2612.45560",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-30T00:00:00-05:00"
+    },
+    {
+      "title": "Cetus: Characterizing Energy-Efficient Multi-Tenant MoE Deployment Decisions on Limited Heterogeneous Resources",
+      "url": "https://arxiv.org/abs/2612.45601",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-30T00:00:00-05:00"
+    },
+    {
+      "title": "Aevum: Accurate and Scalable Verification of LLM Inference via Deterministic Replay",
+      "url": "https://arxiv.org/abs/2612.45611",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-30T00:00:00-05:00"
+    },
+    {
+      "title": "The Value of Adaptive Follow-Up in Learning from Selectively Verified Labels",
+      "url": "https://arxiv.org/abs/2612.45685",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-30T00:00:00-05:00"
+    },
+    {
+      "title": "RelShield: Maximally Permissive Shields for Tool-Using Agents over Relational Data",
+      "url": "https://arxiv.org/abs/2612.45692",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-30T00:00:00-05:00"
+    },
+    {
+      "title": "Is AI for Humanity or Humanity for AI? A Multidimensional Framework for Assessing Human Benefits, Resource Costs, and Societal Risks",
+      "url": "https://arxiv.org/abs/2612.45710",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-30T00:00:00-05:00"
+    },
+    {
+      "title": "BRACE-KV: Risk-Controlled Budget Selection for KV-Cache Compression",
+      "url": "https://arxiv.org/abs/2612.45573",
+      "source": "arXiv cs.CL",
+      "published": "2026-12-30T00:00:00-05:00"
+    },
+    {
+      "title": "GATOR: What Makes Conversations Successful in Collaborative Navigation?",
+      "url": "https://arxiv.org/abs/2612.45603",
+      "source": "arXiv cs.CL",
+      "published": "2026-12-30T00:00:00-05:00"
+    },
+    {
+      "title": "Context-Slot Priors in AI Source Selection for AEO and GEO: Controlled Measurements on One Model",
+      "url": "https://arxiv.org/abs/2612.45621",
+      "source": "arXiv cs.CL",
+      "published": "2026-12-30T00:00:00-05:00"
+    },
+    {
+      "title": "A Framework for Prompt Optimization and Translation Across Foundation Models",
+      "url": "https://arxiv.org/abs/2612.45639",
+      "source": "arXiv cs.CL",
+      "published": "2026-12-30T00:00:00-05:00"
+    },
+    {
+      "title": "Whose Stance Is It? Political Persona Prompting in LLM Stance Classification",
+      "url": "https://arxiv.org/abs/2612.45650",
+      "source": "arXiv cs.CL",
+      "published": "2026-12-30T00:00:00-05:00"
+    },
+    {
+      "title": "Morphological Discovery in Sister Reading Traditions: The Waw-Consecutive in Samaritan Hebrew",
+      "url": "https://arxiv.org/abs/2612.45666",
+      "source": "arXiv cs.CL",
+      "published": "2026-12-30T00:00:00-05:00"
+    },
+    {
+      "title": "Deleted Rare Successes: Importance-Ratio Masking and Knowledge Collapse in Agentic RL",
+      "url": "https://arxiv.org/abs/2612.45716",
+      "source": "arXiv cs.CL",
+      "published": "2026-12-30T00:00:00-05:00"
+    },
+    {
+      "title": "What Does a Training Token Buy? Contextual Information Gain Beyond Perplexity Across Open Model Suites",
+      "url": "https://arxiv.org/abs/2612.45730",
+      "source": "arXiv cs.CL",
+      "published": "2026-12-30T00:00:00-05:00"
+    },
+    {
+      "title": "Privasis Enterprise: Learning Need-to-Know Text Sanitization from the Sharing Context",
+      "url": "https://arxiv.org/abs/2612.45799",
+      "source": "arXiv cs.CL",
+      "published": "2026-12-30T00:00:00-05:00"
+    },
+    {
+      "title": "Calibrating Long-Range Attention with Semantic Needles for Long-Context Pretraining Data Selection",
+      "url": "https://arxiv.org/abs/2612.45860",
+      "source": "arXiv cs.CL",
+      "published": "2026-12-30T00:00:00-05:00"
+    },
+    {
+      "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+      "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
+      "source": "Hacker News (441 pts)",
+      "published": "2026-12-30T04:39:27+00:00"
+    },
+    {
+      "title": "v0.41.0-rc1",
+      "url": "https://github.com/ollama/ollama/releases/tag/v0.41.0-rc1",
+      "source": "GitHub: ollama",
+      "published": "2026-12-30T01:05:36+00:00"
+    },
+    {
+      "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+      "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+      "source": "TechCrunch AI",
+      "published": "2026-12-30T00:02:26+00:00"
+    },
+    {
+      "title": "b13810",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13810",
+      "source": "GitHub: llama.cpp",
+      "published": "2026-12-29T23:56:31+00:00"
+    },
+    {
+      "title": "b13809",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13809",
+      "source": "GitHub: llama.cpp",
+      "published": "2026-12-29T23:53:48+00:00"
+    },
+    {
+      "title": "v0.41.0-rc0",
+      "url": "https://github.com/ollama/ollama/releases/tag/v0.41.0-rc0",
+      "source": "GitHub: ollama",
+      "published": "2026-12-29T23:45:53+00:00"
+    },
+    {
+      "title": "Anthropic Admits 'Spyware' in Claude Desktop Was on Your Smartphone Too",
+      "url": "https://decrypt.co/385755/anthropic-spyware-claude-desktop-smartphone-too",
+      "source": "Hacker News (19 pts)",
+      "published": "2026-12-29T23:32:27+00:00"
+    },
+    {
+      "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+      "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+      "source": "TechCrunch AI",
+      "published": "2026-12-29T23:23:56+00:00"
+    },
+    {
+      "title": "Two New Anthropic Fingerprinting Software Found \u2013 Sift and Glistening Summit",
+      "url": "https://www.reddit.com/r/ClaudeCode/comments/1ywsrey/two_new_anthropic_fingerprinting_software_found/",
+      "source": "Hacker News (44 pts)",
+      "published": "2026-12-29T22:54:00+00:00"
+    },
+    {
+      "title": "Meta\u2019s AI chief called humans \u2018stupid\u2019 and predicted a post-AI society where humans don\u2019t work",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+      "source": "The Verge AI",
+      "published": "2026-12-29T17:44:41-05:00"
+    },
+    {
+      "title": "Anthropic Uses Scientists' Research While Blocking Their Work",
+      "url": "https://www.chosun.com/english/industry-en/2026/12/29/O5YGP2OLTZADJDC7QMEZRZ7ZBM/",
+      "source": "Hacker News (38 pts)",
+      "published": "2026-12-29T22:40:36+00:00"
+    },
+    {
+      "title": "b13808",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13808",
+      "source": "GitHub: llama.cpp",
+      "published": "2026-12-29T22:40:18+00:00"
+    },
+    {
+      "title": "b13807",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13807",
+      "source": "GitHub: llama.cpp",
+      "published": "2026-12-29T22:04:40+00:00"
+    },
+    {
+      "title": "NVIDIA open weight model Nemotron 4 reported to beat Claude Fable 5.2",
+      "url": "https://twitter.com/QadmiriOmar/status/2137953039151755546",
+      "source": "Hacker News (26 pts)",
+      "published": "2026-12-29T21:48:17+00:00"
+    },
+    {
+      "title": "b13806",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13806",
+      "source": "GitHub: llama.cpp",
+      "published": "2026-12-29T21:36:46+00:00"
+    },
+    {
+      "title": "How Claude Code's compaction changed and what it means for your context",
+      "url": "https://www.dbreunig.com/2026/12/29/can-you-master-a-tool-you-can-t-understand.html",
+      "source": "Hacker News (21 pts)",
+      "published": "2026-12-29T21:22:36+00:00"
+    },
+    {
+      "title": "Google Is Banning Gmail API Scripts with Claude Code and Codex",
+      "url": "https://developers.google.com/workspace/guides/quota-usage-tiers",
+      "source": "Hacker News (16 pts)",
+      "published": "2026-12-29T20:59:12+00:00"
+    },
+    {
+      "title": "Trust in Claude Is Eroding",
+      "url": "https://daringfireball.net/linked/2026/12/29/trust-in-claude-is-eroding",
+      "source": "Hacker News (100 pts)",
+      "published": "2026-12-29T20:46:58+00:00"
+    },
+    {
+      "title": "Datasette video advent calendar retrospective",
+      "url": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/",
+      "source": "Simon Willison",
+      "published": "2026-12-29T20:24:35+00:00"
+    },
+    {
+      "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+      "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+      "source": "TechCrunch AI",
+      "published": "2026-12-29T20:15:00+00:00"
+    },
+    {
+      "title": "b13805",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13805",
+      "source": "GitHub: llama.cpp",
+      "published": "2026-12-29T17:00:04+00:00"
+    },
+    {
+      "title": "Reuse Layer: What compounds when AI engineers leave the room",
+      "url": "https://aws.amazon.com/blogs/machine-learning/reuse-layer-what-compounds-when-ai-engineers-leave-the-room/",
+      "source": "AWS Machine Learning",
+      "published": "2026-12-29T16:52:04+00:00"
+    },
+    {
+      "title": "No human, no browser, no problem: governed model access with Amazon Bedrock AgentCore",
+      "url": "https://aws.amazon.com/blogs/machine-learning/no-human-no-browser-no-problem-governed-model-access-with-amazon-bedrock-agentcore/",
+      "source": "AWS Machine Learning",
+      "published": "2026-12-29T16:50:05+00:00"
+    },
+    {
+      "title": "b13804",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13804",
+      "source": "GitHub: llama.cpp",
+      "published": "2026-12-29T16:38:57+00:00"
+    },
+    {
+      "title": "Nvidia\u2019s biggest startup bets since 2023, from AI labs to robots",
+      "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+      "source": "TechCrunch AI",
+      "published": "2026-12-29T16:05:00+00:00"
+    },
+    {
+      "title": "b13802",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13802",
+      "source": "GitHub: llama.cpp",
+      "published": "2026-12-29T15:59:24+00:00"
+    },
+    {
+      "title": "AI will get cheaper to use, and pricier to build, in 2027",
+      "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+      "source": "TechCrunch AI",
+      "published": "2026-12-29T15:45:00+00:00"
+    },
+    {
+      "title": "60 of our biggest announcements in 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+      "source": "Google AI",
+      "published": "2026-12-29T15:00:00+00:00"
+    },
+    {
+      "title": "The latest AI news we announced in December 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+      "source": "Google AI",
+      "published": "2026-12-29T15:00:00+00:00"
+    },
+    {
+      "title": "PlayStation has been training AI on your personal data for months",
+      "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+      "source": "The Verge AI",
+      "published": "2026-12-29T08:57:14-05:00"
+    },
+    {
+      "title": "Claude\u2019s office suite is a logical step toward workplace slopification",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+      "source": "The Verge AI",
+      "published": "2026-12-29T08:00:00-05:00"
+    },
+    {
+      "title": "A guide to Congress\u2019 big plans for Big Tech",
+      "url": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
+      "source": "The Verge AI",
+      "published": "2026-12-29T08:00:00-05:00"
+    }
+  ]
+}
