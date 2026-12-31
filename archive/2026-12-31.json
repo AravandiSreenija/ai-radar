@@ -1,0 +1,415 @@
+{
+  "date": "2026-12-31",
+  "label": "Thursday, 31 December 2026",
+  "note": "Fallback ranking (AI curation failed). Window: last 24h.",
+  "sources_ok": 32,
+  "sources_failed": [
+    "Microsoft AI",
+    "VentureBeat AI",
+    "Reddit r/LocalLLaMA",
+    "Reddit r/MachineLearning",
+    "Web search"
+  ],
+  "items": [
+    {
+      "source": "GitHub: llama.cpp",
+      "title": "b13853",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13853",
+      "published": "2026-12-31T09:27:27+00:00",
+      "snippet": "[FIX CI] CUDA: avoid F16 overflow of the flash attention accumulators\u2026",
+      "category": "News",
+      "summary": "[FIX CI] CUDA: avoid F16 overflow of the flash attention accumulators\u2026",
+      "why_it_matters": "",
+      "score": 3
+    },
+    {
+      "source": "Hacker News (16 pts)",
+      "title": "Claude Sift Beacon Evidence",
+      "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+      "published": "2026-12-31T08:50:46+00:00",
+      "snippet": "",
+      "category": "News",
+      "summary": "",
+      "why_it_matters": "",
+      "score": 3
+    },
+    {
+      "source": "GitHub: llama.cpp",
+      "title": "b13852",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13852",
+      "published": "2026-12-31T07:00:21+00:00",
+      "snippet": "openvino: resolve view inputs in SSM_CONV ( #36373 ) SSM_CONV now handles inputs that are views Assisted-by: Antigravity Co-authored-by: Mostafa Faheem mostafaaafaheem@gmail.com Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/89273361 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubun",
+      "category": "News",
+      "summary": "openvino: resolve view inputs in SSM_CONV ( #36373 ) SSM_CONV now handles inputs that are views Assisted-by: Antigravity Co-authored-by: Mostafa Faheem mostafaaafaheem@gmail.com Website: https://llama.app Attestations...",
+      "why_it_matters": "",
+      "score": 3
+    },
+    {
+      "source": "Hacker News (17 pts)",
+      "title": "Claude Shipped a Second Fingerprinter",
+      "url": "https://twitter.com/omeragoldberg/status/2138060760173490359",
+      "published": "2026-12-31T06:25:05+00:00",
+      "snippet": "",
+      "category": "News",
+      "summary": "",
+      "why_it_matters": "",
+      "score": 3
+    },
+    {
+      "source": "arXiv cs.AI",
+      "title": "Benchmarks, Skills and Workflows: Agentic AI for Materials Simulations",
+      "url": "https://arxiv.org/abs/2612.47202",
+      "published": "2026-12-31T00:00:00-05:00",
+      "snippet": "arXiv:2612.47202v1 Announce Type: new Abstract: Artificial intelligence (AI) agents can now autonomously perform tasks of varying complexity, from advanced software engineering tasks to frontier mathematical problems. We assess the capabilities needed in computational condensed-matter physics and materials science, with the goal of predicting material properties from first principles and ultimatel",
+      "category": "News",
+      "summary": "arXiv:2612.47202v1 Announce Type: new Abstract: Artificial intelligence (AI) agents can now autonomously perform tasks of varying complexity, from advanced software engineering tasks to frontier mathematical problems. We assess the...",
+      "why_it_matters": "",
+      "score": 3
+    },
+    {
+      "source": "arXiv cs.AI",
+      "title": "Contextual Probability from Semantic Minimality: Exact Information Costs in Decision Making",
+      "url": "https://arxiv.org/abs/2612.47203",
+      "published": "2026-12-31T00:00:00-05:00",
+      "snippet": "arXiv:2612.47203v1 Announce Type: new Abstract: How does the requirement of semantic minimality constrain the probabilistic representation of decision systems? We investigate this question using a shared-resource decision model in which different preparation procedures can have identical operational meaning. By combining the relative-score structure of the tug-of-war (TOW) principle for efficient ",
+      "category": "News",
+      "summary": "arXiv:2612.47203v1 Announce Type: new Abstract: How does the requirement of semantic minimality constrain the probabilistic representation of decision systems? We investigate this question using a shared-resource decision model in which...",
+      "why_it_matters": "",
+      "score": 3
+    },
+    {
+      "source": "arXiv cs.CL",
+      "title": "Dory2.0 4B: A Looped Language Model That Teaches Itself",
+      "url": "https://arxiv.org/abs/2612.47240",
+      "published": "2026-12-31T00:00:00-05:00",
+      "snippet": "arXiv:2612.47240v1 Announce Type: new Abstract: We present Dory2.0, a 4B-parameter looped language model whose accuracy improves with the number of loops per token. Dory2.0 is a hybrid model that combines Gated DeltaProduct and attention layers and applies a shared recurrent block one to four times, allowing a single checkpoint to serve multiple inference compute budgets without adding parameters.",
+      "category": "News",
+      "summary": "arXiv:2612.47240v1 Announce Type: new Abstract: We present Dory2.0, a 4B-parameter looped language model whose accuracy improves with the number of loops per token. Dory2.0 is a hybrid model that combines Gated DeltaProduct and attention...",
+      "why_it_matters": "",
+      "score": 3
+    },
+    {
+      "source": "arXiv cs.CL",
+      "title": "Updated Facts Answer the Wrong Questions: Knowledge Editing Across Text and Speech",
+      "url": "https://arxiv.org/abs/2612.47343",
+      "published": "2026-12-31T00:00:00-05:00",
+      "snippet": "arXiv:2612.47343v1 Announce Type: new Abstract: Speech language models process factual queries across both typed and spoken inputs, yet how weight-based knowledge updates transfer and interfere across modalities remains insufficiently understood. Rather than treating cross-modal updating as a monolithic accuracy or locality problem, we decompose post-update behavior along two axes: whether updated",
+      "category": "News",
+      "summary": "arXiv:2612.47343v1 Announce Type: new Abstract: Speech language models process factual queries across both typed and spoken inputs, yet how weight-based knowledge updates transfer and interfere across modalities remains insufficiently...",
+      "why_it_matters": "",
+      "score": 3
+    },
+    {
+      "source": "Gemini CLI releases",
+      "title": "Release v0.76.0-nightly.20261230.g4b0312ccb",
+      "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.76.0-nightly.20261230.g4b0312ccb",
+      "published": "2026-12-31T00:15:33+00:00",
+      "snippet": "What's Changed fix(cli): synchronize initial IDE trust before evaluating workspace trust by @tadipavan in #30890 fix(core): harden local subagent execution and improve failure feedback by @diegogodinezr in #30851 fix(sandbox): apply folder trust to project sandbox files and adjust launch defaults by @luisfelipe-alt in #30917 fix(build): clear bundle/ before esbuild by @msuozzo in #30978 ci(workflo",
+      "category": "News",
+      "summary": "What's Changed fix(cli): synchronize initial IDE trust before evaluating workspace trust by @tadipavan in #30890 fix(core): harden local subagent execution and improve failure feedback by @diegogodinezr in #30851 fix(sandbox): apply folder...",
+      "why_it_matters": "",
+      "score": 3
+    },
+    {
+      "source": "AWS Machine Learning",
+      "title": "Amazon SageMaker Optimized Generative AI inference recommendations are now available on your Amazon SageMaker HyperPod clusters",
+      "url": "https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-optimized-generative-ai-inference-recommendations-are-now-available-on-your-amazon-sagemaker-hyperpod-clusters/",
+      "published": "2026-12-30T23:30:18+00:00",
+      "snippet": "Amazon SageMaker AI inference recommendations now run on your Amazon SageMaker HyperPod clusters. A recommendation job benchmarks candidate serving configurations on a node it adds to your cluster, against your own traffic, and returns a ranked, deployment-ready Kubernetes manifest for each one.",
+      "category": "News",
+      "summary": "Amazon SageMaker AI inference recommendations now run on your Amazon SageMaker HyperPod clusters. A recommendation job benchmarks candidate serving configurations on a node it adds to your cluster, against your own traffic, and returns a...",
+      "why_it_matters": "",
+      "score": 3
+    }
+  ],
+  "more": [
+    {
+      "title": "b13851",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13851",
+      "source": "GitHub: llama.cpp",
+      "published": "2026-12-31T06:44:33+00:00"
+    },
+    {
+      "title": "b13850",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13850",
+      "source": "GitHub: llama.cpp",
+      "published": "2026-12-31T06:24:44+00:00"
+    },
+    {
+      "title": "Anthropic Claude Desktop Privacy Class Action",
+      "url": "https://www.hallattorneys.com/anthropic",
+      "source": "Hacker News (20 pts)",
+      "published": "2026-12-31T06:05:19+00:00"
+    },
+    {
+      "title": "Anthropic Claude Desktop Privacy Class Action Complaint",
+      "url": "https://www.hallattorneys.com/dockets/anthropic",
+      "source": "Hacker News (182 pts)",
+      "published": "2026-12-31T05:56:02+00:00"
+    },
+    {
+      "title": "Executable guideline graphs improve large language model decision making in acute myeloid leukaemia",
+      "url": "https://arxiv.org/abs/2612.47207",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-31T00:00:00-05:00"
+    },
+    {
+      "title": "Machine Studying",
+      "url": "https://arxiv.org/abs/2612.47254",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-31T00:00:00-05:00"
+    },
+    {
+      "title": "Looped-RSI: When the Consolidated Whole is Greater Than The Sum of Its parts",
+      "url": "https://arxiv.org/abs/2612.47265",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-31T00:00:00-05:00"
+    },
+    {
+      "title": "Semantic-Agent: A Framework for Ontology Engineering with LLM-based Agents",
+      "url": "https://arxiv.org/abs/2612.47277",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-31T00:00:00-05:00"
+    },
+    {
+      "title": "CausalMix: Benchmarking Hybrid Causal Discovery with Language Models",
+      "url": "https://arxiv.org/abs/2612.47348",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-31T00:00:00-05:00"
+    },
+    {
+      "title": "QuRepair: Diagnosis-Guided LLM Repair for Multi-Framework Quantum Software",
+      "url": "https://arxiv.org/abs/2612.47351",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-31T00:00:00-05:00"
+    },
+    {
+      "title": "Attention Residuals Work Better with Whole Transformer Blocks",
+      "url": "https://arxiv.org/abs/2612.47402",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-31T00:00:00-05:00"
+    },
+    {
+      "title": "Unveil: Detecting Disguised Refusal Removal in Language Models",
+      "url": "https://arxiv.org/abs/2612.47488",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-31T00:00:00-05:00"
+    },
+    {
+      "title": "An engine that derives its own scientific questions",
+      "url": "https://arxiv.org/abs/2612.47516",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-31T00:00:00-05:00"
+    },
+    {
+      "title": "TraceVista: Understanding Agent Trajectories through Hierarchical Cognitive Compression",
+      "url": "https://arxiv.org/abs/2612.47526",
+      "source": "arXiv cs.AI",
+      "published": "2026-12-31T00:00:00-05:00"
+    },
+    {
+      "title": "Causal Mask in One Neuron",
+      "url": "https://arxiv.org/abs/2612.47381",
+      "source": "arXiv cs.CL",
+      "published": "2026-12-31T00:00:00-05:00"
+    },
+    {
+      "title": "Neither Prefixes nor Expansions: Learning and Mixing Sparse Representations of Text Embeddings",
+      "url": "https://arxiv.org/abs/2612.47407",
+      "source": "arXiv cs.CL",
+      "published": "2026-12-31T00:00:00-05:00"
+    },
+    {
+      "title": "Answer Every Label at Once: One-Pass Multi-Label Classification with a Pre-Filled Answer Sheet",
+      "url": "https://arxiv.org/abs/2612.47496",
+      "source": "arXiv cs.CL",
+      "published": "2026-12-31T00:00:00-05:00"
+    },
+    {
+      "title": "xSleep-RAG: Retrieval-Augmented Generation for Explainable Sleep Foundation Models",
+      "url": "https://arxiv.org/abs/2612.47513",
+      "source": "arXiv cs.CL",
+      "published": "2026-12-31T00:00:00-05:00"
+    },
+    {
+      "title": "CanonSpan: Diagnosing Silent Span Failures under Unicode Equivalence",
+      "url": "https://arxiv.org/abs/2612.47637",
+      "source": "arXiv cs.CL",
+      "published": "2026-12-31T00:00:00-05:00"
+    },
+    {
+      "title": "Revisiting Cross-Lingual Alignment in the Era of Multilingual LLM Embeddings",
+      "url": "https://arxiv.org/abs/2612.47643",
+      "source": "arXiv cs.CL",
+      "published": "2026-12-31T00:00:00-05:00"
+    },
+    {
+      "title": "Impossible Requests: Eliciting Library Hallucinations in Python Code",
+      "url": "https://arxiv.org/abs/2612.47694",
+      "source": "arXiv cs.CL",
+      "published": "2026-12-31T00:00:00-05:00"
+    },
+    {
+      "title": "Pre-generation Readout of Retrieved Answer Content in Decoder-Only Language Models",
+      "url": "https://arxiv.org/abs/2612.47696",
+      "source": "arXiv cs.CL",
+      "published": "2026-12-31T00:00:00-05:00"
+    },
+    {
+      "title": "Where Multilingual Rule Portability Fractures: Which Directives Survive Translation and Which Stop Binding?",
+      "url": "https://arxiv.org/abs/2612.47707",
+      "source": "arXiv cs.CL",
+      "published": "2026-12-31T00:00:00-05:00"
+    },
+    {
+      "title": "Quantisation Preserves Accuracy, Not Resistance to Pressure: A Four-Check Audit of Quantised Language Models",
+      "url": "https://arxiv.org/abs/2612.47715",
+      "source": "arXiv cs.CL",
+      "published": "2026-12-31T00:00:00-05:00"
+    },
+    {
+      "title": "b13849",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13849",
+      "source": "GitHub: llama.cpp",
+      "published": "2026-12-31T04:49:57+00:00"
+    },
+    {
+      "title": "Claude sending plain-text chat titles to Sift Science",
+      "url": "https://twitter.com/DavidRBellamy/status/2138458339247833340",
+      "source": "Hacker News (28 pts)",
+      "published": "2026-12-31T04:22:46+00:00"
+    },
+    {
+      "title": "Request Your Claude Data",
+      "url": "https://declauding.org/",
+      "source": "Hacker News (260 pts)",
+      "published": "2026-12-31T04:22:03+00:00"
+    },
+    {
+      "title": "b13848",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13848",
+      "source": "GitHub: llama.cpp",
+      "published": "2026-12-31T04:17:23+00:00"
+    },
+    {
+      "title": "b13847",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13847",
+      "source": "GitHub: llama.cpp",
+      "published": "2026-12-31T03:59:45+00:00"
+    },
+    {
+      "title": "b13846",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13846",
+      "source": "GitHub: llama.cpp",
+      "published": "2026-12-31T03:43:37+00:00"
+    },
+    {
+      "title": "b13845",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13845",
+      "source": "GitHub: llama.cpp",
+      "published": "2026-12-31T03:29:26+00:00"
+    },
+    {
+      "title": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
+      "url": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/",
+      "source": "Hacker News (515 pts)",
+      "published": "2026-12-31T01:14:32+00:00"
+    },
+    {
+      "title": "b13844",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13844",
+      "source": "GitHub: llama.cpp",
+      "published": "2026-12-31T00:18:19+00:00"
+    },
+    {
+      "title": "Developers are leaving the Anthropic ecosystem in droves",
+      "url": "https://coryalthoff.com/essays/developers-are-leaving-the-anthropic-ecosystem-in-droves",
+      "source": "Hacker News (23 pts)",
+      "published": "2026-12-30T23:51:46+00:00"
+    },
+    {
+      "title": "v3.77.0",
+      "url": "https://github.com/openai/openai-python/releases/tag/v3.77.0",
+      "source": "OpenAI Python SDK",
+      "published": "2026-12-30T20:52:45+00:00"
+    },
+    {
+      "title": "Show HN: I indexed 200k UI components so Claude stops building its own",
+      "url": "https://github.com/mishafyi/OpenDesign-MCP",
+      "source": "Hacker News (18 pts)",
+      "published": "2026-12-30T20:18:17+00:00"
+    },
+    {
+      "title": "AI is going to kill us all",
+      "url": "https://news.ycombinator.com/item?id=51123267",
+      "source": "Hacker News (21 pts)",
+      "published": "2026-12-30T19:44:03+00:00"
+    },
+    {
+      "title": "How Senpex built a logistics MCP server on Amazon Bedrock AgentCore",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-senpex-built-a-logistics-mcp-server-on-amazon-bedrock-agentcore/",
+      "source": "AWS Machine Learning",
+      "published": "2026-12-30T19:26:23+00:00"
+    },
+    {
+      "title": "Claude 5.6 now bans genealogical research?",
+      "url": "https://imgur.com/a/3YQon9a",
+      "source": "Hacker News (122 pts)",
+      "published": "2026-12-30T19:13:52+00:00"
+    },
+    {
+      "title": "The 'No Claude' license hit 25,000 GitHub stars in 10 days, updated",
+      "url": "https://thenewstack.io/no-claude-license-mitnc/",
+      "source": "Hacker News (42 pts)",
+      "published": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "title": "Dropbox transforms product launch process with AWS Quick",
+      "url": "https://aws.amazon.com/blogs/machine-learning/dropbox-transforms-product-launch-process-with-aws-quick/",
+      "source": "AWS Machine Learning",
+      "published": "2026-12-30T16:32:47+00:00"
+    },
+    {
+      "title": "From first sign-in to working app: AWS Quick User Group \u2013 Bengaluru",
+      "url": "https://aws.amazon.com/blogs/machine-learning/from-first-sign-in-to-working-app-aws-quick-user-group-bengaluru/",
+      "source": "AWS Machine Learning",
+      "published": "2026-12-30T16:30:52+00:00"
+    },
+    {
+      "title": "How to get the AI pop-ups in your Google Docs to go away",
+      "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+      "source": "TechCrunch AI",
+      "published": "2026-12-30T15:27:00+00:00"
+    },
+    {
+      "title": "Google\u2019s Gemini AI code breach is being investigated by the FBI",
+      "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+      "source": "The Verge AI",
+      "published": "2026-12-30T09:28:47-05:00"
+    },
+    {
+      "title": "Nvidia funded an explosion of AI companies \u2014 now it might leave them hanging",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+      "source": "The Verge AI",
+      "published": "2026-12-30T08:00:00-05:00"
+    },
+    {
+      "title": "Quoting Helen Toner",
+      "url": "https://simonwillison.net/2026/Dec/30/helen-toner/",
+      "source": "Simon Willison",
+      "published": "2026-12-30T12:44:22+00:00"
+    },
+    {
+      "title": "The year AI hacked it all",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
+      "source": "The Verge AI",
+      "published": "2026-12-30T07:00:00-05:00"
+    },
+    {
+      "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
+      "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+      "source": "The Verge AI",
+      "published": "2026-12-30T06:00:48-05:00"
+    }
+  ]
+}
