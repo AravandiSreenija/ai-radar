@@ -1,0 +1,397 @@
+{
+  "date": "2027-01-01",
+  "label": "Friday, 01 January 2027",
+  "note": "Fallback ranking (AI curation failed). Window: last 24h.",
+  "sources_ok": 32,
+  "sources_failed": [
+    "Microsoft AI",
+    "VentureBeat AI",
+    "Reddit r/LocalLLaMA",
+    "Reddit r/MachineLearning",
+    "Web search"
+  ],
+  "items": [
+    {
+      "source": "Hacker News (249 pts)",
+      "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
+      "url": "https://github.com/openai/codex/issues/71902",
+      "published": "2027-01-01T07:21:10+00:00",
+      "snippet": "",
+      "category": "News",
+      "summary": "",
+      "why_it_matters": "",
+      "score": 3
+    },
+    {
+      "source": "Hacker News (23 pts)",
+      "title": "Anthropic Says It Sent 2 Years of User Data to Outside Firm",
+      "url": "https://www.businessinsider.com/anthropic-collected-sent-user-data-to-vendor-for-2-years-2026-12",
+      "published": "2027-01-01T06:52:09+00:00",
+      "snippet": "",
+      "category": "News",
+      "summary": "",
+      "why_it_matters": "",
+      "score": 3
+    },
+    {
+      "source": "arXiv cs.AI",
+      "title": "SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference",
+      "url": "https://arxiv.org/abs/2612.49216",
+      "published": "2027-01-01T00:00:00-05:00",
+      "snippet": "arXiv:2612.49216v1 Announce Type: new Abstract: Small language models (SLMs) have emerged as a promising solution for privacy-preserving, low-latency artificial intelligence on edge devices. However, SLM inference remains constrained by memory footprint and data-movement overhead, with the vocabulary-dependent language modeling head (LM-head) constituting a substantial bottleneck. Existing vocabul",
+      "category": "News",
+      "summary": "arXiv:2612.49216v1 Announce Type: new Abstract: Small language models (SLMs) have emerged as a promising solution for privacy-preserving, low-latency artificial intelligence on edge devices. However, SLM inference remains constrained by...",
+      "why_it_matters": "",
+      "score": 3
+    },
+    {
+      "source": "arXiv cs.AI",
+      "title": "An Agent-Native Compliance Database: Verifiable Records, Erasure and Oversight for AI Agents under the EU AI Act, DORA and GDPR",
+      "url": "https://arxiv.org/abs/2612.49247",
+      "published": "2027-01-01T00:00:00-05:00",
+      "snippet": "arXiv:2612.49247v1 Announce Type: new Abstract: Organisations that run AI agents in regulated work must keep automatic records of what the agents did (EU AI Act Art. 12), protect them against tampering and deletion (DORA), erase personal data on request (GDPR Art. 17), keep people in control of the agents (AI Act Art. 14), and report incidents on fixed clocks. This paper evaluates every core featu",
+      "category": "News",
+      "summary": "arXiv:2612.49247v1 Announce Type: new Abstract: Organisations that run AI agents in regulated work must keep automatic records of what the agents did (EU AI Act Art. 12), protect them against tampering and deletion (DORA), erase personal...",
+      "why_it_matters": "",
+      "score": 3
+    },
+    {
+      "source": "arXiv cs.CL",
+      "title": "Do Structured Rationale Prompts Improve Probability Estimates? A Retrospective Metaculus Study",
+      "url": "https://arxiv.org/abs/2612.49225",
+      "published": "2027-01-01T00:00:00-05:00",
+      "snippet": "arXiv:2612.49225v1 Announce Type: new Abstract: We test whether asking language models to structure their explanations improves the probabilities they report for binary events. We hold news evidence fixed across prompts on 1,580 resolved Metaculus questions. Some articles describe completed events, making this a retrospective evaluation. When three models report event probabilities directly on a s",
+      "category": "News",
+      "summary": "arXiv:2612.49225v1 Announce Type: new Abstract: We test whether asking language models to structure their explanations improves the probabilities they report for binary events. We hold news evidence fixed across prompts on 1,580 resolved...",
+      "why_it_matters": "",
+      "score": 3
+    },
+    {
+      "source": "arXiv cs.CL",
+      "title": "TokenDSP: Training-Free Prompt Compression via Spectral Residual and Information-Theoretic Analysis of Token Embeddings",
+      "url": "https://arxiv.org/abs/2612.49230",
+      "published": "2027-01-01T00:00:00-05:00",
+      "snippet": "arXiv:2612.49230v1 Announce Type: new Abstract: Reducing the number of input tokens a large language model must process is necessary to control inference cost and latency. Leading selective compressors such as LLMLingua-2 rely on a supervised token classifier that costs hundreds of milliseconds and several gigabytes of resident memory at every compression call. We propose TokenDSP, a training-free",
+      "category": "News",
+      "summary": "arXiv:2612.49230v1 Announce Type: new Abstract: Reducing the number of input tokens a large language model must process is necessary to control inference cost and latency. Leading selective compressors such as LLMLingua-2 rely on a...",
+      "why_it_matters": "",
+      "score": 3
+    },
+    {
+      "source": "GitHub: llama.cpp",
+      "title": "b13880",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13880",
+      "published": "2027-01-01T04:22:57+00:00",
+      "snippet": "opencl: bug fix for Adreno A6x, write the q4_0 noshuffle GEMM output through the parent buffer ( #36357 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/89661208 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s3",
+      "category": "News",
+      "summary": "opencl: bug fix for Adreno A6x, write the q4_0 noshuffle GEMM output through the parent buffer ( #36357 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/89661208 macOS/iOS: macOS Apple Silicon...",
+      "why_it_matters": "",
+      "score": 3
+    },
+    {
+      "source": "GitHub: llama.cpp",
+      "title": "b13879",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13879",
+      "published": "2027-01-01T03:16:01+00:00",
+      "snippet": "llama : graph arenas per topology, with schedulers that share the compute buffers ( #31156 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/89646699 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubu",
+      "category": "News",
+      "summary": "llama : graph arenas per topology, with schedulers that share the compute buffers ( #31156 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/89646699 macOS/iOS: macOS Apple Silicon (arm64) macOS...",
+      "why_it_matters": "",
+      "score": 3
+    },
+    {
+      "source": "Gemini CLI releases",
+      "title": "Release v0.76.0-nightly.20270101.g4b0312ccb",
+      "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.76.0-nightly.20270101.g4b0312ccb",
+      "published": "2027-01-01T01:59:53+00:00",
+      "snippet": "Full Changelog : v0.76.0-nightly.20261230.g4b0312ccb...v0.76.0-nightly.20270101.g4b0312ccb",
+      "category": "News",
+      "summary": "Full Changelog : v0.76.0-nightly.20261230.g4b0312ccb...v0.76.0-nightly.20270101.g4b0312ccb",
+      "why_it_matters": "",
+      "score": 3
+    },
+    {
+      "source": "Simon Willison",
+      "title": "Quoting Ben Collins",
+      "url": "https://simonwillison.net/2027/Jan/1/ben-collins/",
+      "published": "2027-01-01T01:39:12+00:00",
+      "snippet": "The best New Years Resolution I ever had was the year when I vowed if an article, song, joke, painting, TV show, movie, or anything moved me in some new or real way, I'd make a real effort to reach out to that person and let them know it made my life better. Many responded. It always made their day. A lot of people assume people making stuff are constantly getting drowned in compliments. It's actu",
+      "category": "News",
+      "summary": "The best New Years Resolution I ever had was the year when I vowed if an article, song, joke, painting, TV show, movie, or anything moved me in some new or real way, I'd make a real effort to reach out to that person and let them know it...",
+      "why_it_matters": "",
+      "score": 3
+    }
+  ],
+  "more": [
+    {
+      "title": "Show HN: PhotoBomb3D \u2013 Print any image and fold it into a 3D cube",
+      "url": "https://henrygetz.github.io/PhotoBomb3D/",
+      "source": "Hacker News (32 pts)",
+      "published": "2027-01-01T06:00:27+00:00"
+    },
+    {
+      "title": "Gemini Neon Nerfed",
+      "url": "https://www.nerfcheck.com",
+      "source": "Hacker News (24 pts)",
+      "published": "2027-01-01T05:53:23+00:00"
+    },
+    {
+      "title": "Akili: Recognition of Prior Exposure Under Bounded Language Model Memory",
+      "url": "https://arxiv.org/abs/2612.49257",
+      "source": "arXiv cs.AI",
+      "published": "2027-01-01T00:00:00-05:00"
+    },
+    {
+      "title": "Model-dependent effects of scientific investigation protocols on large language model agents evaluating fungal electrical patterns",
+      "url": "https://arxiv.org/abs/2612.49295",
+      "source": "arXiv cs.AI",
+      "published": "2027-01-01T00:00:00-05:00"
+    },
+    {
+      "title": "On the reliability of introspective self-reports in language models",
+      "url": "https://arxiv.org/abs/2612.49305",
+      "source": "arXiv cs.AI",
+      "published": "2027-01-01T00:00:00-05:00"
+    },
+    {
+      "title": "Artifact-Driven Metadata Schema Development: A Human-in-the-Loop Methodology with Multimodal LLMs",
+      "url": "https://arxiv.org/abs/2612.49306",
+      "source": "arXiv cs.AI",
+      "published": "2027-01-01T00:00:00-05:00"
+    },
+    {
+      "title": "Rigorous Knowledge and Efficient Queries for Trustworthy AI, Proceedings of the 5th Workshop on Logic and Practice of Programming (LPOP)",
+      "url": "https://arxiv.org/abs/2612.49312",
+      "source": "arXiv cs.AI",
+      "published": "2027-01-01T00:00:00-05:00"
+    },
+    {
+      "title": "Assayer: Aggressive Compilation, Conservative Release for Tool-Using LLM Agents on Edge Devices",
+      "url": "https://arxiv.org/abs/2612.49335",
+      "source": "arXiv cs.AI",
+      "published": "2027-01-01T00:00:00-05:00"
+    },
+    {
+      "title": "Does a Benchmark Auditor Beat Flagging Everything? Pricing Defects in Evaluation Environments by Expected Loss",
+      "url": "https://arxiv.org/abs/2612.49351",
+      "source": "arXiv cs.AI",
+      "published": "2027-01-01T00:00:00-05:00"
+    },
+    {
+      "title": "Discovering Covert Group-Conditional Behavior in LLMs",
+      "url": "https://arxiv.org/abs/2612.49353",
+      "source": "arXiv cs.AI",
+      "published": "2027-01-01T00:00:00-05:00"
+    },
+    {
+      "title": "Bridging Theory and Practice through LLM-Driven Knowledge Graph Construction",
+      "url": "https://arxiv.org/abs/2612.49363",
+      "source": "arXiv cs.AI",
+      "published": "2027-01-01T00:00:00-05:00"
+    },
+    {
+      "title": "Imitating Human Mouse Movement with Diffusion Models, Action Chunking and Noise Control",
+      "url": "https://arxiv.org/abs/2612.49391",
+      "source": "arXiv cs.AI",
+      "published": "2027-01-01T00:00:00-05:00"
+    },
+    {
+      "title": "How Questions Shape the Formation and Use of Inferences in Large Language Models",
+      "url": "https://arxiv.org/abs/2612.49349",
+      "source": "arXiv cs.CL",
+      "published": "2027-01-01T00:00:00-05:00"
+    },
+    {
+      "title": "Derail, Then Repair: How a Chat Template Inflates Reported RL Gains in Math Language Models",
+      "url": "https://arxiv.org/abs/2612.49352",
+      "source": "arXiv cs.CL",
+      "published": "2027-01-01T00:00:00-05:00"
+    },
+    {
+      "title": "Reducing Answer Changes Caused by Irrelevant Patient Demographics in Clinical Language Models with MedParity",
+      "url": "https://arxiv.org/abs/2612.49387",
+      "source": "arXiv cs.CL",
+      "published": "2027-01-01T00:00:00-05:00"
+    },
+    {
+      "title": "How Language Models Reconcile Grammatical Diversity with Shared Human Meaning",
+      "url": "https://arxiv.org/abs/2612.49388",
+      "source": "arXiv cs.CL",
+      "published": "2027-01-01T00:00:00-05:00"
+    },
+    {
+      "title": "Keeping Weak Signals in View: A Network-Based Approach to Text Mining for Foresight in Space Research",
+      "url": "https://arxiv.org/abs/2612.49400",
+      "source": "arXiv cs.CL",
+      "published": "2027-01-01T00:00:00-05:00"
+    },
+    {
+      "title": "Serbian Parliament 2013-2022: 2,150.7 Hours of Speech with the Time of Every Word and Every Letter",
+      "url": "https://arxiv.org/abs/2612.49429",
+      "source": "arXiv cs.CL",
+      "published": "2027-01-01T00:00:00-05:00"
+    },
+    {
+      "title": "ReBPE: Iteratively Improving the Internal Structure of a Structured Tokeniser by Mining its Internal Structure",
+      "url": "https://arxiv.org/abs/2612.49453",
+      "source": "arXiv cs.CL",
+      "published": "2027-01-01T00:00:00-05:00"
+    },
+    {
+      "title": "Verified and Learned State Writing for Few-Step Flow-Map Language Models",
+      "url": "https://arxiv.org/abs/2612.49495",
+      "source": "arXiv cs.CL",
+      "published": "2027-01-01T00:00:00-05:00"
+    },
+    {
+      "title": "GeneScholar: an LLM-driven gene summarization tool for biomedical research",
+      "url": "https://arxiv.org/abs/2612.49539",
+      "source": "arXiv cs.CL",
+      "published": "2027-01-01T00:00:00-05:00"
+    },
+    {
+      "title": "Predicting Japanese Reading Behavior with 105 N-gram Models and Four Neural Language Models: Training Data, Perplexity, and Reading Stage",
+      "url": "https://arxiv.org/abs/2612.49560",
+      "source": "arXiv cs.CL",
+      "published": "2027-01-01T00:00:00-05:00"
+    },
+    {
+      "title": "b13877",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13877",
+      "source": "GitHub: llama.cpp",
+      "published": "2027-01-01T02:56:30+00:00"
+    },
+    {
+      "title": "Tell HN: Today I have some hope about programming",
+      "url": "https://news.ycombinator.com/item?id=51142125",
+      "source": "Hacker News (122 pts)",
+      "published": "2027-01-01T02:45:08+00:00"
+    },
+    {
+      "title": "Three low-cost models scored above Claude Opus 5.5 on 28 coding tasks",
+      "url": "https://pathguided.com/reports/workhorses",
+      "source": "Hacker News (63 pts)",
+      "published": "2027-01-01T02:27:19+00:00"
+    },
+    {
+      "title": "Anthropic CTO on recent privacy incidents: \"We didn't meet that bar\"",
+      "url": "https://twitter.com/anthropicai/status/2138823724597948788",
+      "source": "Hacker News (18 pts)",
+      "published": "2027-01-01T02:25:45+00:00"
+    },
+    {
+      "title": "Chat titles and location data erroneously shared with fraud prevention provider",
+      "url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
+      "source": "Hacker News (96 pts)",
+      "published": "2027-01-01T02:25:31+00:00"
+    },
+    {
+      "title": "From Requests to Programs: Agent-Aware Scheduling in vLLM-Router",
+      "url": "https://vllm.ai/blog/2026-12-28-vllm-router-agent-aware-scheduling",
+      "source": "Hacker News (16 pts)",
+      "published": "2027-01-01T01:24:45+00:00"
+    },
+    {
+      "title": "Ask HN: What explains Anthropic's recent string of unpopular decisions?",
+      "url": "https://news.ycombinator.com/item?id=51140488",
+      "source": "Hacker News (131 pts)",
+      "published": "2026-12-31T23:58:38+00:00"
+    },
+    {
+      "title": "unkernel",
+      "url": "https://simonwillison.net/2026/Dec/31/unkernel/",
+      "source": "Simon Willison",
+      "published": "2026-12-31T23:47:39+00:00"
+    },
+    {
+      "title": "Grok 5 and River-1-Base",
+      "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
+      "source": "Simon Willison",
+      "published": "2026-12-31T23:33:36+00:00"
+    },
+    {
+      "title": "v0.41.0-rc2: cmd/tui: delete whole characters from the selector filter (#21162)",
+      "url": "https://github.com/ollama/ollama/releases/tag/v0.41.0-rc2",
+      "source": "GitHub: ollama",
+      "published": "2026-12-31T23:15:50+00:00"
+    },
+    {
+      "title": "Tell HN: Opus 5.5 is aggressively checking licenses",
+      "url": "https://news.ycombinator.com/item?id=51139671",
+      "source": "Hacker News (604 pts)",
+      "published": "2026-12-31T22:33:02+00:00"
+    },
+    {
+      "title": "Claude Shannon: Scientific Aspects of Juggling (1993) [pdf]",
+      "url": "https://www.jonglage.net/theorie/notation/siteswap-avancee/refs/Claude%20Shannon%20-%20Scientific%20Aspects%20of%20Juggling.pdf",
+      "source": "Hacker News (57 pts)",
+      "published": "2026-12-31T22:05:00+00:00"
+    },
+    {
+      "title": "AI is coming up with math that even experts find strange",
+      "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+      "source": "TechCrunch AI",
+      "published": "2026-12-31T19:27:58+00:00"
+    },
+    {
+      "title": "b13876",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13876",
+      "source": "GitHub: llama.cpp",
+      "published": "2026-12-31T18:55:38+00:00"
+    },
+    {
+      "title": "b13875",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13875",
+      "source": "GitHub: llama.cpp",
+      "published": "2026-12-31T18:38:41+00:00"
+    },
+    {
+      "title": "The AI graveyard: a running list of projects and startups that didn\u2019t make it",
+      "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+      "source": "TechCrunch AI",
+      "published": "2026-12-31T18:30:00+00:00"
+    },
+    {
+      "title": "b13874",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13874",
+      "source": "GitHub: llama.cpp",
+      "published": "2026-12-31T18:19:35+00:00"
+    },
+    {
+      "title": "Reduce block storage costs with Amazon EBS Adaptive Volumes and AWS Transform",
+      "url": "https://aws.amazon.com/blogs/machine-learning/reduce-block-storage-costs-with-amazon-ebs-adaptive-volumes-and-aws-transform/",
+      "source": "AWS Machine Learning",
+      "published": "2026-12-31T17:56:15+00:00"
+    },
+    {
+      "title": "b13871",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13871",
+      "source": "GitHub: llama.cpp",
+      "published": "2026-12-31T17:45:49+00:00"
+    },
+    {
+      "title": "b13870",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13870",
+      "source": "GitHub: llama.cpp",
+      "published": "2026-12-31T17:20:51+00:00"
+    },
+    {
+      "title": "b13869",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13869",
+      "source": "GitHub: llama.cpp",
+      "published": "2026-12-31T16:49:15+00:00"
+    },
+    {
+      "title": "v1.3.0",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/v1.3.0",
+      "source": "GitHub: llama.cpp",
+      "published": "2026-12-31T14:33:25+00:00"
+    },
+    {
+      "title": "2026\u2019s biggest power play",
+      "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+      "source": "The Verge AI",
+      "published": "2026-12-31T07:00:00-05:00"
+    }
+  ]
+}
