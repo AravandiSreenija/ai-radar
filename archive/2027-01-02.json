@@ -1,0 +1,307 @@
+{
+  "date": "2027-01-02",
+  "label": "Saturday, 02 January 2027",
+  "note": "Fallback ranking (AI curation failed). Window: last 24h.",
+  "sources_ok": 32,
+  "sources_failed": [
+    "Microsoft AI",
+    "VentureBeat AI",
+    "Reddit r/LocalLLaMA",
+    "Reddit r/MachineLearning",
+    "Web search"
+  ],
+  "items": [
+    {
+      "source": "Simon Willison",
+      "title": "No more trivial problems",
+      "url": "https://simonwillison.net/2027/Jan/2/trivial/",
+      "published": "2027-01-02T09:01:52+00:00",
+      "snippet": "I used to joke that if a programmer said something was \"trivial\" it meant they knew how to build it, and \"non-trivial\" meant they did not know how to build it. Sadly that joke doesn't work so well any more, because imagination-class models make almost everything \"trivial\" by that definition. Tags: programming , coding-agents",
+      "category": "News",
+      "summary": "I used to joke that if a programmer said something was \"trivial\" it meant they knew how to build it, and \"non-trivial\" meant they did not know how to build it. Sadly that joke doesn't work so well any more, because imagination-class models...",
+      "why_it_matters": "",
+      "score": 3
+    },
+    {
+      "source": "GitHub: llama.cpp",
+      "title": "b13898: cuda : support non-contiguous I64 in ggml_cuda_cpy (#35454)",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13898",
+      "published": "2027-01-02T06:12:31+00:00",
+      "snippet": "cuda : support non-contiguous I64 in ggml_cuda_cpy vulkan : add 64-bit copy shaders (cpy_64 / contig_cpy_64) Co-authored-by: fokinfs fokinfs@student.bmstu.ru",
+      "category": "News",
+      "summary": "cuda : support non-contiguous I64 in ggml_cuda_cpy vulkan : add 64-bit copy shaders (cpy_64 / contig_cpy_64) Co-authored-by: fokinfs fokinfs@student.bmstu.ru",
+      "why_it_matters": "",
+      "score": 3
+    },
+    {
+      "source": "arXiv cs.AI",
+      "title": "SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference",
+      "url": "https://arxiv.org/abs/2612.49216",
+      "published": "2027-01-02T00:00:00-05:00",
+      "snippet": "arXiv:2612.49216v1 Announce Type: new Abstract: Small language models (SLMs) have emerged as a promising solution for privacy-preserving, low-latency artificial intelligence on edge devices. However, SLM inference remains constrained by memory footprint and data-movement overhead, with the vocabulary-dependent language modeling head (LM-head) constituting a substantial bottleneck. Existing vocabul",
+      "category": "News",
+      "summary": "arXiv:2612.49216v1 Announce Type: new Abstract: Small language models (SLMs) have emerged as a promising solution for privacy-preserving, low-latency artificial intelligence on edge devices. However, SLM inference remains constrained by...",
+      "why_it_matters": "",
+      "score": 3
+    },
+    {
+      "source": "arXiv cs.AI",
+      "title": "An Agent-Native Compliance Database: Verifiable Records, Erasure and Oversight for AI Agents under the EU AI Act, DORA and GDPR",
+      "url": "https://arxiv.org/abs/2612.49247",
+      "published": "2027-01-02T00:00:00-05:00",
+      "snippet": "arXiv:2612.49247v1 Announce Type: new Abstract: Organisations that run AI agents in regulated work must keep automatic records of what the agents did (EU AI Act Art. 12), protect them against tampering and deletion (DORA), erase personal data on request (GDPR Art. 17), keep people in control of the agents (AI Act Art. 14), and report incidents on fixed clocks. This paper evaluates every core featu",
+      "category": "News",
+      "summary": "arXiv:2612.49247v1 Announce Type: new Abstract: Organisations that run AI agents in regulated work must keep automatic records of what the agents did (EU AI Act Art. 12), protect them against tampering and deletion (DORA), erase personal...",
+      "why_it_matters": "",
+      "score": 3
+    },
+    {
+      "source": "Hacker News (21 pts)",
+      "title": "Anthropic shared chat titles and location data with Sift for 18 months",
+      "url": "https://www.engadget.com/2361715/anthropic-claude-user-data-unintentionally-sent-to-a-fraud-detection-vendor/",
+      "published": "2027-01-02T04:25:13+00:00",
+      "snippet": "",
+      "category": "News",
+      "summary": "",
+      "why_it_matters": "",
+      "score": 3
+    },
+    {
+      "source": "Hacker News (46 pts)",
+      "title": "Gemini 4 Neon is in a sustained nerf",
+      "url": "https://www.nerfcheck.com",
+      "published": "2027-01-02T01:39:18+00:00",
+      "snippet": "",
+      "category": "News",
+      "summary": "",
+      "why_it_matters": "",
+      "score": 3
+    },
+    {
+      "source": "Gemini CLI releases",
+      "title": "Release v0.76.0-nightly.20270102.g4b0312ccb",
+      "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.76.0-nightly.20270102.g4b0312ccb",
+      "published": "2027-01-02T01:34:34+00:00",
+      "snippet": "Full Changelog : v0.76.0-nightly.20270101.g4b0312ccb...v0.76.0-nightly.20270102.g4b0312ccb",
+      "category": "News",
+      "summary": "Full Changelog : v0.76.0-nightly.20270101.g4b0312ccb...v0.76.0-nightly.20270102.g4b0312ccb",
+      "why_it_matters": "",
+      "score": 3
+    },
+    {
+      "source": "GitHub: llama.cpp",
+      "title": "b13897",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13897",
+      "published": "2027-01-01T22:43:51+00:00",
+      "snippet": "gguf-py : check all four tensor dimensions in the PTQ1_0 CLI round tr\u2026",
+      "category": "News",
+      "summary": "gguf-py : check all four tensor dimensions in the PTQ1_0 CLI round tr\u2026",
+      "why_it_matters": "",
+      "score": 3
+    },
+    {
+      "source": "The Verge AI",
+      "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+      "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+      "published": "2027-01-01T16:08:31-05:00",
+      "snippet": "Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said. Plaud just announced a data breach, one where a hacker actually accessed the data. Plaud is one of the most popular brands of standalone [\u2026]",
+      "category": "News",
+      "summary": "Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said. Plaud just announced a data breach, one where a hacker actually...",
+      "why_it_matters": "",
+      "score": 3
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "How to regain control of your feed if you\u2019re sticking with social media",
+      "url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+      "published": "2027-01-01T18:00:00+00:00",
+      "snippet": "Quitting social media is easier said than done. But, if you're tired of your feeds and aren't ready to give up social media altogether, you can take steps to reclaim your feed and make it work for you again.",
+      "category": "News",
+      "summary": "Quitting social media is easier said than done. But, if you're tired of your feeds and aren't ready to give up social media altogether, you can take steps to reclaim your feed and make it work for you again.",
+      "why_it_matters": "",
+      "score": 3
+    }
+  ],
+  "more": [
+    {
+      "title": "Akili: Recognition of Prior Exposure Under Bounded Language Model Memory",
+      "url": "https://arxiv.org/abs/2612.49257",
+      "source": "arXiv cs.AI",
+      "published": "2027-01-02T00:00:00-05:00"
+    },
+    {
+      "title": "Model-dependent effects of scientific investigation protocols on large language model agents evaluating fungal electrical patterns",
+      "url": "https://arxiv.org/abs/2612.49295",
+      "source": "arXiv cs.AI",
+      "published": "2027-01-02T00:00:00-05:00"
+    },
+    {
+      "title": "On the reliability of introspective self-reports in language models",
+      "url": "https://arxiv.org/abs/2612.49305",
+      "source": "arXiv cs.AI",
+      "published": "2027-01-02T00:00:00-05:00"
+    },
+    {
+      "title": "Artifact-Driven Metadata Schema Development: A Human-in-the-Loop Methodology with Multimodal LLMs",
+      "url": "https://arxiv.org/abs/2612.49306",
+      "source": "arXiv cs.AI",
+      "published": "2027-01-02T00:00:00-05:00"
+    },
+    {
+      "title": "Rigorous Knowledge and Efficient Queries for Trustworthy AI, Proceedings of the 5th Workshop on Logic and Practice of Programming (LPOP)",
+      "url": "https://arxiv.org/abs/2612.49312",
+      "source": "arXiv cs.AI",
+      "published": "2027-01-02T00:00:00-05:00"
+    },
+    {
+      "title": "Assayer: Aggressive Compilation, Conservative Release for Tool-Using LLM Agents on Edge Devices",
+      "url": "https://arxiv.org/abs/2612.49335",
+      "source": "arXiv cs.AI",
+      "published": "2027-01-02T00:00:00-05:00"
+    },
+    {
+      "title": "Does a Benchmark Auditor Beat Flagging Everything? Pricing Defects in Evaluation Environments by Expected Loss",
+      "url": "https://arxiv.org/abs/2612.49351",
+      "source": "arXiv cs.AI",
+      "published": "2027-01-02T00:00:00-05:00"
+    },
+    {
+      "title": "Discovering Covert Group-Conditional Behavior in LLMs",
+      "url": "https://arxiv.org/abs/2612.49353",
+      "source": "arXiv cs.AI",
+      "published": "2027-01-02T00:00:00-05:00"
+    },
+    {
+      "title": "Bridging Theory and Practice through LLM-Driven Knowledge Graph Construction",
+      "url": "https://arxiv.org/abs/2612.49363",
+      "source": "arXiv cs.AI",
+      "published": "2027-01-02T00:00:00-05:00"
+    },
+    {
+      "title": "Imitating Human Mouse Movement with Diffusion Models, Action Chunking and Noise Control",
+      "url": "https://arxiv.org/abs/2612.49391",
+      "source": "arXiv cs.AI",
+      "published": "2027-01-02T00:00:00-05:00"
+    },
+    {
+      "title": "2026 in LLMs: The year of tools in a loop",
+      "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+      "source": "Hacker News (248 pts)",
+      "published": "2027-01-02T01:14:47+00:00"
+    },
+    {
+      "title": "OpenAudible has been discontinued",
+      "url": "https://openaudible.org/",
+      "source": "Hacker News (80 pts)",
+      "published": "2027-01-02T00:52:42+00:00"
+    },
+    {
+      "title": "Claude fraud modules use prompt injection to deter agents from doing writeups",
+      "url": "https://news.ycombinator.com/item?id=51153304",
+      "source": "Hacker News (40 pts)",
+      "published": "2027-01-01T22:47:43+00:00"
+    },
+    {
+      "title": "Grok 5 has more horrendous terms than Anthropic",
+      "url": "https://twitter.com/digitalnoah/status/2139037363905220667",
+      "source": "Hacker News (27 pts)",
+      "published": "2027-01-01T22:10:32+00:00"
+    },
+    {
+      "title": "b13895",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13895",
+      "source": "GitHub: llama.cpp",
+      "published": "2027-01-01T21:57:01+00:00"
+    },
+    {
+      "title": "b13894",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13894",
+      "source": "GitHub: llama.cpp",
+      "published": "2027-01-01T21:34:51+00:00"
+    },
+    {
+      "title": "b13893",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13893",
+      "source": "GitHub: llama.cpp",
+      "published": "2027-01-01T19:04:22+00:00"
+    },
+    {
+      "title": "b13888",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13888",
+      "source": "GitHub: llama.cpp",
+      "published": "2027-01-01T18:45:19+00:00"
+    },
+    {
+      "title": "OoOpsie: watch a CPU run code out of order",
+      "url": "https://ooopsie.dev/#program=sum-array",
+      "source": "Hacker News (275 pts)",
+      "published": "2027-01-01T18:32:25+00:00"
+    },
+    {
+      "title": "b13887",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13887",
+      "source": "GitHub: llama.cpp",
+      "published": "2027-01-01T18:07:53+00:00"
+    },
+    {
+      "title": "b13886",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13886",
+      "source": "GitHub: llama.cpp",
+      "published": "2027-01-01T17:49:17+00:00"
+    },
+    {
+      "title": "Anthropic says it 'unintentionally' sent chat and location data to a third party",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+      "source": "Hacker News (68 pts)",
+      "published": "2027-01-01T17:20:37+00:00"
+    },
+    {
+      "title": "Show HN: Yonder \u2013 Fast, real-time code sync over SSH for remote dev boxes",
+      "url": "https://github.com/calebj0seph/yonder",
+      "source": "Hacker News (28 pts)",
+      "published": "2027-01-01T17:07:50+00:00"
+    },
+    {
+      "title": "Show HN: mi1gba \u2013 Run Monkey Island 1 on a GBA",
+      "url": "https://github.com/iamjackg/mi1gba",
+      "source": "Hacker News (27 pts)",
+      "published": "2027-01-01T16:56:17+00:00"
+    },
+    {
+      "title": "Newer Claude seems more willing to implement user tracking",
+      "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+      "source": "Hacker News (303 pts)",
+      "published": "2027-01-01T16:38:30+00:00"
+    },
+    {
+      "title": "Ask HN: Would you buy your own slop?",
+      "url": "https://news.ycombinator.com/item?id=51148198",
+      "source": "Hacker News (25 pts)",
+      "published": "2027-01-01T16:09:09+00:00"
+    },
+    {
+      "title": "b13885",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13885",
+      "source": "GitHub: llama.cpp",
+      "published": "2027-01-01T15:03:41+00:00"
+    },
+    {
+      "title": "b13884",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13884",
+      "source": "GitHub: llama.cpp",
+      "published": "2027-01-01T14:48:20+00:00"
+    },
+    {
+      "title": "Meet the new tech laws of 2027",
+      "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+      "source": "The Verge AI",
+      "published": "2027-01-01T08:00:00-05:00"
+    },
+    {
+      "title": "v0.41.0-rc3: app: fix upgrades with Move to Applications on macOS (#21183)",
+      "url": "https://github.com/ollama/ollama/releases/tag/v0.41.0-rc3",
+      "source": "GitHub: ollama",
+      "published": "2027-01-01T10:59:28+00:00"
+    }
+  ]
+}
